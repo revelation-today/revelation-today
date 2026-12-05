@@ -28,8 +28,7 @@ Nimm die Antworten ernst. Die meisten laufen darauf hinaus, die Bösen irgendwie
 
 Es betet.
 
-Das ist alles. Kapitel 8 beginnt mit Stille im Himmel — eine halbe Stunde lang — und dann nimmt
-ein Engel die Gebete von Gottes Leuten und wirft sie, mit Feuer vermischt, auf die Erde.
+Das ist alles. Kapitel 8 beginnt mit Stille im Himmel — eine halbe Stunde lang — und dann bringt ein Engel die Gebete von Gottes Leuten mit Räucherwerk vor Gott, füllt dasselbe Gefäß mit Feuer vom Altar und wirft dieses Feuer auf die Erde.
 
 Und *weil diese Gebete ankommen*, erklingen die Posaunen.
 

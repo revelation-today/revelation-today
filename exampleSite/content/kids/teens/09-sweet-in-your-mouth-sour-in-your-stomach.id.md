@@ -1,5 +1,5 @@
 ---
-title: "Wahyu 10: Manis di Mulut, Asam di Perut"
+title: "Wahyu 10: Manis di Mulut, Pahit di Perut"
 weight: 9
 docType: kids
 audience_group: "teens"
@@ -28,7 +28,7 @@ Ia memegang **gulungan kecil**, dan gulungan itu sudah terbuka. Itu kontras yang
 
 Malaikat itu berseru, dan tujuh guruh menjawab dengan sesuatu yang bisa dimengerti — dan Yohanes disuruh, di tengah menulis, untuk **tidak menuliskannya**. Perintah itu mengganggu orang, dan memang seharusnya begitu. Artinya kitab yang kamu pegang bukanlah unduhan lengkap tentang masa depan. Ada hal-hal yang sungguh belum menjadi bagianmu. Kalau kamu pernah ingin Allah menjelaskan semuanya saja — mengapa ini terjadi, berapa lama, apa gunanya — ayat ini adalah jawaban langsung, dan jawabannya adalah *belum, dan tidak seluruhnya.* Kamu diminta hidup tanpa berkas yang utuh.
 
-Lalu suara itu menyuruh Yohanes mengambil gulungan itu dan memakannya. Ia diperingatkan lebih dulu: manis di mulut, asam di perut. Dan persis itulah yang terjadi.
+Lalu suara itu menyuruh Yohanes mengambil gulungan itu dan memakannya. Ia diperingatkan lebih dulu: manis di mulut, pahit di perut. Dan persis itulah yang terjadi.
 
 Gambar ini dipinjam. Yehezkiel juga diberi gulungan untuk dimakan sebelum ia diutus kepada bangsa yang keras kepala, dan Yeremia berkata firman Allah menjadi kegirangannya sekaligus membuatnya duduk sendirian dalam kesakitan. Memakannya berarti pesan itu tidak berhenti menjadi informasi. Ia masuk *ke dalam*. Ia menjadi bagian dirimu sebelum kamu mengatakannya kepada siapa pun.
 
@@ -44,7 +44,7 @@ Insting itu ada di sisi yang benar dalam pasal ini. Wahyu setuju denganmu: ketak
 
 ## Ajakan untuk Bertumbuh
 
-Sisi pertumbuhannya ada di bagian asamnya. Sungguh mudah menikmati tahap manis dari iman — saat sesuatu tiba-tiba masuk akal, saat sebuah lagu penyembahan mengena, saat sebuah nas mendadak terbuka — lalu diam-diam keluar sebelum ia menuntut bayaran. Tahap manis terasa seperti kerohanian. Tahap asam adalah tempat ia menjadi nyata: percakapan yang harus kamu jujuri, kebiasaan yang harus benar-benar kamu hentikan, pendapat yang harus kamu ubah karena teksnya tidak mengizinkanmu mempertahankannya.
+Sisi pertumbuhannya ada di bagian pahitnya. Sungguh mudah menikmati tahap manis dari iman — saat sesuatu tiba-tiba masuk akal, saat sebuah lagu penyembahan mengena, saat sebuah nas mendadak terbuka — lalu diam-diam keluar sebelum ia menuntut bayaran. Tahap manis terasa seperti kerohanian. Tahap pahit adalah tempat ia menjadi nyata: percakapan yang harus kamu jujuri, kebiasaan yang harus benar-benar kamu hentikan, pendapat yang harus kamu ubah karena teksnya tidak mengizinkanmu mempertahankannya.
 
 Ada ajakan kedua yang lebih berat di sini: belajar hidup dengan guruh-guruh yang dimeteraikan. Kamu tidak akan mendapat setiap jawaban. Beberapa pertanyaan yang paling ingin kamu tuntaskan — tentang penderitaan yang kamu saksikan, tentang waktu, tentang mengapa — untuk sekarang tidak dituliskan. Bertumbuh dewasa dalam iman termasuk belajar memegang pertanyaan yang tak terjawab tanpa menyimpulkan bahwa keheningan itu berarti tidak ada siapa-siapa di sana.
 

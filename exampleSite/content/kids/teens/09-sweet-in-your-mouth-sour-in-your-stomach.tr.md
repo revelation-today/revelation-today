@@ -1,5 +1,5 @@
 ---
-title: "Vahiy 10: Ağzında Tatlı, Midende Ekşi"
+title: "Vahiy 10: Ağzında Tatlı, Midende Acı"
 weight: 9
 docType: kids
 audience_group: "teens"
@@ -28,7 +28,7 @@ Elinde **küçük bir tomar** var ve tomar zaten açık. Bu, yakalanmaya değer 
 
 Melek haykırıyor ve yedi gök gürlemesi anlaşılır bir şeyle karşılık veriyor — ve Yuhanna'ya, tam yazarken, onu **yazmaması** söyleniyor. Bu talimat insanları rahatsız eder ve etmelidir de. Elindeki kitabın geleceğin eksiksiz bir dökümü olmadığı anlamına geliyor. Bazı şeyler gerçekten henüz senin değil. Tanrı'nın her şeyi açıklamasını dilediysen — bunun neden olduğunu, ne kadar süreceğini, ne işe yaradığını — bu ayet doğrudan bir cevap ve cevap şu: *henüz değil, ve hepsi değil.* Senden, dosyanın tamamı olmadan yaşaman isteniyor.
 
-Sonra ses, Yuhanna'ya tomarı alıp yemesini söylüyor. Önceden uyarılıyor: ağzında tatlı, midende ekşi. Ve aynen öyle oluyor.
+Sonra ses, Yuhanna'ya tomarı alıp yemesini söylüyor. Önceden uyarılıyor: ağzında tatlı, midende acı. Ve aynen öyle oluyor.
 
 Bu imge ödünç. Hezekiel'e de inatçı bir halka gönderilmeden önce yemesi için bir tomar verilmişti ve Yeremya, Tanrı'nın sözlerinin sevinci olduğunu, aynı zamanda onu acı içinde yalnız oturttuğunu söylemişti. Yemek demek, mesajın bilgi olarak kalmaması demek. *İçeri* giriyor. Sen onu birine söylemeden önce senin bir parçan oluyor.
 
@@ -44,7 +44,7 @@ O içgüdü bu bölümde doğru tarafta. Vahiy sana katılıyor: insanları değ
 
 ## Büyümeye Davet
 
-Büyüme kenarı ekşi kısımda. İmanın tatlı aşamasının tadını çıkarıp — bir şeyin yerine oturduğu an, bir ilahinin dokunduğu an, bir metnin birden anlam kazandığı an — bedele dönüşmeden sessizce çıkmak gerçekten kolay. Tatlı aşama maneviyat gibi hissettirir. Ekşi aşama, işin gerçekleştiği yerdir: dürüst olman gereken konuşma, gerçekten bırakman gereken alışkanlık, metin izin vermediği için değiştirmen gereken görüş.
+Büyüme kenarı acı kısımda. İmanın tatlı aşamasının tadını çıkarıp — bir şeyin yerine oturduğu an, bir ilahinin dokunduğu an, bir metnin birden anlam kazandığı an — bedele dönüşmeden sessizce çıkmak gerçekten kolay. Tatlı aşama maneviyat gibi hissettirir. Acı aşama, işin gerçekleştiği yerdir: dürüst olman gereken konuşma, gerçekten bırakman gereken alışkanlık, metin izin vermediği için değiştirmen gereken görüş.
 
 Burada ikinci ve daha zor bir davet daha var: mühürlenmiş gök gürlemeleriyle yaşamayı öğrenmek. Her cevabı almayacaksın. En çok kapanış istediğin bazı sorular — gördüğün acılar hakkında, zamanlama hakkında, neden hakkında — şimdilik yazılmadı. İmanda büyümek, cevapsız bir soruyu, sessizliğin orada kimse olmadığı anlamına geldiğine karar vermeden tutabilmeyi de içerir.
 

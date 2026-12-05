@@ -394,9 +394,9 @@ docType: expl
 | {{% bible val="Revelation 9:20-21" link="rev:9,20-21" lang="en" %}} | ["Why the plagues of Egypt?": the rest of mankind still did not repent](/expl/content/trumpets/the-trumpets-in-revelation#e7a1) |
 | {{% bible val="Revelation 9:20-21" link="rev:9,20-21" lang="en" %}} | ["The fifth and sixth trumpet": the people still did not repent](/expl/content/trumpets/the-trumpets-in-revelation#403f) |
 | {{% bible val="Revelation 10" link="rev:10" lang="en" %}} | ["Sweet in the mouth, hard to swallow": Revelation 10](/appl/content/scroll) |
-| {{% bible val="Revelation 10" link="rev:10" lang="en" %}} | ["A Sweet and Sour Scroll": Revelation 10](/kids/early-childhood/08-a-sweet-and-sour-scroll) |
+| {{% bible val="Revelation 10" link="rev:10" lang="en" %}} | ["A Sweet and Bitter Scroll": Revelation 10](/kids/early-childhood/08-a-sweet-and-sour-scroll) |
 | {{% bible val="Revelation 10" link="rev:10" lang="en" %}} | [Revelation 10](/kids/elementary/08-the-little-scroll#revelation-10) |
-| {{% bible val="Revelation 10" link="rev:10" lang="en" %}} | ["Rev. 10: Sweet in Your Mouth, Sour in Your Stomach": Revelation 10](/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
+| {{% bible val="Revelation 10" link="rev:10" lang="en" %}} | ["Rev. 10: Sweet in Your Mouth, Bitter in Your Stomach": Revelation 10](/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
 | {{% bible val="Revelation 10" link="rev:10" lang="en" %}} | ["The small scroll (Ch. 10)": Chapter 10](/quick/content/scroll) |
 | {{% bible val="Revelation 10:1" link="rev:10,1" lang="en" %}} | ["The Answer":  10:1–11:14](/expl/background/structure/the-structure-of-the-book-of-revelation#b85e) |
 | {{% bible val="Revelation 10:1" link="rev:10,1" lang="en" %}} | ["The book at a glance": 10:1–11:14](/expl/background/structure/the-structure-of-the-book-of-revelation#outline) |

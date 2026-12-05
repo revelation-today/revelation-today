@@ -17,13 +17,12 @@ next: /kids/early-childhood/13-bad-things-dont-win
 
 ## Gambarannya
 
-Yohanes melihat gambaran sebuah panen — seperti ketika seorang petani mengumpulkan semua
-buah yang baik dan matang dari ladang. Yesus sedang mengumpulkan setiap orang yang tetap
+Yohanes melihat gambaran sebuah panen — seperti ketika seorang petani mengumpulkan semua gandum yang baik dan matang dari ladang. Yesus sedang mengumpulkan setiap orang yang tetap
 dekat dengan-Nya, setiap orang yang terus mengasihi-Nya apa pun yang terjadi.
 
 Itulah hal yang paling penting dari semuanya: tetap dekat dengan Yesus, bahkan di hari-hari
 yang sulit, atau membosankan, atau ketika tidak ada orang lain di sekitar kita yang
-melakukannya. Sama seperti petani mengumpulkan buah yang baik dengan hati-hati dan bahagia,
+melakukannya. Sama seperti petani mengumpulkan gandum yang baik dengan hati-hati dan bahagia,
 Yesus mengumpulkan setiap orang yang tetap setia kepada-Nya, dan Dia sangat senang memiliki
 mereka.
 
@@ -35,13 +34,11 @@ Tanyakan: "Apa yang paling penting dari semuanya?" (Tetap dekat dengan Yesus!)
 
 ## Kegiatan
 
-**Permainan Mengumpulkan Panen:** Sebarkan beberapa buah mainan yang lembut, potongan
-berbentuk buah, atau bola kertas kuning/merah yang diremas di sekitar ruangan. Minta
-anak-anak "memanen" buah-buah itu ke dalam keranjang sambil kamu berkata, "Sama seperti kita
-mengumpulkan buah, Yesus mengumpulkan setiap orang yang tetap dekat dengan-Nya!" Rayakan
+**Permainan Mengumpulkan Panen:** Sebarkan bulir gandum dari kertas, sedotan kuning, atau bola kertas kuning yang diremas di sekitar ruangan. Minta
+anak-anak "memanen" semua itu ke dalam keranjang sambil kamu berkata, "Sama seperti kita mengumpulkan gandum, Yesus mengumpulkan setiap orang yang tetap dekat dengan-Nya!" Rayakan
 dengan bersorak setelah keranjang penuh.
 
-*Pilihan mewarnai:* Warnai gambar sederhana sebuah keranjang penuh buah, dengan matahari
+*Pilihan mewarnai:* Warnai gambar sederhana sebuah keranjang penuh bulir gandum, dengan matahari
 tersenyum di atasnya.
 
 ## Doa Sederhana

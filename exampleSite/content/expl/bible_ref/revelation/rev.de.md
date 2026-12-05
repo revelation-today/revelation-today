@@ -391,9 +391,9 @@ docType: expl
 | {{% bible val="Offenbarung 9,20-21" link="rev:9,20-21" lang="de" %}} | ["Warum die Plagen Ägyptens?": taten die übrigen Menschen nicht Buße](/de/expl/content/trumpets/the-trumpets-in-revelation#e7a1) |
 | {{% bible val="Offenbarung 9,20-21" link="rev:9,20-21" lang="de" %}} | ["Die fünfte und sechste Posaune": taten die Menschen immer noch nicht Buße](/de/expl/content/trumpets/the-trumpets-in-revelation#813b) |
 | {{% bible val="Offenbarung 10" link="rev:10" lang="de" %}} | ["Süß im Mund, schwer zu schlucken": Offenbarung 10](/de/appl/content/scroll) |
-| {{% bible val="Offenbarung 10" link="rev:10" lang="de" %}} | ["Eine süße und saure Schriftrolle": Offenbarung 10](/de/kids/early-childhood/08-a-sweet-and-sour-scroll) |
+| {{% bible val="Offenbarung 10" link="rev:10" lang="de" %}} | ["Eine süße und bittere Schriftrolle": Offenbarung 10](/de/kids/early-childhood/08-a-sweet-and-sour-scroll) |
 | {{% bible val="Offenbarung 10" link="rev:10" lang="de" %}} | [Offenbarung 10](/de/kids/elementary/08-the-little-scroll#offenbarung-10) |
-| {{% bible val="Offenbarung 10" link="rev:10" lang="de" %}} | ["Offb. 10: Süß im Mund, sauer im Magen": Offenbarung 10](/de/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
+| {{% bible val="Offenbarung 10" link="rev:10" lang="de" %}} | ["Offb. 10: Süß im Mund, bitter im Magen": Offenbarung 10](/de/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
 | {{% bible val="Offenbarung 10" link="rev:10" lang="de" %}} | ["Die kleine Schriftrolle (Kap. 10)": Kapitel 10](/de/quick/content/scroll) |
 | {{% bible val="Offenbarung 10,1" link="rev:10,1" lang="de" %}} | ["Die Antwort": 10,1–11,14](/de/expl/background/structure/the-structure-of-the-book-of-revelation#c99d) |
 | {{% bible val="Offenbarung 10,1" link="rev:10,1" lang="de" %}} | ["Das Buch im Überblick": 10,1–11,14](/de/expl/background/structure/the-structure-of-the-book-of-revelation#outline) |

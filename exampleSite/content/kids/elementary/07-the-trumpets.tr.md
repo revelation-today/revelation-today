@@ -28,8 +28,7 @@ Cevapları ciddiye al. Çoğu, kötü insanları bir şekilde durdurmakla ilgili
 
 Dua ediyorlar.
 
-Hepsi bu. Bölüm 8 gökte sessizlikle açılıyor — yarım saat kadar — sonra bir melek Tanrı'nın
-halkının dualarını alıp ateşle karıştırarak yeryüzüne atıyor.
+Hepsi bu. Bölüm 8 gökte sessizlikle açılıyor — yarım saat kadar — sonra bir melek Tanrı'nın halkının dualarını buhurla birlikte Tanrı'ya sunuyor, aynı buhurdanı sunağın ateşiyle dolduruyor ve o ateşi yeryüzüne atıyor.
 
 Ve *o dualar ulaştığı için* borular çalıyor.
 

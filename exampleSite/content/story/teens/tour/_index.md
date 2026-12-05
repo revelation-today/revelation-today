@@ -216,7 +216,7 @@ Nine chapters of disaster, and the disaster did not work. That's the blunt truth
 
 So the story pivots, hard. A massive angel comes down wrapped in a cloud, a rainbow over his head, face like the sun, legs like pillars of fire, one foot planted on the sea and one on dry land — bigger than the crisis itself, bigger than everything that's happened so far. He's holding a small scroll, already open, and he shouts, and seven thunders answer him with something John is told not to write down. Some things aren't for you yet. Not every question gets answered on your timeline.
 
-Then a voice tells John to go take the scroll and eat it. Actually eat it. It'll be sweet in his mouth, he's warned, and it is — and then it turns his stomach sour, exactly like he was told it would.
+Then a voice tells John to go take the scroll and eat it. Actually eat it. It'll be sweet in his mouth, he's warned, and it is — and then it turns bitter in his stomach, exactly like he was told it would.
 
 That's not a throwaway detail. That's the whole point of this short, strange chapter. Whatever's in that scroll isn't more punishment raining down from outside. It's something true about who God actually is, and truth like that never stays comfortable for long. It tastes good going in — relief, clarity, finally understanding something — and it costs you something coming out, because real truth rearranges you. It doesn't let you stay exactly who you were.
 

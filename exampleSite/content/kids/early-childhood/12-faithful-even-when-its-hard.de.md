@@ -17,13 +17,11 @@ next: /kids/early-childhood/13-bad-things-dont-win
 
 ## Das Bild
 
-Johannes sah ein Bild von einer Ernte — so wie ein Bauer alle guten, reifen Früchte vom Feld
-einsammelt. Jesus sammelte alle ein, die ihm nah geblieben waren, alle, die ihn weiter liebten,
+Johannes sah ein Bild von einer Ernte — so wie ein Bauer das ganze gute, reife Korn vom Feld einbringt. Jesus sammelte alle ein, die ihm nah geblieben waren, alle, die ihn weiter liebten,
 egal was passierte.
 
 Das ist das Allerwichtigste: Jesus nah zu bleiben, auch an den Tagen, an denen es schwer ist
-oder langweilig, oder wenn niemand sonst um uns herum es tut. Genau wie ein Bauer die gute
-Frucht sorgfältig und mit Freude einsammelt, sammelt Jesus alle ein, die ihm treu bleiben, und
+oder langweilig, oder wenn niemand sonst um uns herum es tut. Genau wie ein Bauer das gute Korn sorgfältig und mit Freude einsammelt, sammelt Jesus alle ein, die ihm treu bleiben, und
 er freut sich so sehr, sie zu haben.
 
 ## Unser Refrain
@@ -34,12 +32,11 @@ Fragt: "Was ist am allerwichtigsten?" (Jesus nah zu bleiben!)
 
 ## Aktivität
 
-**Ernte-Sammel-Spiel:** Verteilt weiches Spielzeug-Obst, Obst-Ausschneidefiguren oder zerknüllte
-gelbe/rote Papierbälle im Raum. Lasst die Kinder sie in einen Korb "ernten", während ihr sagt:
-"Genau wie wir die Früchte einsammeln, sammelt Jesus alle ein, die ihm nah bleiben!" Feiert mit
+**Ernte-Sammel-Spiel:** Verteilt Ähren aus Papier, gelbe Strohhalme oder zerknüllte gelbe Papierbälle im Raum. Lasst die Kinder sie in einen Korb "ernten", während ihr sagt:
+"Genau wie wir das Korn einsammeln, sammelt Jesus alle ein, die ihm nah bleiben!" Feiert mit
 Jubeln, sobald der Korb voll ist.
 
-*Mal-Option:* Malt ein einfaches Bild von einem vollen Obstkorb mit einer lächelnden Sonne
+*Mal-Option:* Malt ein einfaches Bild von einem Korb voller Ähren mit einer lächelnden Sonne
 darüber.
 
 ## Einfaches Gebet

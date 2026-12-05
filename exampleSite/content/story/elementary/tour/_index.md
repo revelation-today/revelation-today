@@ -213,7 +213,7 @@ A mighty angel comes down from heaven wrapped in a cloud, a rainbow over his hea
 
 A voice from heaven tells John: go take that scroll and eat it.
 
-So he does. And it's exactly like he was told it would be: sweet as honey in his mouth — and then his stomach turns sour.
+So he does. And it's exactly like he was told it would be: sweet as honey in his mouth — and then it turns bitter in his stomach.
 
 This is what real truth about God is like. It's wonderful to hear, and hard to carry. It's not a quick fix. It's not a magic trick that solves everything instantly. It's something you have to take in and let change you, slowly, from the inside — sweet and hard at the same time.
 

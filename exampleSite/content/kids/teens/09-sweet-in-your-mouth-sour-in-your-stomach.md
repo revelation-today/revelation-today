@@ -1,5 +1,5 @@
 ---
-title: "Rev. 10: Sweet in Your Mouth, Sour in Your Stomach"
+title: "Rev. 10: Sweet in Your Mouth, Bitter in Your Stomach"
 weight: 9
 docType: kids
 audience_group: "teens"
@@ -28,7 +28,7 @@ He's holding a **little scroll**, and it's already open. That's a contrast worth
 
 The angel shouts, and seven thunders answer with something intelligible — and John is told, mid-pen, **not to write it down**. That instruction bothers people, and it should. It means the book you're holding is not a complete download of the future. Some things are genuinely not yours to have yet. If you've ever wanted God to just explain everything — why this happened, how long it lasts, what the point was — this verse is a straight answer, and the answer is *not yet, and not all of it.* You are asked to live without the full file.
 
-Then the voice tells John to take the scroll and eat it. He's warned in advance: sweet in your mouth, sour in your stomach. And that's exactly what happens.
+Then the voice tells John to take the scroll and eat it. He's warned in advance: sweet in your mouth, bitter in your stomach. And that's exactly what happens.
 
 This image is borrowed. Ezekiel was handed a scroll and told to eat it before he was sent to speak to a stubborn people, and Jeremiah said God's words were his joy and also made him sit alone in pain. Eating it means the message doesn't stay information. It goes *in*. It becomes part of you before you ever say it to anyone.
 
@@ -44,7 +44,7 @@ That instinct is on the right side of this chapter. Revelation agrees with you: 
 
 ## Invitation to Grow
 
-The growth edge is the sour part. It is genuinely easy to enjoy the sweet stage of faith — the moment something clicks, a worship song lands, a passage suddenly makes sense — and quietly opt out before it costs anything. The sweet stage feels like spirituality. The sour stage is where it becomes real: the friendship you have to be honest in, the habit you have to actually stop, the opinion you have to change because the text won't let you keep it.
+The growth edge is the bitter part. It is genuinely easy to enjoy the sweet stage of faith — the moment something clicks, a worship song lands, a passage suddenly makes sense — and quietly opt out before it costs anything. The sweet stage feels like spirituality. The bitter stage is where it becomes real: the friendship you have to be honest in, the habit you have to actually stop, the opinion you have to change because the text won't let you keep it.
 
 There's a second, harder invitation here too: learning to live with the sealed-up thunders. You will not get every answer. Some of the questions you most want closure on — about suffering you've watched, about timing, about why — are, for now, not written down. Growing up in faith includes learning to hold an unanswered question without deciding that the silence means nobody's there.
 

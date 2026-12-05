@@ -17,13 +17,11 @@ next: /kids/early-childhood/13-bad-things-dont-win
 
 ## The Picture
 
-John saw a picture of a harvest — like when a farmer gathers up all the good, ripe fruit from
-the field. Jesus was gathering up everyone who stayed close to him, everyone who kept loving
+John saw a picture of a harvest — like when a farmer gathers in all the good, ripe grain from the field. Jesus was gathering up everyone who stayed close to him, everyone who kept loving
 him no matter what.
 
 That's the most important thing of all: staying close to Jesus, even on the days it's hard, or
-boring, or when nobody else around us is doing it. Just like a farmer gathers the good fruit
-carefully and happily, Jesus gathers up everyone who stays faithful to him, and he is so glad
+boring, or when nobody else around us is doing it. Just like a farmer gathers the good grain carefully and happily, Jesus gathers up everyone who stays faithful to him, and he is so glad
 to have them.
 
 ## Our Refrain
@@ -34,12 +32,11 @@ Ask: "What matters most of all?" (Staying close to Jesus!)
 
 ## Activity
 
-**Harvest Gathering Game:** Scatter some soft play-fruit, fruit-shaped cutouts, or balls of
-crumpled yellow/red paper around the room. Have children "harvest" them into a basket while you
-say, "Just like we gather the fruit, Jesus gathers everyone who stays close to him!" Celebrate
+**Harvest Gathering Game:** Scatter paper ears of grain, yellow straws, or balls of crumpled yellow paper around the room. Have children "harvest" them into a basket while you
+say, "Just like we gather the grain, Jesus gathers everyone who stays close to him!" Celebrate
 with cheering once the basket is full.
 
-*Coloring option:* Color a simple picture of a full basket of fruit, with a smiling sun above
+*Coloring option:* Color a simple picture of a full basket of grain, with a smiling sun above
 it.
 
 ## Simple Prayer

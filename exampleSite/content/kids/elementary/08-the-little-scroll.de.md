@@ -46,8 +46,7 @@ Und Johannes soll sie nehmen und essen.
 
 ## 4. Süß, dann bitter
 
-Er tut es, und es passiert genau, wie angekündigt: süß wie Honig im Mund, und danach sauer im
-Magen.
+Er tut es, und es passiert genau, wie angekündigt: süß wie Honig im Mund, und danach bitter im Magen.
 
 Darüber lohnt es sich, mit dieser Altersgruppe ehrlich zu reden. Gottes Botschaft *ist* süß —
 sie ist die beste Nachricht überhaupt. Und sie zu tragen ist manchmal schwer. Beides stimmt, und
@@ -93,7 +92,7 @@ daran denken, wie es ausgeht. Amen.
 
 ## Anhang: Ideen für die Leitung
 
-**Einstieg:** Honig auf einem Löffel und danach etwas Saures — Zitrone oder ein saures Bonbon,
+**Einstieg:** Honig auf einem Löffel und danach etwas Bitteres — sehr dunkle Schokolade oder eine Prise Kakao ohne Zucker,
 wenn keine Allergien dagegensprechen. Nichts erklärt Offenbarung 10,10 schneller.
 
 **Bastelidee:** Kleine Papierrollen. Jedes Kind schreibt einen Vers oder eine Zusage darauf,

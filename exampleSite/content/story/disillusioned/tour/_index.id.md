@@ -255,7 +255,7 @@ Lalu malaikat itu bersumpah tidak akan ada penundaan lagi - yang, bagi siapa pun
 bertanya *berapa lama lagi*, adalah gerakan pertama pada pertanyaan itu sejak pasal enam.
 
 Yohanes diberi gulungan kecil dan disuruh memakannya. Bukan membaca - memakan. Madu di mulut,
-asam di perut.
+pahit di perut.
 
 Keduanya benar. Manis, karena beritanya baik. Pahit, karena membawanya berarti merasakan persis
 betapa belum diperbaikinya segala sesuatu, dan tidak dipercaya saat kamu mengatakannya.

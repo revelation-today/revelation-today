@@ -17,12 +17,11 @@ next: /kids/early-childhood/13-bad-things-dont-win
 
 ## Resim
 
-Yuhanna bir hasat resmi gördü — bir çiftçinin tarladaki tüm iyi, olgun meyveleri topladığı gibi.
+Yuhanna bir hasat resmi gördü — bir çiftçinin tarladaki tüm iyi, olgun buğdayı topladığı gibi.
 İsa, kendisine yakın kalan, ne olursa olsun kendisini sevmeye devam eden herkesi topluyordu.
 
 İşte hepsinden en önemlisi bu: İsa'ya yakın kalmak, zor olduğu günlerde bile, sıkıcı olduğunda
-bile, ya da etrafımızdaki kimse bunu yapmıyor olsa bile. Tıpkı bir çiftçinin iyi meyveyi
-dikkatle ve mutlulukla topladığı gibi, İsa kendisine sadık kalan herkesi toplar, ve onlara
+bile, ya da etrafımızdaki kimse bunu yapmıyor olsa bile. Tıpkı bir çiftçinin iyi buğdayı dikkatle ve mutlulukla topladığı gibi, İsa kendisine sadık kalan herkesi toplar, ve onlara
 sahip olmaktan çok mutludur.
 
 ## Nakaratımız
@@ -33,12 +32,11 @@ Sor: "En çok önemli olan ne?" (İsa'ya yakın kalmak!)
 
 ## Etkinlik
 
-**Hasat Toplama Oyunu:** Odanın etrafına yumuşak oyuncak meyveler, meyve şeklinde kesilmiş
-kartonlar ya da buruşturulmuş sarı/kırmızı kağıt topları serpin. Çocukların bunları bir sepete
-"hasat etmesini" sağlarken şunu söyleyin: "Tıpkı meyveyi topladığımız gibi, İsa da kendisine
+**Hasat Toplama Oyunu:** Odanın etrafına kâğıttan buğday başakları, sarı pipetler ya da buruşturulmuş sarı kağıt topları serpin. Çocukların bunları bir sepete
+"hasat etmesini" sağlarken şunu söyleyin: "Tıpkı buğdayı topladığımız gibi, İsa da kendisine
 yakın kalan herkesi topluyor!" Sepet dolduğunda birlikte sevinerek kutlayın.
 
-*Boyama seçeneği:* Üzerinde gülümseyen bir güneş olan, meyvelerle dolu bir sepetin basit bir
+*Boyama seçeneği:* Üzerinde gülümseyen bir güneş olan, buğday başaklarıyla dolu bir sepetin basit bir
 resmini boyayın.
 
 ## Basit Dua

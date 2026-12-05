@@ -195,7 +195,7 @@ Güçlü bir melek gökten iniyor, bir buluta sarınmış, başının üzerinde 
 
 Gökten bir ses Yuhanna'ya söylüyor: git o tomarı al ve ye.
 
-O da öyle yapıyor. Ve tam söylendiği gibi çıkıyor: ağzında bal kadar tatlı — sonra midesi ekşiyor.
+O da öyle yapıyor. Ve tam söylendiği gibi çıkıyor: ağzında bal kadar tatlı — sonra karnında acılaşıyor.
 
 Tanrı hakkındaki gerçek gerçek işte böyle bir şey. Duyması harika, taşıması zor. Hızlı bir çözüm değil. Her şeyi anında çözen sihirli bir numara değil. İçine alman ve yavaşça, içeriden seni değiştirmesine izin vermen gereken bir şey — aynı anda hem tatlı hem zor.
 

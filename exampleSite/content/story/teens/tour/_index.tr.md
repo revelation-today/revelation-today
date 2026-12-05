@@ -193,7 +193,7 @@ Dokuz bölüm felaket, ve felaket işe yaramadı. Bu bölümün açıldığı ç
 
 Bu yüzden hikaye sert bir dönüş yapıyor. Devasa bir melek buluta sarınmış olarak iniyor, başının üzerinde bir gökkuşağı, yüzü güneş gibi, bacakları ateşten sütunlar gibi, bir ayağı denize bir ayağı karaya basıyor — krizin kendisinden büyük, şimdiye kadar olan her şeyden büyük. Elinde küçük, çoktan açılmış bir tomar var, ve haykırıyor, ve yedi gök gürlemesi ona Yuhanna'nın yazmaması söylenen bir şeyle karşılık veriyor. Bazı şeyler henüz senin için değil. Her soru senin takvimine göre cevaplanmıyor.
 
-Sonra bir ses Yuhanna'ya gidip tomarı almasını ve yemesini söylüyor. Gerçekten yemesini. Ağzında tatlı olacak diye uyarılıyor, ve öyle de oluyor — sonra da midesini ekşitiyor, tam kendisine söylendiği gibi.
+Sonra bir ses Yuhanna'ya gidip tomarı almasını ve yemesini söylüyor. Gerçekten yemesini. Ağzında tatlı olacak diye uyarılıyor, ve öyle de oluyor — sonra da karnında acılaşıyor, tam kendisine söylendiği gibi.
 
 Bu, gelişigüzel bir ayrıntı değil. Bu kısa, tuhaf bölümün bütün meselesi bu. O tomarın içindeki şey, dışarıdan yağan daha fazla ceza değil. Tanrı'nın gerçekte kim olduğuna dair doğru bir şey — ve böyle bir gerçek uzun süre rahat kalmaz. Girerken tadı güzel — rahatlama, netlik, sonunda bir şeyi anlamak — ve çıkarken sana bir şeye mal oluyor, çünkü gerçek hakikat seni yeniden düzenler. Tam olarak eskiden olduğun kişi olarak kalmana izin vermez.
 

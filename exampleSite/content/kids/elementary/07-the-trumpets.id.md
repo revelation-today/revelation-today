@@ -29,8 +29,7 @@ jahat itu.
 
 Mereka berdoa.
 
-Hanya itu. Pasal 8 dibuka dengan keheningan di surga — kira-kira setengah jam lamanya — lalu seorang
-malaikat mengambil doa-doa umat Allah dan melemparkannya, bercampur dengan api, ke bumi.
+Hanya itu. Pasal 8 dibuka dengan keheningan di surga — kira-kira setengah jam lamanya — lalu seorang malaikat mempersembahkan doa-doa umat Allah bersama dupa, mengisi pedupaan yang sama dengan api dari mezbah, dan melemparkan api itu ke bumi.
 
 Dan *karena doa-doa itu sampai*, sangkakala-sangkakala pun berbunyi.
 

@@ -45,8 +45,7 @@ And John is told to take it and eat it.
 
 ## 4. Sweet, then bitter
 
-He does, and it happens exactly as he is warned: sweet as honey in his mouth, and sour in his
-stomach afterwards.
+He does, and it happens exactly as he is warned: sweet as honey in his mouth, and bitter in his stomach afterwards.
 
 That is worth talking about honestly with this age group. God's message *is* sweet — it is
 the best news there is. And carrying it is sometimes hard on you. Both are true, and
@@ -93,7 +92,7 @@ ends. Amen.
 
 ## Appendix: Ideas for leaders
 
-**Opening activity:** Honey on a spoon, and something sour — lemon, or a sour sweet — one
+**Opening activity:** Honey on a spoon, and something bitter — very dark chocolate, or a pinch of plain cocoa — one
 after the other, if allergies allow. Nothing explains 10:10 faster.
 
 **Craft idea:** Small paper scrolls. Each child writes one verse or promise on theirs, rolls

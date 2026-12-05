@@ -390,9 +390,9 @@ Bu kitapta kullanılan 1232 Kutsal Kitap pasajı vardır
 | {{% bible val="Vahiy 9:20-21" link="rev:9,20-21" lang="tr" %}} | ["Neden Mısır'daki belalar?": geri kalan insanlar yine de tövbe etmedi](/tr/expl/content/trumpets/the-trumpets-in-revelation#e7a1) |
 | {{% bible val="Vahiy 9:20-21" link="rev:9,20-21" lang="tr" %}} | ["Beşinci ve altıncı borazan": halk yine de tövbe etmedi](/tr/expl/content/trumpets/the-trumpets-in-revelation#9bbb) |
 | {{% bible val="Vahiy 10" link="rev:10" lang="tr" %}} | ["Ağızda tatlı, yutması zor": Vahiy 10](/tr/appl/content/scroll) |
-| {{% bible val="Vahiy 10" link="rev:10" lang="tr" %}} | ["Tatlı ve Ekşi Bir Tomar": Vahiy 10](/tr/kids/early-childhood/08-a-sweet-and-sour-scroll) |
+| {{% bible val="Vahiy 10" link="rev:10" lang="tr" %}} | ["Tatlı ve Acı Bir Tomar": Vahiy 10](/tr/kids/early-childhood/08-a-sweet-and-sour-scroll) |
 | {{% bible val="Vahiy 10" link="rev:10" lang="tr" %}} | [Vahiy 10](/tr/kids/elementary/08-the-little-scroll#vahiy-10) |
-| {{% bible val="Vahiy 10" link="rev:10" lang="tr" %}} | ["Vahiy 10: Ağzında Tatlı, Midende Ekşi": Vahiy 10](/tr/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
+| {{% bible val="Vahiy 10" link="rev:10" lang="tr" %}} | ["Vahiy 10: Ağzında Tatlı, Midende Acı": Vahiy 10](/tr/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
 | {{% bible val="Vahiy 10" link="rev:10" lang="tr" %}} | ["Küçük tomar (Böl. 10)": Bölüm 10](/tr/quick/content/scroll) |
 | {{% bible val="Vahiy 10:1" link="rev:10,1" lang="tr" %}} | ["Cevap": 10:1–11:14](/tr/expl/background/structure/the-structure-of-the-book-of-revelation#3c72) |
 | {{% bible val="Vahiy 10:1" link="rev:10,1" lang="tr" %}} | ["Kitaba genel bakış": 10:1–11:14](/tr/expl/background/structure/the-structure-of-the-book-of-revelation#outline) |

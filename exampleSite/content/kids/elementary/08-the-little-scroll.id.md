@@ -95,7 +95,7 @@ tolong kami mengingat bagaimana akhirnya. Amin.
 
 ## Lampiran: Ide untuk pengajar
 
-**Pembuka:** Madu di sendok, dan sesuatu yang asam — lemon, atau permen asam — satu sesudah yang
+**Pembuka:** Madu di sendok, dan sesuatu yang pahit — cokelat hitam pekat, atau sejumput bubuk kakao tanpa gula — satu sesudah yang
 lain, kalau tidak ada alergi. Tidak ada yang menjelaskan 10,10 lebih cepat.
 
 **Ide kerajinan:** Gulungan-gulungan kertas kecil. Setiap anak menulis satu ayat atau janji di

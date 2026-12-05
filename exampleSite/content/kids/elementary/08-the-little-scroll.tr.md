@@ -87,7 +87,7 @@ bittiğini hatırlamamıza yardım et. Amin.
 
 ## Ek: Önderler için fikirler
 
-**Açılış:** Kaşıkta bal ve ekşi bir şey — limon ya da ekşi şeker — alerji yoksa arka arkaya. Hiçbir
+**Açılış:** Kaşıkta bal ve acı bir şey — bitter çikolata ya da bir tutam şekersiz kakao — alerji yoksa arka arkaya. Hiçbir
 şey 10,10'u bundan hızlı açıklamaz.
 
 **El işi fikri:** Kâğıttan küçük tomarlar. Her çocuk kendi tomarına bir ayet ya da vaat yazsın,

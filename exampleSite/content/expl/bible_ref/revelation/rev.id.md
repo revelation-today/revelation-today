@@ -390,9 +390,9 @@ docType: expl
 | {{% bible val="Wahyu 9:20-21" link="rev:9,20-21" lang="ind" %}} | ["Mengapa Tulah-Tulah di Mesir?": manusia lain itu tidak juga bertobat](/id/expl/content/trumpets/the-trumpets-in-revelation#e7a1) |
 | {{% bible val="Wahyu 9:20-21" link="rev:9,20-21" lang="ind" %}} | ["Sangkakala Kelima dan Keenam": manusia tetap tidak bertobat](/id/expl/content/trumpets/the-trumpets-in-revelation#813b) |
 | {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}} | ["Manis di mulut, sulit ditelan": Wahyu 10](/id/appl/content/scroll) |
-| {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}} | ["Gulungan Kitab yang Manis dan Asam": Wahyu 10](/id/kids/early-childhood/08-a-sweet-and-sour-scroll) |
+| {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}} | ["Gulungan Kitab yang Manis dan Pahit": Wahyu 10](/id/kids/early-childhood/08-a-sweet-and-sour-scroll) |
 | {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}} | [Wahyu 10](/id/kids/elementary/08-the-little-scroll#wahyu-10) |
-| {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}} | ["Wahyu 10: Manis di Mulut, Asam di Perut": Wahyu 10](/id/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
+| {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}} | ["Wahyu 10: Manis di Mulut, Pahit di Perut": Wahyu 10](/id/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach) |
 | {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}} | ["Gulungan Kitab Kecil (Pasal 10)": Pasal 10](/id/quick/content/scroll) |
 | {{% bible val="Wahyu 10:1" link="rev:10,1" lang="ind" %}} | ["Jawabannya": 10:1–11:14](/id/expl/background/structure/the-structure-of-the-book-of-revelation#c99d) |
 | {{% bible val="Wahyu 10:1" link="rev:10,1" lang="ind" %}} | ["Sekilas tentang Kitab Ini": 10:1–11:14](/id/expl/background/structure/the-structure-of-the-book-of-revelation#outline) |

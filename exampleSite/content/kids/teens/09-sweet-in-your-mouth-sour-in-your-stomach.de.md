@@ -1,5 +1,5 @@
 ---
-title: "Offb. 10: Süß im Mund, sauer im Magen"
+title: "Offb. 10: Süß im Mund, bitter im Magen"
 weight: 9
 docType: kids
 audience_group: "teens"
@@ -28,7 +28,7 @@ Er hält eine **kleine Schriftrolle**, und sie ist bereits offen. Das ist ein Ko
 
 Der Engel ruft, und sieben Donner antworten mit etwas Verständlichem — und Johannes wird mitten im Schreiben gesagt, er solle es **nicht aufschreiben**. Diese Anweisung stört Menschen, und das soll sie auch. Sie bedeutet, dass das Buch, das du in der Hand hältst, kein vollständiger Download der Zukunft ist. Manche Dinge gehören dir schlicht noch nicht. Wenn du dir je gewünscht hast, Gott würde einfach alles erklären — warum das passiert ist, wie lange es dauert, wozu es gut war —, dann ist dieser Vers eine klare Antwort, und sie lautet: *noch nicht, und nicht alles.* Du wirst gebeten, ohne die vollständige Datei zu leben.
 
-Dann sagt die Stimme, Johannes solle die Rolle nehmen und essen. Er wird vorgewarnt: süß im Mund, sauer im Magen. Und genau so kommt es.
+Dann sagt die Stimme, Johannes solle die Rolle nehmen und essen. Er wird vorgewarnt: süß im Mund, bitter im Magen. Und genau so kommt es.
 
 Dieses Bild ist geborgt. Auch Hesekiel bekam eine Rolle zu essen, bevor er zu einem störrischen Volk geschickt wurde, und Jeremia sagte, Gottes Worte seien seine Freude gewesen — und hätten ihn zugleich allein sitzen lassen mit seinem Schmerz. Essen heißt: Die Botschaft bleibt keine Information. Sie geht *hinein*. Sie wird ein Teil von dir, bevor du sie überhaupt jemandem sagst.
 
@@ -44,7 +44,7 @@ Dieser Instinkt steht auf der richtigen Seite dieses Kapitels. Die Offenbarung s
 
 ## Einladung zum Wachsen
 
-Die Wachstumskante ist der saure Teil. Es ist wirklich leicht, die süße Phase des Glaubens zu genießen — der Moment, in dem etwas klickt, ein Lied trifft, eine Stelle plötzlich Sinn ergibt — und still auszusteigen, bevor es etwas kostet. Die süße Phase fühlt sich nach Spiritualität an. Die saure Phase ist die, in der es echt wird: das Gespräch, in dem du ehrlich sein musst, die Gewohnheit, die du tatsächlich beenden musst, die Meinung, die du ändern musst, weil der Text es dir nicht durchgehen lässt.
+Die Wachstumskante ist der bittere Teil. Es ist wirklich leicht, die süße Phase des Glaubens zu genießen — der Moment, in dem etwas klickt, ein Lied trifft, eine Stelle plötzlich Sinn ergibt — und still auszusteigen, bevor es etwas kostet. Die süße Phase fühlt sich nach Spiritualität an. Die bittere Phase ist die, in der es echt wird: das Gespräch, in dem du ehrlich sein musst, die Gewohnheit, die du tatsächlich beenden musst, die Meinung, die du ändern musst, weil der Text es dir nicht durchgehen lässt.
 
 Es gibt hier noch eine zweite, schwerere Einladung: mit den versiegelten Donnern leben zu lernen. Du wirst nicht jede Antwort bekommen. Manche der Fragen, bei denen du dir am meisten einen Abschluss wünschst — über Leid, das du gesehen hast, über Zeitpunkte, über das Warum —, sind vorerst nicht aufgeschrieben. Im Glauben erwachsen werden heißt auch, eine unbeantwortete Frage aushalten zu können, ohne aus dem Schweigen zu schließen, dass da niemand ist.
 

@@ -1,5 +1,5 @@
 ---
-title: "Wahyu 10: Gulungan Kitab yang Manis dan Asam"
+title: "Wahyu 10: Gulungan Kitab yang Manis dan Pahit"
 weight: 8
 docType: kids
 audience_group: "early-childhood"
@@ -8,7 +8,7 @@ prev: /kids/early-childhood/07-loud-trumpets-big-warnings
 next: /kids/early-childhood/09-brave-helpers
 ---
 
-# Gulungan Kitab yang Manis dan Asam
+# Gulungan Kitab yang Manis dan Pahit
 
 > **Cerita untuk dibacakan:** [Gulungan kecil (Pasal 10)]({{< relref "story/early-childhood/tour#scroll" >}})  
 > **Alkitab:** {{% bible val="Wahyu 10" link="rev:10" lang="ind" %}}  
@@ -19,7 +19,7 @@ next: /kids/early-childhood/09-brave-helpers
 
 Seorang malaikat memberi Yohanes sebuah gulungan kitab kecil dan menyuruhnya memakannya. (Ya,
 memakannya — itu adalah gulungan kitab yang khusus dan ajaib!) Yohanes berkata rasanya manis
-di mulutnya, seperti madu. Tapi setelah itu, perutnya terasa asam.
+di mulutnya, seperti madu. Tapi setelah itu, perutnya terasa pahit.
 
 Itu adalah gambaran kecil yang indah tentang bagaimana rasanya mengikut Yesus. Mengikut Yesus
 adalah hal terbaik yang pernah ada — begitu manis, begitu baik! Dan kadang-kadang, mengikut
@@ -35,13 +35,13 @@ Tanyakan: "Bisakah sesuatu terasa manis dan sedikit sulit pada saat yang sama?" 
 
 ## Kegiatan
 
-**Permainan Rasa Manis dan Asam:** Jika diizinkan, tawarkan sedikit rasa yang manis (sedikit
-madu atau biskuit manis) dan sesuatu yang sedikit asam (seiris kecil lemon atau permen asam).
+**Permainan Rasa Manis dan Pahit:** Jika diizinkan, tawarkan sedikit rasa yang manis (sedikit
+madu atau biskuit manis) dan sesuatu yang sedikit pahit (sepotong kecil cokelat hitam pekat atau sejumput bubuk kakao tanpa gula).
 Bicarakan bagaimana kedua rasa itu nyata, sama seperti mengikut Yesus terasa manis (bahagia,
 dicintai) dan kadang butuh usaha lebih — dan keduanya tidak apa-apa.
 
 *Pilihan mewarnai:* Warnai bentuk gulungan kitab sederhana, setengahnya diwarnai dengan warna
-"manis" seperti kuning dan setengahnya lagi warna "asam" seperti hijau.
+"manis" seperti kuning dan setengahnya lagi warna "pahit" seperti hijau.
 
 ## Doa Sederhana
 

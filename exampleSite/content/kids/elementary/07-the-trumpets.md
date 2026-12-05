@@ -28,8 +28,7 @@ Take the answers seriously. Most will involve stopping the bad people somehow.
 
 They pray.
 
-That is it. Chapter 8 opens with silence in heaven — half an hour of it — and then an angel
-takes the prayers of God's people and throws them, mixed with fire, onto the earth.
+That is it. Chapter 8 opens with silence in heaven — half an hour of it — and then an angel offers the prayers of God's people to God with incense, fills the same censer with fire from the altar, and throws that fire onto the earth.
 
 And *because those prayers arrive*, the trumpets sound.
 
