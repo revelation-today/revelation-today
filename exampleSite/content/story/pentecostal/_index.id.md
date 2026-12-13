@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Kisahnya: Kamu Ada di Sana"
 linkTitle: "Kamu Ada di Sana (masa kini)"
 weight: 320

@@ -41,8 +41,7 @@ mask has already slipped.
 ## The fake gospel that matters most here
 
 This is the single most important point of contact this whole series has with a movement many
-of you have grown up in, sat under, or have family members deeply committed to: prosperity
-teaching. The first horseman's whole strategy is to look exactly like triumphant faith — a
+of you have grown up in, sat under, or have family members deeply committed to: Word of Faith teaching. The first horseman's whole strategy is to look exactly like triumphant faith — a
 crown, a conquest, an unbroken record of victory — while quietly leaving out the cross,
 leaving out cost, leaving out the slaughtered Lamb who was just revealed as the true King one
 chapter earlier. He offers security and conquest without ever having been wounded for it. That

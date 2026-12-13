@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Kisah: Bagi Mereka yang Sedang Membayar Harganya"
 linkTitle: "Bagi Mereka yang Membayar Harganya (penganiayaan)"
 weight: 230

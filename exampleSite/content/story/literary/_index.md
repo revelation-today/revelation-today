@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: Echoes and Threads"
 linkTitle: "Echoes and Threads (if you know Daniel/Ezekiel)"
 weight: 340

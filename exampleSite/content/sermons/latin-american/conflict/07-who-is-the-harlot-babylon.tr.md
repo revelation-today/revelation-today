@@ -57,7 +57,7 @@ alınan güvenlik, yoksulları sömürerek ve uyum sağlamayanı dışlayarak in
 
 ## Çatışmayı doğrudan adlandırmak
 
-İşte burada belirsiz değil açık olmamız gerekiyor. Refah öğretisi — imanın güvenilir biçimde
+İşte burada belirsiz değil açık olmamız gerekiyor. İman Hareketi öğretisi — imanın güvenilir biçimde
 servet ve sağlık ürettiği, mali bağışın karşılığı garanti eden bir tür ruhsal işlem olarak
 işlediği, bir önderin görünür zenginliğinin Tanrı'nın meshetmesinin kanıtı olduğu öğretisi —
 işlevsel olarak, modern kıyafetler giymiş fahişenin teklifidir. Bunun nedeni, geçim istemenin,

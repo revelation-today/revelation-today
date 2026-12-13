@@ -40,7 +40,7 @@ sahne, şehitlerin "Ne zamana kadar, ey Rab?" haykırışıdır (6:9-11) — mas
 ## Buradaki en önemli sahte müjde
 
 Bu, bu serinin tamamının, birçoğunuzun içinde büyüdüğü, altında oturduğu ya da ailesinde
-derinden bağlı üyeleri bulunduğu bir hareketle en önemli temas noktasıdır: refah öğretisi. İlk
+derinden bağlı üyeleri bulunduğu bir hareketle en önemli temas noktasıdır: İman Hareketi öğretisi. İlk
 atlının bütün stratejisi, tam olarak zafer kazanmış imana benzemektir — bir taç, bir fetih,
 kesintisiz bir zafer sicili — ama aynı zamanda sessizce çarmıhı, bedeli, bir bölüm önce gerçek
 Kral olarak açığa çıkarılan boğazlanmış Kuzu'yu dışarıda bırakır. Hiç yaralanmadan güvenlik ve

@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 draft: true
 title: "Die Geschichte: Zum Anhören"
 linkTitle: "Zum Anhören (Vorlesefassung)"

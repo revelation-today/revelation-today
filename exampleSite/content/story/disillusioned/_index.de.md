@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Die Geschichte: Für wenn sich nichts ändert"
 linkTitle: "Wenn sich nichts ändert (Resignation)"
 weight: 220

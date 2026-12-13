@@ -82,7 +82,7 @@ Das ist die Einheit in der ganzen Reihe, die die meiste zusätzliche Sorgfalt br
 Korrektur warm und positiv, genau wie oben formuliert ("echte Sicherheit kommt von Jesus, nicht
 von Sachen"), statt eine bestimmte Kirche, einen Prediger oder eine Lehre zu benennen oder
 anzugreifen, die ein Kind aus seiner eigenen Familie kennen könnte. Viele Kinder hier haben
-Verwandte, die Jesus lieben und gleichzeitig Wohlstandslehre in gutem Glauben vertreten; nichts
+Verwandte, die Jesus lieben und gleichzeitig die Lehre der Glaubensbewegung in gutem Glauben vertreten; nichts
 hier sollte andeuten, dass ihre Familie schlecht oder falsch liegt. Das Ziel ist einfach, ein
 Bild von wahrer, dauerhafter Sicherheit in Jesus zu pflanzen, das bereitsteht, wann immer ein
 Kind später einer Lehre begegnet, die Geld oder Erfolg mit Gottes Liebe gleichsetzt.

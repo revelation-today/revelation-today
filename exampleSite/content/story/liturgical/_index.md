@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: The Liturgy Unveiled"
 linkTitle: "The Liturgy Unveiled (Catholic/Orthodox)"
 weight: 310

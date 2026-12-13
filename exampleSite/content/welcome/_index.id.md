@@ -2,7 +2,7 @@
 title: Selamat datang.
 weight: 1
 prev: /welcome/teaser
-next: /story/general/tour
+next: /quick/tour
 ignore: true
 ---
 
@@ -13,9 +13,9 @@ Lebih suka melihat-lihat sendiri? Gunakan menu, atau pencarian di bagian atas ha
 
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
-    title="Cerita"
-    link="../story/tour"
-    subtitle="Dengan kata-kata yang puitis. Sekitar sepuluh menit."
+    title="Diceritakan Ulang"
+    link="../story"
+    subtitle="Untuk anak-anak dan remaja."
     icon="book-open"
   >}}
   {{< hextra/feature-card

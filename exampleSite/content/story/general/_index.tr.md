@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Şiirsel hikaye"
 linkTitle: "Şiirsel hikaye (buradan başlayın)"
 weight: 10

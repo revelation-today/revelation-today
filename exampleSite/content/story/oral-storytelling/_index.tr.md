@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Hikâye: Sesli Anlatım"
 linkTitle: "Sesli Anlatım (gruplar için)"
 weight: 330

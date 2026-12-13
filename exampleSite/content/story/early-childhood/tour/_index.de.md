@@ -6,207 +6,150 @@ next: /welcome/done_story
 docType: story
 ---
 
-
-Hier ist die Geschichte der Offenbarung, extra für dich erzählt.
+Hier ist die Geschichte aus dem Buch der Offenbarung, für dich erzählt.
 
 ## Am Anfang
 
-Gott hat alles gemacht. Den Himmel, das Meer, die Tiere und die Menschen. Er hat einen Garten gemacht, der Eden hieß. Er hat Adam und Eva gemacht. Alles war gut.
-
-Aber Adam und Eva haben nicht auf Gott gehört. Sie haben einer Lüge geglaubt, und das hat die ganze Welt traurig gemacht.
-
-Gott hat trotzdem nicht aufgehört, sie zu lieben. Er hatte einen Plan. Er wollte jemanden schicken, der alles wieder heil macht.
+Gott hat alles gemacht: den Himmel, das Meer, die Tiere und die Menschen. Alles war gut. Er gab dem ersten Mann und der ersten Frau einen Garten mit einem besonderen Baum, dem Baum des Lebens. Aber sie hörten nicht auf Gott und mussten den Garten verlassen.
 
 ## Gottes Volk
 
-Gott suchte sich einen Freund aus. Er hieß Abraham. Gott ließ aus seiner Familie ein ganzes Volk werden: Israel. Gott hatte sie so lieb.
+Gott hat nie aufgehört, die Menschen lieb zu haben. Er wählte Abraham aus, und aus Abrahams Familie wurde Gottes Volk. Gott versprach ihnen einen König.
 
-Aber Israel vergaß Gott auch, genau wie Adam. Trotzdem gab Gott nicht auf. Er versprach: „Eines Tages schicke ich einen König. Sein Reich hört nie auf, und es ist für alle da.“
+Dieser König ist Jesus. Er starb, und Gott machte ihn wieder lebendig!
 
 ## Die Vision (Kapitel 1) {#vision}
 
-Johannes liebte Jesus. Deswegen schickten ihn manche Leute weg, auf eine einsame Insel.
+Johannes hatte Jesus lieb. Er war weit weg auf einer kleinen Insel.
 
-An einem Sonntag hörte Johannes eine große Stimme, laut wie eine Posaune. Er drehte sich um — und da war Jesus! Jesus leuchtete hell wie die Sonne. Johannes war so überrascht, dass er umfiel.
+Eines Tages hörte er eine Stimme, so laut wie eine Trompete. Er drehte sich um, und da war Jesus! Er stand zwischen sieben goldenen Leuchtern. Sein Gesicht strahlte wie die Sonne, und er hielt sieben Sterne in der Hand.
 
-Aber Jesus war ganz sanft. Er legte seine Hand auf Johannes und sagte: „Fürchte dich nicht. Ich bin gestorben, aber schau — ich lebe für immer!“
-
-Jesus sagte zu Johannes: „Sag meinen Leuten, sie sollen hell leuchten, wie kleine Lichter, denn ich bin bei ihnen.“
-
-Jesus gewinnt, und er liebt uns.
+Johannes fiel hin. Jesus berührte ihn und sagte: „Hab keine Angst. Ich war tot, aber schau, ich lebe für immer!“
 
 {{< story_links base="/quick/content/vision" appl="/appl/content/vision" expl="/expl/content/vision/setting-the-foundation" kids="/kids/early-childhood/01-jesus-is-bigger-than-any-king" >}}
 
 ## Die Briefe an die Gemeinden (Kapitel 2-3) {#letters}
 
-Jesus schrieb Briefe an seine Gemeinden, so wie eine Lehrerin an ihre Klasse schreibt.
+Jesus schickte Briefe an sieben Gemeinden.
 
-Zu manchen sagte er: „Ihr habt so hart gearbeitet! Aber vergesst nicht, mich und einander zu lieben.“
+Er sagte ihnen: „Ich kenne euch. Ihr habt euch angestrengt. Habt euch weiter lieb. Habt keine Angst. Bleibt bei mir. Wacht auf!“
 
-Zu manchen sagte er: „Ihr seid arm, aber in meinen Augen seid ihr so reich.“
-
-Zu manchen sagte er: „Seid mutig, auch wenn es schwer ist.“
-
-Zu manchen sagte er: „Wacht auf! Ich liebe euch immer noch.“
-
-Jesus klopfte sanft an jede Tür. Er gab seine Freunde nie auf, auch wenn sie Fehler machten.
-
-Jesus gewinnt, und er liebt uns.
+Er sagte: „Ich stehe vor der Tür und klopfe an. Wenn ihr aufmacht, komme ich herein und esse mit euch.“
 
 {{< story_links base="/quick/content/letters" appl="/appl/content/letters" expl="/expl/content/letters/the-angel-of-the-churches" kids="/kids/early-childhood/02-letters-just-for-you" >}}
 
 ## Anbetung (Kapitel 4-5) {#worship}
 
-Johannes schaute nach oben — und der Himmel öffnete sich! Er sah einen wunderschönen Raum mit einem strahlenden Thron.
+Johannes sah im Himmel eine offene Tür. Da stand ein großer Thron, darauf saß einer, und rundherum war ein Regenbogen.
 
-Alle im Raum sangen und beteten Gott an. Genau in der Mitte stand ein Lamm. Dieses Lamm war Jesus!
+Vier lebendige Wesen sangen: „Heilig, heilig, heilig!“ Vierundzwanzig Älteste legten ihre goldenen Kronen ab.
 
-Alle sangen, weil Jesus der Held ist. Er ist der Einzige, der stark genug und gut genug ist, um alles wieder in Ordnung zu bringen.
-
-Wenn man Jesus so begegnet, will man nie wieder wegschauen.
-
-Jesus gewinnt, und er liebt uns.
+Da war eine verschlossene Schriftrolle. Wer konnte sie öffnen? Johannes weinte. „Wein nicht“, sagte einer. „Der Löwe hat gesiegt!“ Und Johannes sah ein Lamm. Das Lamm nahm die Rolle, und alle sangen.
 
 {{< story_links base="/quick/content/worship" appl="/appl/content/worship" expl="/expl/content/worship/worship-in-the-throne-room" kids="/kids/early-childhood/03-the-best-party-in-heaven" >}}
 
 ## Die Siegel (Kapitel 6) {#seals}
 
-Eine Schriftrolle hatte sieben Siegel, wie sieben Schlösser. Eins nach dem anderen öffnete sich.
+Das Lamm öffnete die Siegel an der Rolle, eins nach dem anderen. Pferde ritten los: ein weißes, ein rotes, ein schwarzes und ein fahles. Schwere Zeiten kamen auf die Erde.
 
-Jedes Mal passierte etwas auf der Erde. Ein falscher König versuchte, die Menschen auszutricksen. Es gab Streit. Es gab nicht genug zu essen. Es war eine schwere Zeit.
-
-Aber Gottes Leute, die gestorben waren, riefen zu ihm, und Gott sagte: „Wartet noch ein kleines bisschen. Ich sehe euch. Ich habe euch nicht vergessen.“
-
-Jesus gewinnt, und er liebt uns.
+Gottes Leute, die gestorben waren, fragten: „Wie lange noch?“ Gott gab ihnen weiße Kleider und sagte: „Ruht noch ein bisschen.“
 
 {{< story_links base="/quick/content/seals" appl="/appl/content/seals" expl="/expl/content/seals/the-mystery-of-the-four-horse-men" kids="/kids/early-childhood/05-the-horses-are-not-the-boss" >}}
 
 ## Die Armee Gottes (Kapitel 7) {#army}
 
-Bevor alles noch schwerer wurde, tat Gott etwas Wunderbares. Er setzte sein Zeichen auf all seine Leute, wie einen besonderen Aufkleber auf jeden Einzelnen, damit jeder wusste: „Du gehörst mir.“
+Dann setzte Gott sein Zeichen auf die Stirn seiner Leute. So sah man: Sie gehören zu ihm.
 
-Das ist Gottes Armee. Aber sie kämpft nicht mit Schwertern. Sie kämpft, indem sie Gott liebt und ihn nie loslässt.
+Johannes sah so viele Menschen, dass niemand sie zählen konnte, aus allen Ländern. Sie trugen Weiß und winkten mit Palmzweigen.
 
-Egal was passiert, Gottes Leute wissen schon, auf welcher Seite sie stehen.
-
-Jesus gewinnt, und er liebt uns.
+Das Lamm wird ihr Hirte sein. Gott wird alle ihre Tränen abwischen.
 
 {{< story_links base="/quick/content/army" appl="/appl/content/army" expl="/expl/content/army/the-end-time-and-the-great-tribulation" kids="/kids/early-childhood/06-god-counts-every-one-of-us" >}}
 
 ## Die Posaunen (Kapitel 8-9) {#trumpets}
 
-Laute Posaunen erklangen, eine nach der anderen. Die Welt wackelte. Dinge, auf die die Menschen vertrauten, wie Essen und Geld, funktionierten nicht mehr so, wie sie wollten.
+Im Himmel wurde es ganz still. Die Gebete von Gottes Leuten stiegen zu ihm auf.
 
-Man könnte meinen, jetzt würden alle innehalten und fragen: „Was zählt wirklich?“ Aber die meisten Menschen hielten stattdessen nur noch fester an den falschen Dingen fest.
-
-Ein schwerer Tag allein kann ein Herz nicht verändern. Nur Jesus kann ein Herz wirklich verändern.
-
-Jesus gewinnt, und er liebt uns, egal was passiert.
+Dann bliesen sieben Engel sieben Posaunen. Die Erde bebte, und der Himmel wurde dunkel. Gott rief die Menschen, zu ihm zurückzukommen. Aber viele hörten nicht.
 
 {{< story_links base="/quick/content/trumpets" appl="/appl/content/trumpets" expl="/expl/content/trumpets/the-trumpets-in-revelation" kids="/kids/early-childhood/07-loud-trumpets-big-warnings" >}}
 
 ## Die kleine Schriftrolle (Kapitel 10) {#scroll}
 
-Schwere Zeiten konnten die Herzen der Menschen nicht heilen. Aber etwas anderes konnte es.
+Ein riesengroßer Engel kam herab, mit einem Regenbogen über dem Kopf. Er stand mit einem Fuß auf dem Meer und mit einem auf dem Land.
 
-Ein Engel gab Johannes eine kleine Schriftrolle und sagte: „Iss sie.“ Johannes aß sie, und sie schmeckte süß in seinem Mund.
-
-Die Schriftrolle war ein wunderschönes Geheimnis: Gottes Geschichte ist wahr, und am Ende wird alles gut. Das ist süßer als alles andere.
-
-Jesus gewinnt, und er liebt uns.
+Er gab Johannes eine kleine Schriftrolle zu essen. Sie schmeckte süß wie Honig, und dann wurde sein Bauch sauer. Johannes hatte noch mehr zu erzählen.
 
 {{< story_links base="/quick/content/scroll" appl="/appl/content/scroll" expl="/expl/content/scroll/the-little-scroll" kids="/kids/early-childhood/08-a-sweet-and-sour-scroll" >}}
 
 ## Die zwei Zeugen (Kapitel 11) {#witnesses}
 
-Zwei mutige Helfer erzählten allen von Jesus. Sie hatten keine Angst.
+Gott schickte zwei Freunde, die den Menschen von ihm erzählten. Manchen gefiel das nicht. Ein Tier tötete die beiden, und die Leute freuten sich.
 
-Ein paar Bösewichte versuchten, sie aufzuhalten, und eine Zeit lang sah es so aus, als hätten die Bösewichte gewonnen.
-
-Aber dann — Überraschung! Die beiden Helfer standen wieder auf!
-
-So geht Jesu Geschichte immer: eine Zeit lang sieht es schwer aus, und dann wird am Ende alles gut.
-
-Jesus gewinnt, und er liebt uns.
+Aber Gott machte sie wieder lebendig! Sie standen auf und stiegen in einer Wolke zum Himmel.
 
 {{< story_links base="/quick/content/witnesses" appl="/appl/content/witnesses" expl="/expl/content/witnesses/the-two-witnesses" kids="/kids/early-childhood/09-brave-helpers" >}}
 
 ## Der Sieg von Jesus (Kapitel 12) {#jesus}
 
-Johannes sah eine wunderschöne Mama mit einem neuen Baby. Ein großer Drache wollte etwas Gruseliges versuchen — er wollte dem Baby wehtun.
+Johannes sah eine Frau, mit der Sonne bekleidet, mit zwölf Sternen auf dem Kopf. Sie bekam einen kleinen Jungen, einen König.
 
-Aber Gott holte das Baby schnell hinauf in den Himmel, sicher und wohlbehalten! Der Drache kämpfte im Himmel — und verlor! Er wurde weit weg hinuntergeworfen.
+Ein roter Drache wollte ihm wehtun. Aber Gott brachte das Kind sicher zu seinem Thron, und auch die Frau beschützte er.
 
-Der Drache war wütend, aber er konnte nicht gewinnen. Jesus hatte ihn schon besiegt.
-
-Jesus gewinnt, und er liebt uns.
+Der Drache wurde aus dem Himmel geworfen. Er hat verloren!
 
 {{< story_links base="/quick/content/jesus" appl="/appl/content/jesus" expl="/expl/content/jesus/a-different-christmas-story" kids="/kids/early-childhood/10-a-different-christmas-story" >}}
 
 ## Der Drache und die zwei Tiere (Kapitel 13) {#beasts}
 
-Der Drache versuchte es immer wieder, aber er gewann nie. Er versuchte, Jesus wehzutun — und scheiterte. Er versuchte, im Himmel zu bleiben — und wurde hinausgeworfen.
+Ein Tier kam aus dem Meer und ein anderes aus der Erde. Sie wollten, dass alle das Tier anbeten statt Gott.
 
-Also versuchte er neue Tricks: zwei Fantasiemonster, eins stark und laut, eins hinterlistig. Sie sahen gruselig aus, aber sie waren nur Fantasie und machten nur den echten König nach.
-
-Fantasiedinge halten nie lange. Nur Jesus gewinnt für immer.
-
-Jesus gewinnt, und er liebt uns.
+Gottes Leute sagten Nein. Sie blieben beim Lamm.
 
 {{< story_links base="/quick/content/beasts" appl="/appl/content/beasts" expl="/expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation" kids="/kids/early-childhood/11-the-copycat-villain" >}}
 
 ## Die zwei Ernten (Kapitel 14) {#harvest}
 
-Jesus hatte den großen Sieg schon lange gewonnen. Jetzt standen seine Freunde auf einem Meer, das glitzerte wie Glas, und sie sangen und sangen, weil sie ihm nahegeblieben waren.
+Das Lamm stand mit seinen Leuten auf einem Berg, und sie sangen ein neues Lied.
 
-Manche Menschen hatten sich für den Bösewicht entschieden, statt für Jesus. Das war traurig. Aber jeder, der Jesus liebte, durfte für immer mit ihm singen.
-
-Jesus gewinnt, und er liebt uns.
+Dann kam die Erntezeit. Gott holte die gute Ernte ein, wie ein Bauer. Und Gott wird allem Bösen ein Ende machen.
 
 {{< story_links base="/quick/content/harvest" appl="/appl/content/harvest" expl="/expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation" kids="/kids/early-childhood/12-faithful-even-when-its-hard" >}}
 
 ## Die Zornschalen (Kapitel 15-16) {#bowls}
 
-Die Pläne des Bösewichts fielen einer nach dem anderen in sich zusammen, wie wegspülende Sandburgen. Alles Falsche und Unechte konnte nicht mehr bestehen.
+Gottes Freunde standen an einem Meer wie aus Glas und sangen: „Groß und wunderbar sind deine Taten, Herr!“
 
-Die Heere der Erde versammelten sich, ganz sicher, dass sie gewinnen würden. Aber sie waren schon besiegt — sie wussten es nur noch nicht.
-
-Jesus gewinnt, und er liebt uns.
+Engel gossen sieben Schalen aus. Das böse Reich wurde dunkel und wackelte. Eine Stimme sagte: „Es ist geschehen!“
 
 {{< story_links base="/quick/content/bowls" appl="/appl/content/bowls" expl="/expl/content/bowls/the-bowls-of-wrath" kids="/kids/early-childhood/13-bad-things-dont-win" >}}
 
 ## Die Hure (Kapitel 17-19) {#harlot}
 
-Es gab eine falsche Königin, die sich fein und glitzernd anzog. Sie versuchte, die Menschen auszutricksen, damit sie ihr folgten statt Jesus.
+Es gab eine große, stolze Stadt namens Babel. Sie tat Gottes Leuten weh. Sie stürzte ein und war weg.
 
-Aber darunter war sie gar nicht schön. Ihre Tricks funktionierten nicht, und sie fielen in sich zusammen.
+Da riefen alle im Himmel: „Halleluja!“ Es war Zeit für die Hochzeit des Lammes.
 
-Jetzt war der Weg endlich frei, damit der echte König und sein Volk endlich zusammen sein konnten.
-
-Jesus gewinnt, und er liebt uns.
+Jesus kam auf einem weißen Pferd. Sein Name ist König aller Könige. Die Tiere konnten nicht gewinnen.
 
 {{< story_links base="/quick/content/harlot" appl="/appl/content/harlot" expl="/expl/content/harlot/who-is-the-harlot-babylon-part-1" kids="/kids/early-childhood/13-bad-things-dont-win" >}}
 
 ## Die tausend Jahre (Kapitel 20) {#1000y}
 
-Auch als es so aussah, als würden Gottes Leute verlieren, gewannen sie in Wirklichkeit die ganze Zeit, zusammen mit Jesus.
+Ein Engel fesselte den Drachen mit einer großen Kette. Die Freunde von Jesus lebten und regierten tausend Jahre mit ihm.
 
-Dann kam eine große, gerechte Überprüfung. Jeder, der Jesus liebt, darf für immer bei ihm leben, und Jesus sorgt dafür, dass alles gerecht und richtig ist.
-
-Jesus gewinnt, und er liebt uns.
+Dann wurde der Drache für immer weggeworfen. Gott öffnete die Bücher und das Buch des Lebens. Sogar der Tod wurde weggeworfen!
 
 {{< story_links base="/quick/content/1000y" appl="/appl/content/1000y" expl="/expl/content/1000y/the-thousand-year-kingdom" kids="/kids/early-childhood/14-a-thousand-years-of-jesus-being-king" >}}
 
 ## Der neue Himmel und die neue Erde (Kapitel 21-22) {#paradise}
 
-Dann kam der schönste Teil! Eine wunderschöne Stadt kam vom Himmel herab, geschmückt wie eine Braut an ihrem Hochzeitstag.
+Johannes sah einen neuen Himmel und eine neue Erde. Eine wunderschöne Stadt kam von Gott herab, wie eine Braut.
 
-Eine große, warme Stimme sagte: „Schau! Ich wohne jetzt bei meinen Leuten. Ich wische jede Träne weg. Kein Weinen mehr. Kein Aua mehr. Nie wieder Abschied.“
+Gott sagte: „Jetzt wohne ich bei meinen Leuten. Ich wische jede Träne ab. Kein Weinen mehr, keine Schmerzen mehr, kein Sterben mehr.“
 
-Die Stadt glitzerte mit Edelsteinen, goldenen Straßen und Toren aus Perlen. Ein klarer Fluss floss mitten hindurch, mit Bäumen voller leckerer Früchte.
+Die Stadt hatte Tore aus Perlen und Straßen aus Gold. Es wurde nie dunkel. Dort floss ein Fluss des Lebens, und daneben wuchs der Baum des Lebens.
 
-Jeder, der Jesus liebt, darf dort wohnen, sicher und glücklich, für immer und immer.
-
-Jesus gewinnt, und er liebt uns. Für immer und immer.
+Jesus sagt: „Ich komme bald!“ Und wir sagen: „Komm, Herr Jesus!“
 
 {{< story_links base="/quick/content/paradise" appl="/appl/content/paradise" expl="/expl/content/paradise/the-new-jerusalem" kids="/kids/early-childhood/16-our-new-home-the-new-jerusalem" >}}

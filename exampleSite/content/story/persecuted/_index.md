@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: For Those Who Are Paying the Price"
 linkTitle: "For Those Paying the Price (persecution)"
 weight: 230

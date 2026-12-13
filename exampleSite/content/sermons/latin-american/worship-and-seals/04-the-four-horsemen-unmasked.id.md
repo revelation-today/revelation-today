@@ -45,7 +45,7 @@ Tuhan?" (6:9-11) — kedoknya sudah terlepas.
 
 Inilah satu titik kontak paling penting dari seluruh seri ini dengan sebuah gerakan yang banyak
 dari kalian besar di dalamnya, pernah duduk di bawah pengajarannya, atau memiliki anggota
-keluarga yang sangat berkomitmen padanya: ajaran kemakmuran. Seluruh strategi penunggang pertama
+keluarga yang sangat berkomitmen padanya: ajaran Gerakan Iman. Seluruh strategi penunggang pertama
 adalah untuk terlihat persis seperti iman yang penuh kemenangan — sebuah mahkota, sebuah
 penaklukan, catatan kemenangan yang tak terputus — sambil diam-diam menghilangkan salib,
 menghilangkan pengorbanan, menghilangkan Anak Domba yang disembelih yang baru saja dinyatakan

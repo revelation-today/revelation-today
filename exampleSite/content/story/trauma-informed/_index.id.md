@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Kisahnya: Di Sini Kamu Aman"
 linkTitle: "Di Sini Kamu Aman (setelah kekerasan)"
 weight: 210

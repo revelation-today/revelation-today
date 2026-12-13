@@ -2,7 +2,7 @@
 title: Hoş geldiniz
 weight: 1
 prev: /welcome/teaser
-next: /story/general/tour
+next: /quick/tour
 ignore: true
 ---
 
@@ -13,9 +13,9 @@ Kendi başınıza gezmeyi mi tercih edersiniz? Menüyü ya da sayfanın üstünd
 
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
-    title="Hikaye"
-    link="../story/tour"
-    subtitle="Şiirsel sözlerle. Yaklaşık on dakika."
+    title="Yeniden Anlatım"
+    link="../story"
+    subtitle="Çocuklar ve gençler için."
     icon="book-open"
   >}}
   {{< hextra/feature-card

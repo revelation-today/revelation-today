@@ -25,8 +25,8 @@ layout: hextra-home
 
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
-    title="Poetic story"
-    subtitle="The whole book in a few minutes, told as one story."
+    title="Retold"
+    subtitle="Revelation told again as one story, for children and teenagers."
     icon="book-open"
     link="story"
   >}}

@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Hikâye: Perdesi Aralanan Liturya"
 linkTitle: "Perdesi Aralanan Liturya (Katolik/Ortodoks)"
 weight: 310

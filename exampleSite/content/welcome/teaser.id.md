@@ -36,7 +36,7 @@ Tidak ada satu pun dari ini yang disajikan sebagai kata terakhir. Situs ini adal
 
 Anda tidak harus membaca situs ini dari awal sampai akhir, dan Anda pasti tidak harus membaca semuanya. Pilih saja kedalaman yang sesuai dengan kebutuhan Anda sekarang:
 
-- **Kisah puitis** - seluruh kitab dalam sekitar sepuluh menit, diceritakan sederhana sebagai satu kisah yang mengalir.
+- **Diceritakan Ulang** - seluruh kitab diceritakan ulang sebagai satu kisah yang mengalir, untuk anak-anak dan remaja.
 - **Penjelasan singkat** - bagian demi bagian, dengan bahasa sederhana, dengan latar belakang sejarah secukupnya.
 - **Khotbah** - pesan lengkap, siap untuk dikhotbahkan atau diajarkan, termasuk versi yang disesuaikan untuk berbagai kalangan.
 - **Penjelasan mendalam** - penjelasan lengkap dengan sumber, untuk kapan pun Anda ingin mendalami suatu bagian tertentu.

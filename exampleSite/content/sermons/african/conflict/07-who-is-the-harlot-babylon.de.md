@@ -10,7 +10,7 @@ next: /sermons/african/worship-and-seals/08-the-144000-and-the-great-tribulation
 
 ## Die wichtigste Einheit dieser Reihe
 
-Von allem, was die Offenbarung anspricht, ist dies dasjenige, das am direktesten und persönlichsten in viele unserer Gemeinden heute hineinspricht. In einer Region, in der die Lehre von Gesundheit und Wohlstand vielerorts keine Randposition, sondern nahe am Mainstream des unabhängigen und pfingstlich-charismatischen Christentums ist, zielt der Stoff der Offenbarung über die Hure Babel mit verblüffender Präzision genau auf dieses Gebiet. Das ist kein Angriff auf irgendjemanden in diesem Raum. Es ist eine Einladung, das, was uns gelehrt wurde, von Gott zu erwarten, an dem zu prüfen, was die Schrift tatsächlich verspricht.
+Von allem, was die Offenbarung anspricht, ist dies dasjenige, das am direktesten und persönlichsten in viele unserer Gemeinden heute hineinspricht. In einer Region, in der die Lehre der Glaubensbewegung vielerorts keine Randposition, sondern nahe am Mainstream des unabhängigen und pfingstlich-charismatischen Christentums ist, zielt der Stoff der Offenbarung über die Hure Babel mit verblüffender Präzision genau auf dieses Gebiet. Das ist kein Angriff auf irgendjemanden in diesem Raum. Es ist eine Einladung, das, was uns gelehrt wurde, von Gott zu erwarten, an dem zu prüfen, was die Schrift tatsächlich verspricht.
 
 ## Ein überfülltes Kapitel, ein klares Bild
 
@@ -28,11 +28,11 @@ Das entstammt einem langen alttestamentlichen Muster. Juda, Tyrus, Ninive, Israe
 
 ## Der direkte Zusammenstoß
 
-Sprechen wir das offen aus, denn die Offenbarung tut es auch. Das Kernangebot der Hure ist genau das, was die Lehre von Gesundheit und Wohlstand anbietet: Reichtum und Sicherheit als sichtbarer Beweis göttlicher Gunst, Segen losgelöst von Bundestreue, Glanz, aufgebaut auf einem Fundament, das der Text sorgfältig als Gewalt, Ungerechtigkeit und Götzendienst beschreibt, so elegant es auch verpackt sein mag.
+Sprechen wir das offen aus, denn die Offenbarung tut es auch. Das Kernangebot der Hure ist genau das, was die Lehre der Glaubensbewegung anbietet: Reichtum und Sicherheit als sichtbarer Beweis göttlicher Gunst, Segen losgelöst von Bundestreue, Glanz, aufgebaut auf einem Fundament, das der Text sorgfältig als Gewalt, Ungerechtigkeit und Götzendienst beschreibt, so elegant es auch verpackt sein mag.
 
 Schau dir ihre Frachtliste in Kapitel 18 an — Gold, Edelsteine, feines Leinen, Gewürze, und dann, direkt daneben, ohne jede Trennung in der Liste: "Menschenseelen" beziehungsweise Menschen, die als Sklaven verkauft werden (Offenbarung 18,13). Menschen, behandelt wie eine weitere Handelsware neben Zimt und Vieh. Das ist es, was geschieht, wo immer Wohlstand und Sicherheit zum Maßstab für Gottes Segen werden: Menschen selbst werden irgendwann entbehrlich im Dienst des Systems.
 
-Sie sieht sich selbst als unantastbar: "Ich sitze als Königin und bin keine Witwe, und Leid werde ich nicht sehen" (Offenbarung 18,7). Das ist die Sprache absoluter, dauerhafter Sicherheit durch Reichtum — genau die Zuversicht, die die Wohlstandslehre als Kennzeichen echten Glaubens anbietet. Und ihr Fall kommt ohne Vorwarnung, in einer einzigen Stunde (Offenbarung 18,10.17.19) — denn alles, was auf wankender weltlicher Macht aufgebaut ist statt auf Gott, bricht ohne Ankündigung zusammen, sobald sich die stützenden Bündnisse ändern.
+Sie sieht sich selbst als unantastbar: "Ich sitze als Königin und bin keine Witwe, und Leid werde ich nicht sehen" (Offenbarung 18,7). Das ist die Sprache absoluter, dauerhafter Sicherheit durch Reichtum — genau die Zuversicht, die die Lehre der Glaubensbewegung als Kennzeichen echten Glaubens anbietet. Und ihr Fall kommt ohne Vorwarnung, in einer einzigen Stunde (Offenbarung 18,10.17.19) — denn alles, was auf wankender weltlicher Macht aufgebaut ist statt auf Gott, bricht ohne Ankündigung zusammen, sobald sich die stützenden Bündnisse ändern.
 
 ## Wessen Sicherheit kaufst du dir eigentlich?
 

@@ -25,8 +25,8 @@ layout: hextra-home
 
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
-    title="Şiirsel hikâye"
-    subtitle="Bütün kitap birkaç dakikada, tek bir hikâye olarak."
+    title="Yeniden Anlatım"
+    subtitle="Vahiy tek bir hikâye olarak yeniden anlatılıyor, çocuklar ve gençler için."
     icon="book-open"
     link="story"
   >}}

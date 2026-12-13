@@ -2,7 +2,7 @@
 title: Willkommen
 weight: 1
 prev: /welcome/teaser
-next: /story/general/tour
+next: /quick/tour
 ignore: true
 ---
 
@@ -13,9 +13,9 @@ Lieber auf eigene Faust umsehen? Nimm das Menü oder die Suche oben auf der Seit
 
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
-    title="Die Geschichte"
-    link="../story/tour"
-    subtitle="In poetischen Worten. Etwa zehn Minuten."
+    title="Nacherzählt"
+    link="../story"
+    subtitle="Für Kinder und Jugendliche."
     icon="book-open"
   >}}
   {{< hextra/feature-card

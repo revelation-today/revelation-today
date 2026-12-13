@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Die Geschichte: Für die, die den Preis bezahlen"
 linkTitle: "Für die, die den Preis bezahlen (Verfolgung)"
 weight: 230

@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Hikaye: İntikam değil, adalet"
 linkTitle: "İntikam Değil, Adalet (şiddet imgeleri)"
 weight: 240

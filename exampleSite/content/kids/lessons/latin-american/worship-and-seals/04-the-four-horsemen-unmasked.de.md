@@ -93,7 +93,7 @@ Hilf mir, dir zu vertrauen, auch an Tagen, die nicht leicht sind. Amen."
 Das ist eine der Einheiten, die besondere Sorgfalt verdienen. Haltet die Korrektur warm und
 positiv — "echte Sicherheit kommt von Jesus, nicht von Sachen" — statt eine bestimmte Kirche,
 einen Prediger oder eine Lehre zu benennen oder zu kritisieren, die ein Kind von zu Hause
-kennen könnte. Viele Kinder hier haben vielleicht Verwandte, die Wohlstandslehre in gutem
+kennen könnte. Viele Kinder hier haben vielleicht Verwandte, die Lehre der Glaubensbewegung in gutem
 Glauben vertreten; das Ziel ist, ein tieferes, wahreres Bild von Sicherheit in Jesus zu
 pflanzen, nicht einem Kind das Gefühl zu geben, seine Familie liege falsch. Wenn Kinder
 bestimmte Versprechen erwähnen, die sie gehört haben (Gesundheit, Reichtum, immer gewinnen),

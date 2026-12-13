@@ -57,7 +57,7 @@ really happening (see Revelation 13:4, 7, 10, 13–14, 16–17; 17:6). But the c
 
 ## Naming the collision directly
 
-This is where we need to be plain rather than vague. The prosperity gospel — the teaching that
+This is where we need to be plain rather than vague. Word of Faith teaching — the teaching that
 faith reliably produces wealth and health, that financial giving functions as a kind of
 spiritual transaction guaranteeing return, that a leader's visible wealth is itself evidence of
 God's anointing — is, functionally, the harlot's offer wearing modern clothes. Not because

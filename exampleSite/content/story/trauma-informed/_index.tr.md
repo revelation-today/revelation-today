@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Hikaye: Burada Güvendesin"
 linkTitle: "Burada Güvendesin (şiddet sonrası)"
 weight: 210

@@ -87,7 +87,7 @@ olmayan günlerde bile sana güvenmeme yardım et. Amin."
 
 Bu, ekstra özen gerektiren oturumlardan biri. Düzeltmeyi sıcak ve olumlu tutun — "gerçek güvenlik
 eşyadan değil, İsa'dan gelir" — bir çocuğun evinden tanıyabileceği belirli bir kiliseyi, vaizi ya
-da öğretiyi adlandırmak ya da eleştirmek yerine. Buradaki birçok çocuğun refah öğretisini iyi
+da öğretiyi adlandırmak ya da eleştirmek yerine. Buradaki birçok çocuğun İman Hareketi öğretisini iyi
 niyetle benimsemiş akrabaları olabilir; amaç bir çocuğa ailesinin yanlış olduğunu hissettirmek
 değil, İsa'da daha derin, daha gerçek bir güvenlik resmi ekmektir. Çocuklar duydukları belirli
 vaatlerden (sağlık, zenginlik, her zaman kazanmak) bahsederse, arkalarındaki iyi isteği (iyi

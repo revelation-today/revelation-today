@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: You Are There"
 linkTitle: "You Are There (present tense)"
 weight: 320

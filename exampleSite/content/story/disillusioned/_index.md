@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: For When It Looks Like Nothing Changes"
 linkTitle: "When Nothing Changes (disillusionment)"
 weight: 220

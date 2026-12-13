@@ -44,7 +44,7 @@ Aufschrei der Märtyrer: „Wie lange noch, Herr?" (6,9–11) – die Maske ist 
 
 Das ist der wichtigste Berührungspunkt dieser ganzen Reihe mit einer Bewegung, mit der viele
 von euch aufgewachsen sind, unter der ihr gesessen habt oder deren Anhänger in eurer Familie
-zu finden sind: die Wohlstandslehre. Die ganze Strategie des ersten Reiters besteht darin,
+zu finden sind: die Lehre der Glaubensbewegung. Die ganze Strategie des ersten Reiters besteht darin,
 genau wie triumphierender Glaube auszusehen – eine Krone, ein Sieg, eine ununterbrochene
 Erfolgsbilanz – während er leise das Kreuz auslässt, die Kosten auslässt, das geschlachtete
 Lamm auslässt, das gerade ein Kapitel zuvor als der wahre König offenbart wurde. Er bietet

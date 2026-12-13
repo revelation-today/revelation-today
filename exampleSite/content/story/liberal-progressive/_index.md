@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: Justice, Not Vengeance"
 linkTitle: "Justice, Not Vengeance (violent imagery)"
 weight: 240

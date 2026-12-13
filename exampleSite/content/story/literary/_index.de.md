@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Die Geschichte: Echos und Fäden"
 linkTitle: "Echos und Fäden (wer Daniel/Ezechiel kennt)"
 weight: 340

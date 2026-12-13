@@ -36,7 +36,7 @@ None of this is presented as the final word. This site is one honest attempt to 
 
 You don't have to read this site start to finish, and you definitely don't have to read everything. Pick whatever depth fits what you need right now:
 
-- **The poetic story** - the whole book in about ten minutes, told simply as one continuous story.
+- **Retold** - the whole book told again as one continuous story, for children and teenagers.
 - **The quick walkthrough** - section by section, in plain language, with just enough historical background built in.
 - **Sermons** - full messages, ready to preach or teach from, including versions adapted for different audiences.
 - **The explanation** - the full, footnoted explanation, for whenever you want to go further into any particular passage.

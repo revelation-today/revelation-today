@@ -80,6 +80,6 @@ This is the most important session in the whole series for extra care — keep t
 warm and positive, exactly as phrased above ("real security comes from Jesus, not stuff"),
 rather than naming or attacking any specific church, preacher, or teaching a child might
 recognize from their own family. Many children here have relatives who love Jesus and also hold
-prosperity teaching in good faith; nothing here should suggest their family is bad or wrong.
+Word of Faith teaching in good faith; nothing here should suggest their family is bad or wrong.
 The goal is simply to plant a picture of true, lasting security in Jesus that stands ready
 whenever a child later encounters teaching that equates money or success with God's love.

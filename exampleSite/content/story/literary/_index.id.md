@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Kisah Itu: Gema dan Benang"
 linkTitle: "Gema dan Benang (jika tahu Daniel/Yehezkiel)"
 weight: 340

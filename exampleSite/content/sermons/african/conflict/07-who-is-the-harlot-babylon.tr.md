@@ -10,7 +10,7 @@ next: /sermons/african/worship-and-seals/08-the-144000-and-the-great-tribulation
 
 ## Bu dizinin en önemli oturumu
 
-Vahiy'in ele aldığı her şey arasında, bu bugün birçok kilisemize en doğrudan ve en kişisel konuşan oturumdur. Sağlık ve zenginlik öğretisinin, birçok yerde bağımsız ve Pentekostal-karizmatik Hristiyanlığın kenarında değil, ana akımına yakın olduğu bir bölgede, Vahiy'in fahişe Babil materyali tam olarak bu alana şaşırtıcı bir kesinlikle nişan alır. Bu, bu odadaki hiç kimseye bir saldırı değildir. Tanrı'dan beklemeyi öğrendiklerimizi, Kutsal Yazılar'ın gerçekte vaat ettikleriyle sınamaya bir davettir.
+Vahiy'in ele aldığı her şey arasında, bu bugün birçok kilisemize en doğrudan ve en kişisel konuşan oturumdur. İman Hareketi öğretisinin, birçok yerde bağımsız ve Pentekostal-karizmatik Hristiyanlığın kenarında değil, ana akımına yakın olduğu bir bölgede, Vahiy'in fahişe Babil materyali tam olarak bu alana şaşırtıcı bir kesinlikle nişan alır. Bu, bu odadaki hiç kimseye bir saldırı değildir. Tanrı'dan beklemeyi öğrendiklerimizi, Kutsal Yazılar'ın gerçekte vaat ettikleriyle sınamaya bir davettir.
 
 ## Kalabalık bir bölüm, tek net bir tablo
 
@@ -28,11 +28,11 @@ Bu, uzun bir Eski Antlaşma örüntüsünden alınmıştır. Yahuda, Sur, Ninova
 
 ## Doğrudan çarpışma
 
-Bunu açıkça söyleyelim, çünkü Vahiy de öyle yapıyor. Fahişenin temel teklifi, tam olarak sağlık ve zenginlik öğretisinin sunduğu şeydir: zenginlik ve güvenlik, ilahi lütfun görünür kanıtı olarak, antlaşma sadakatinden ayrılmış bereket, ne kadar zarif giydirilmiş olursa olsun metnin şiddet, adaletsizlik ve putperestlik olarak dikkatle tanımladığı bir temel üzerine kurulmuş gösteriş.
+Bunu açıkça söyleyelim, çünkü Vahiy de öyle yapıyor. Fahişenin temel teklifi, tam olarak İman Hareketi öğretisinin sunduğu şeydir: zenginlik ve güvenlik, ilahi lütfun görünür kanıtı olarak, antlaşma sadakatinden ayrılmış bereket, ne kadar zarif giydirilmiş olursa olsun metnin şiddet, adaletsizlik ve putperestlik olarak dikkatle tanımladığı bir temel üzerine kurulmuş gösteriş.
 
 18. bölümdeki yük listesine bakın — altın, mücevher, ince keten, baharat, ve hemen yanında, listede hiçbir ayrım yapılmadan: "köle olarak satılan insanlar" (Vahiy 18:13). İnsanlar, tarçın ve sığırın yanında bir emtia daha olarak muamele görür. Zenginlik ve güvenlik Tanrı'nın bereketinin ölçüsü haline geldiğinde olan budur: insanların kendileri sonunda sistemin hizmetinde harcanabilir hale gelir.
 
-Kendini dokunulmaz görür: "Kraliçe gibi tahtta oturuyorum, dul değilim ve asla yas tutmayacağım" (Vahiy 18:7). Bu, zenginlik yoluyla mutlak, kalıcı güvenlik dilidir — tam olarak refah öğretisinin gerçek imanın işareti olarak sunduğu güven. Ve düşüşü uyarı olmaksızın, tek bir saatte gelir (Vahiy 18:10, 17, 19) — çünkü Tanrı üzerine değil, kayan dünyevi güç üzerine kurulan her şey, onu destekleyen ittifaklar değiştiği anda haber vermeden çöker.
+Kendini dokunulmaz görür: "Kraliçe gibi tahtta oturuyorum, dul değilim ve asla yas tutmayacağım" (Vahiy 18:7). Bu, zenginlik yoluyla mutlak, kalıcı güvenlik dilidir — tam olarak İman Hareketi öğretisinin gerçek imanın işareti olarak sunduğu güven. Ve düşüşü uyarı olmaksızın, tek bir saatte gelir (Vahiy 18:10, 17, 19) — çünkü Tanrı üzerine değil, kayan dünyevi güç üzerine kurulan her şey, onu destekleyen ittifaklar değiştiği anda haber vermeden çöker.
 
 ## Gerçekte kimin güvenliğini satın alıyorsunuz?
 

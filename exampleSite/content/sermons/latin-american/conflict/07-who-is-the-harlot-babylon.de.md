@@ -62,7 +62,7 @@ Aber die Gemeinde ist immer in Gefahr, in ihre Umlaufbahn hineingezogen zu werde
 
 ## Die Kollision direkt benennen
 
-Hier müssen wir deutlich statt vage sein. Die Wohlstandslehre – die Lehre, dass Glaube
+Hier müssen wir deutlich statt vage sein. Die Lehre der Glaubensbewegung – die Lehre, dass Glaube
 verlässlich Reichtum und Gesundheit hervorbringt, dass finanzielles Geben als eine Art
 geistliche Transaktion mit garantierter Rendite funktioniert, dass der sichtbare Reichtum
 eines Leiters selbst der Beweis für Gottes Salbung ist – ist, funktional betrachtet, das

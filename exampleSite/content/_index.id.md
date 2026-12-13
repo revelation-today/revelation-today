@@ -25,8 +25,8 @@ layout: hextra-home
 
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
-    title="Kisah puitis"
-    subtitle="Seluruh kitab dalam beberapa menit, diceritakan sebagai satu kisah."
+    title="Diceritakan Ulang"
+    subtitle="Kitab Wahyu diceritakan ulang sebagai satu kisah, untuk anak-anak dan remaja."
     icon="book-open"
     link="story"
   >}}

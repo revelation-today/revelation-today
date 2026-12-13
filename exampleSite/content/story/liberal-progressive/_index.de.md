@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Die Geschichte: Gerechtigkeit, nicht Rache"
 linkTitle: "Gerechtigkeit, nicht Rache (Gewaltbilder)"
 weight: 240

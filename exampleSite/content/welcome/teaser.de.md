@@ -36,7 +36,7 @@ Nichts davon wird als letztes Wort präsentiert. Diese Seite ist ein ehrlicher V
 
 Du musst diese Seite nicht von Anfang bis Ende lesen, und du musst schon gar nicht alles lesen. Wähle die Tiefe, die gerade zu dir passt:
 
-- **Die poetische Geschichte** - das ganze Buch in etwa zehn Minuten, einfach als eine durchgehende Geschichte erzählt.
+- **Nacherzählt** - das ganze Buch als eine durchgehende Geschichte nacherzählt, für Kinder und Jugendliche.
 - **Der Schnelldurchlauf** - Abschnitt für Abschnitt, in einfacher Sprache, mit gerade so viel historischem Hintergrund wie nötig.
 - **Predigten** - fertige Botschaften, direkt zum Predigen oder Lehren, inklusive Fassungen für unterschiedliche Zielgruppen.
 - **Die Erklärung** - die vollständige, mit Quellen belegte Erklärung, für wann immer du bei einer bestimmten Passage tiefer einsteigen willst.

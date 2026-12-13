@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Hikaye: Yankılar ve İplikler"
 linkTitle: "Yankılar ve İplikler (Daniel/Hezekiel bilenlere)"
 weight: 340

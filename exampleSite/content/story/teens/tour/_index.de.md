@@ -6,315 +6,292 @@ next: /welcome/done_story
 docType: story
 ---
 
-
-Vergiss die Filme mit Countdown-Uhren und geheimen Codes, die in den Nachrichten versteckt sind. Darum geht es hier nicht. Das ist eine Geschichte darüber, du selbst zu bleiben, während alle um dich herum still und ständig Druck machen, es nicht zu sein. Zehn Minuten. Keine Fußnoten. Nur die Geschichte.
+Die Offenbarung, von Anfang bis Ende nacherzählt. Nur die Geschichte.
 
 ## Wie alles begann
 
-Am Anfang atmete alles. Licht brach über dem Wasser auf, die Meere zogen sich zurück, und Gott kniete sich in den Dreck, formte einen Menschen und hauchte ihm seinen eigenen Atem ein. Adam öffnete die Augen in einem Garten voller Leben, und Gott gab ihm das Ganze - nicht, damit er es eifersüchtig bewacht, sondern damit er es führt.
-
-Eines stimmte nicht: Adam war allein. Also baute Gott aus Adams eigener Seite Eva, und für einen makellosen Moment war alles genau so, wie es sein sollte. Es hielt nicht an. Adam wollte das, was er bekommen hatte, mehr als den, der es ihm gegeben hatte. Eine kleine Entscheidung, und die Welt brach mittendurch.
-
-Aus dem Garten geworfen, bauten Adams Kinder sich eigene Gärten: Städte, Türme, Imperien, alles, um das Loch zu füllen, wo früher das Echte war. Gott ließ trotzdem nicht locker. Er fand einen Mann, Abraham, und sagte ihm, er solle alles Vertraute hinter sich lassen und ihm stattdessen vertrauen. Abraham sagte Ja, sogar als es ihn am Ende den Sohn kostete, auf den er ein Leben lang gewartet hatte. Aus ihm ließ Gott ein Volk wachsen: Israel.
+Gott machte Himmel und Erde, und es war gut. Er machte Menschen, einen Mann und eine Frau, gab ihnen einen Garten mit dem Baum des Lebens darin und ging dort mit ihnen umher. Sie wollten ihr eigener Gott sein. Sie hörten auf die Schlange, nahmen, was ihnen nicht gehörte, und verloren den Garten und den Baum.
 
 ## Die Verheißung
 
-Israel trug die Verheißung in sich, aber nicht ein anderes Skript. Würden sie am Ende die Geschenke mehr lieben als den, der sie gab, so wie Adam? Genau das taten sie. Generation um Generation drifteten sie ab, bis der Deal mit Gott in Trümmern lag und sie aus ihrem eigenen Land geschleift wurden, genau wie Adam einst aus seinem Garten getrieben worden war.
+Gott gab sie nicht auf. Er erwählte Abraham und versprach, durch ihn alle Familien der Erde zu segnen. Er führte Abrahams Kinder aus der Sklaverei in Ägypten und machte sie zu seinem Volk. Sie wandten sich immer wieder ab, und am Ende verloren sie auch ihr Land. Durch die Propheten versprach Gott einen König aus Davids Familie, ein neues Herz für sein Volk und ein Reich, das nie enden würde.
 
-Gott war noch nicht fertig. Er versprach einen Retter - jemanden, der ein Reich bauen würde, das niemand zum Einsturz bringen könnte, die Tür offen für jeden, der rein wollte.
+## Die Welt des Johannes (Hintergrund) {#background}
 
-## Der Deal, den alle angenommen haben (Hintergrund) {#background}
+Dann kam Jesus. Rom nagelte ihn an ein Kreuz, und am dritten Tag weckte Gott ihn von den Toten auf.
 
-Was dir niemand über Druck erzählt: Die Variante, die bei dir wirklich funktioniert, sieht nie nach Druck aus. Sie sieht aus wie eine Abkürzung, die alle anderen längst genommen haben.
+Einige Jahrzehnte später beherrschte Rom immer noch die Welt. Es hatte Straßen, Häfen, Soldaten und einen Kaiser, der sich gern anbeten ließ. In der Provinz Asia gehörte Mitmachen dazu, wenn man mit allen gut auskommen wollte: eine Prise Weihrauch, ein Festessen im Tempel eines Götzen, ein paar Worte des Lobes. Die Leute, die Jesus folgten, nannten ihn Herr, und diesen Namen konnten sie keinem anderen geben.
 
----
-
-Rom hatte ein Angebot, und es war ehrlich gesagt gut.
-
-Straßen, die funktionierten. Häfen, die funktionierten. Getreideschiffe, die ankamen. Zum ersten Mal seit Menschengedenken konnte man von einem Ende der Welt zum anderen reisen, ohne ausgeraubt zu werden, und irgendjemand hatte das für dich getan, und sein Gesicht war auf jeder Münze in deiner Tasche.
-
-Der Preis war ein Satz. *Caesar ist Herr.* Sag ihn auf dem Markt. Sag ihn beim Essen. Wirf im Vorbeigehen eine Prise Weihrauch auf die Glutpfanne am Tempeltor, lass deinen Namen abhaken, geh nach Hause.
-
-Drei Sekunden. Niemand glaubte es. Das war fast der Punkt - glauben war nie die Bedingung. **Sagen schon.**
-
-Du kennst das längst. Du hast Leute etwas nachsprechen sehen, was sie nicht für wahr hielten, weil der Raum sich schon geeinigt hatte und Widerspruch mehr gekostet hätte, als er wert war.
-
----
-
-Die Christen sagten es nicht.
-
-Nicht weil sie mutiger gewesen wären als alle anderen. Sondern weil sie von jemandem gehört hatten, den Rom auf die ganz gewöhnliche römische Art hingerichtet hatte - öffentlich, langsam, als Warnung - und der sich geweigert hatte, tot zu bleiben. Sie nannten *ihn* Herr, und sie hatten begriffen, dass dieses Wort immer nur auf eine Person passt.
-
-Also ließen sie den Weihrauch. Und der Preis war nicht dramatisch. Genau das machte es schwer.
-
-Niemand trat ihre Tür ein. Ihr Geschäft wurde einfach leiser. Ihre Namen verschwanden von den Einladungslisten. Man stellte sich in den Bädern nicht mehr neben sie. Das war keine Verfolgung mit großem V - es waren tausend kleine Türen, die zugingen, während alle so taten, als hätten sie nicht bemerkt, wer sie geschlossen hatte.
-
-Manche hielten durch. Manche warfen den Weihrauch und hassten sich dafür. Die meisten fanden einen Mittelweg - nach außen mitmachen, innen weiter glauben - und merkten, dass auch der Mittelweg etwas kostet, nur langsamer.
-
----
-
-Einer von ihnen hieß Johannes.
-
-Er hielt durch. Und weil er durchhielt und weil Leute ihm zuhörten, verfrachtete man ihn nach Patmos: ein kahler Felsen in der Ägäis, fünfzehn Kilometer Stein und Wind und sonst nichts.
-
-Das war keine Hinrichtung. Es war klüger als eine Hinrichtung. Wer jemanden tötet, macht ihn zum Märtyrer; die Geschichte wird weitererzählt. Wer jemanden auf einen Felsen setzt, macht ihn schlicht bedeutungslos. Das Gespräch geht ohne ihn weiter. Nach einem Jahr weiß kaum noch jemand, warum er wichtig war.
-
-Nach jedem Maßstab, den Rom hatte - Einfluss, Sicherheit, Reichweite, Freiheit -, hatte Johannes vollständig verloren.
-
----
-
-Dann riss an einem gewöhnlichen Sonntag, auf diesem Felsen, der Himmel auf.
-
-Und was ihm gezeigt wurde, war kein Fluchtplan, und es war auch kein Fahrplan für den Weltuntergang, was immer man dir erzählt hat. Es war die Antwort auf eine Frage, die alle auf dem Festland gerade in Drei-Sekunden-Portionen beantworteten, ohne je zu merken, dass sie sie beantworteten.
-
-**Wer hat hier eigentlich das Sagen?**
-
-Er schrieb auf, was er sah. Jemand schmuggelte es von der Insel. Zweitausend Jahre später ist es das letzte Buch deiner Bibel, und es fragt immer noch.
-
-Niemand wird dich je auffordern, Weihrauch auf ein Feuer zu werfen. Die Frage wird dir trotzdem gestellt, wahrscheinlich noch diese Woche, und mit ziemlicher Sicherheit in einer Form, die überhaupt nicht wie eine Frage aussieht.
+Einer von ihnen war Johannes. Weil er Gottes Wort weitersagte und bezeugte, was er über Jesus wusste, landete er auf einer kleinen, felsigen Insel namens Patmos.
 
 {{< story_links appl="/appl/content/vision" expl="/expl/background/history/pax-romana-key-to-understand-the-book-of-revelation" kids="/kids/teens-prep/01-your-own-pax-romana" >}}
 
 ## Die Vision (Kapitel 1) {#vision}
 
-Ein alter Mann namens Johannes sitzt fest auf Patmos - eine kahle Felseninsel, bewacht, abgeschnitten, und genau dorthin gebracht, weil er nicht die Klappe halten wollte über Jesus. Kein Exil für ein Verbrechen. Exil dafür, dass er sich weigerte zu lügen, wem er wirklich folgte. Das ist das Eröffnungsbild dieses Buches: eine Person, die einen echten Preis dafür zahlt, ehrlich zu bleiben mit ihrer Loyalität. Denk dran, bevor dir jemand erzählt, in der Offenbarung ginge es ums Daten-Raten.
+Es war der Tag des Herrn. Johannes war vom Geist ergriffen, als hinter ihm eine Stimme erschallte, laut wie eine Posaune: „Schreib, was du siehst, in ein Buch und schick es an die sieben Gemeinden.“
 
-Es ist ein ganz normaler Sonntag. Dann explodiert eine Stimme hinter ihm - kein Flüstern, kein Gefühl, eine Stimme wie ein Posaunenstoß, der die Luft aufreißt. Johannes dreht sich um, und was auch immer er erwartet hatte, das hier war es nicht.
+Er drehte sich um, um zu sehen, wer da redete.
 
-Sieben Leuchter hängen brennend in der Luft, golden, und mittendrin steht jemand, für den er keine Kategorie hat. Augen wie Feuer, als könnten sie direkt durch die Haut sehen. Füße wie Metall, glühend aus einem Schmelzofen gezogen. Eine Stimme wie ein Wasserfall, der über Felsen tost. Ein Gesicht, zu hell, um es direkt anzusehen - so, wie du nicht direkt in die Sonne schauen kannst, ohne dass dir die Augen tränen und du wegblinzelst. Sieben Sterne ruhen in seiner rechten Hand, als würden sie nichts wiegen. Und aus seinem Mund: ein Schwert, geschärft auf beiden Seiten.
+Er sah sieben goldene Leuchter und mitten unter ihnen einen, der wie ein Menschensohn war. Er trug ein langes Gewand mit einem goldenen Gürtel um die Brust. Sein Haar war weiß wie Schnee. Seine Augen waren wie Feuerflammen. Seine Füße glühten wie Erz im Ofen, und seine Stimme klang wie ein gewaltiger Wasserfall. In seiner rechten Hand hielt er sieben Sterne, aus seinem Mund kam ein scharfes, zweischneidiges Schwert, und sein Gesicht war wie die Sonne in voller Kraft.
 
-Johannes bringt keine Worte raus. Er bringt nicht mal das Stehen hin. Er geht zu Boden, als hätten seine Beine aufgehört zu existieren.
+Johannes fiel wie tot vor seine Füße.
 
-Dann - eine Hand. Auf seiner Schulter. Und eine Stimme, die den Schrecken auflöst, bevor er überhaupt fertig landen kann: „Fürchte dich nicht. Ich bin der Erste und der Letzte, der Lebendige. Ich bin gestorben, und sieh her - ich lebe für immer. Ich halte die Schlüssel zum Tod und zum Totenreich."
+Dann spürte er die rechte Hand auf sich. „Hab keine Angst. Ich bin der Erste und der Letzte, der Lebendige. Ich war tot, und sieh: Ich lebe für immer. Ich habe die Schlüssel zum Tod und zum Totenreich.“
 
-Das ist kein Trostpflaster. Das ist eine Behauptung: Das Schlimmste, was dir passieren kann - der Tod -, ist von der Person vor Johannes bereits durchlebt und besiegt worden. Und hier kommt der Twist, vor dem dich niemand warnt: Das Reich, das dieses Buch die ganze Zeit verspricht, ist keine Sache für irgendwann. Es hat schon angefangen. Du bist schon drin. Du bist schon, sagt dieses Buch, ein König und ein Priester - nicht irgendwann, jetzt.
-
-Aber bevor sich das gut anfühlen darf, kommt noch ein Haken. Diese sieben Leuchter, das sind die Gemeinden - echte Versammlungen, aus echten Leuten in deinem Alter und älter, und ihr ganzer Job ist es, zu leuchten. Nicht mit eigenen Batterien vor sich hin glühen. Brennen, weil er direkt daneben steht und sie am Brennen hält.
-
-Also: Brennst du, oder tust du nur so?
+Und er erklärte: Die sieben Sterne waren die Engel der sieben Gemeinden, und die sieben Leuchter waren die Gemeinden selbst. Er ging mitten unter ihnen umher.
 
 {{< story_links base="/quick/content/vision" appl="/appl/content/vision" expl="/expl/content/vision/setting-the-foundation" kids="/kids/teens/01-a-vision-too-big-to-ignore" >}}
 
 ## Die Briefe an die Gemeinden (Kapitel 2-3) {#letters}
 
-Sieben Gemeinden. Sieben Briefe. Sieben Spiegel, und keiner davon lässt irgendwen ungeschoren davonkommen.
+Für jede Gemeinde gab es einen Brief, und er kannte jede von innen.
 
-Ephesus ist die Gruppe, die auf dem Papier alles richtig macht - saubere Lehre, keine Kompromisse, null Toleranz für Blender - und irgendwie ist ihnen dabei die Liebe still aus dem ganzen Laden rausgeblutet. Jesus gibt hier keine Extrapunkte für Anstrengung. Er sagt es geradeheraus: Ohne Liebe ist die ganze Korrektheit weniger wert als nichts. Besser, diese Gemeinde gäbe es gar nicht.
+**An Ephesus:** „Ich weiß, wie hart du gearbeitet und wie du durchgehalten hast. Du hast Leute geprüft, die sich Apostel nannten, und sie durchschaut. Aber du hast die Liebe verlassen, die du am Anfang hattest. Erinnere dich, kehr um und tu wieder, was du damals getan hast, sonst nehme ich deinen Leuchter von seinem Platz. Wer siegt, dem gebe ich Frucht vom Baum des Lebens.“
 
-Smyrna hat nichts. Kein Geld, kein Ansehen, eine ganze Stadt, die sie hasst und loswerden will - manche von ihnen stehen kurz davor, für das zu sterben, woran sie glauben. Und Smyrna ist eine von genau zwei Gemeinden, an der Jesus nichts auszusetzen hat. Lies das zweimal. Gehasst zu werden, weil man die Wahrheit sagt, ist kein Zeichen, dass du was falsch machst.
+**An Smyrna:** „Ich kenne deine Not und deine Armut, aber du bist reich. Einige von euch werden ins Gefängnis geworfen. Hab keine Angst. Sei treu, auch wenn es dich das Leben kostet, und ich gebe dir den Siegeskranz des Lebens. Wer siegt, dem kann der zweite Tod nichts anhaben.“
 
-Pergamon lebt mittendrin in dem, was der Brief „Satans eigenen Thronsaal" nennt - echte Feindseligkeit, echte Gefahr, manche von ihnen schon dafür getötet. Und selbst da, selbst unter diesem Druck, haben sie Lügner durch die Hintertür reinschleichen lassen, die predigen, was gerade bequem ist. Mut unter Beschuss und von innen ausgetrickst werden schließen sich nicht gegenseitig aus.
+**An Pergamon:** „Ich weiß, wo du wohnst: dort, wo der Thron des Satans ist. Du hast mich nicht verleugnet, nicht einmal, als Antipas, mein treuer Zeuge, getötet wurde. Aber einige bei dir folgen der Lehre Bileams und der Nikolaiten, essen Götzenopferfleisch und leben in sexueller Unmoral. Kehr um, sonst komme ich und kämpfe gegen sie mit dem Schwert meines Mundes. Wer siegt, dem gebe ich verborgenes Manna und einen weißen Stein mit einem neuen Namen darauf.“
 
-Thyatiras Problem sitzt in der Gemeinde selbst: Eine Frau namens Isebel hat sie in den Kompromiss geführt, und sie haben sie gewähren lassen.
+**An Thyatira:** „Ich kenne deine Liebe, deinen Glauben, deinen Dienst, und ich weiß, dass du jetzt mehr tust als am Anfang. Aber du duldest diese Isebel, die sich Prophetin nennt und meine Diener zu denselben Dingen verführt. Ich habe ihr Zeit gegeben umzukehren, und sie wollte nicht. Ihr anderen, haltet fest, was ihr habt. Wer siegt, dem gebe ich Macht über die Völker und den Morgenstern.“
 
-Sardes hat einen Ruf. Alle sagen, Sardes floriert. Sardes ist tot - Flatline, läuft auf der Annahme, dass sie Gott eigentlich nicht brauchen, um zu funktionieren, und scheitert dabei still an fast allem, während sie sich einredet, es laufe super.
+**An Sardes:** „Du hast den Ruf, lebendig zu sein, aber du bist tot. Wach auf! Stärke, was noch übrig ist, bevor auch das stirbt, sonst komme ich wie ein Dieb. Ein paar von euch haben ihre Kleider nicht beschmutzt. Wer siegt, wird weiße Kleider tragen, und seinen Namen werde ich niemals aus dem Buch des Lebens streichen.“
 
-Philadelphia ist pleite, erschöpft und sieht von außen etwa so unbeeindruckend aus, wie eine Gemeinde nur aussehen kann - und ist die andere Gemeinde, die Jesus ohne eine einzige Beschwerde lobt. Klein und treu schlägt groß und hohl, jedes Mal.
+**An Philadelphia:** „Sieh, ich habe vor dir eine offene Tür aufgetan, die niemand schließen kann. Du hast nicht viel Kraft, und doch hast du an meinem Wort festgehalten und meinen Namen nicht verleugnet. Ich werde dich durch die Stunde der Prüfung bewahren, die über die ganze Welt kommt. Halte fest. Wer siegt, den mache ich zu einer Säule im Tempel meines Gottes.“
 
-Dann Laodizea: bequem, wohlhabend, selbstzufrieden, und so blind für den eigenen Zustand, dass sie nicht merkt, dass sie die einzige Gemeinde ist, für die Jesus kein einziges gutes Wort findet. Und trotzdem - trotzdem - wendet er sich nicht von ihnen ab. Er klopft an. Er steht vor der Tür. Er will wieder rein.
+**An Laodizea:** „Du bist weder kalt noch heiß, und ich bin dabei, dich aus meinem Mund auszuspucken. Du sagst: ‚Ich bin reich, mir fehlt nichts‘, und merkst nicht, dass du erbärmlich, arm, blind und nackt bist. Komm zu mir und hol dir echtes Gold, weiße Kleider und Salbe, damit du sehen kannst. Die ich liebe, weise ich zurecht. Sieh, ich stehe vor der Tür und klopfe an. Wenn jemand mich hört und öffnet, komme ich hinein, und wir essen miteinander. Wer siegt, darf mit mir auf meinem Thron sitzen.“
 
-Hier kommt der Teil, der ein bisschen wehtun sollte: Lies diese sieben noch mal, als wären sie sieben Gruppenchats, sieben Freundeskreise, sieben verschiedene Arten, vor dem Raum einzuknicken. Der Druck, leise zu werden, sich anzupassen, deine Überzeugungen für dich zu behalten, damit dich niemand schräg anguckt - das haben nicht Handys und Follower erfunden. Das ist Kapitel zwei dieses Buches, geschrieben für echte Jugendliche in echter Gefahr, zweitausend Jahre bevor irgendjemand einen Feed zum Scrollen hatte.
+Jeder Brief endete gleich: Wer Ohren hat, soll hören, was der Geist den Gemeinden sagt.
 
 {{< story_links base="/quick/content/letters" appl="/appl/content/letters" expl="/expl/content/letters/the-angel-of-the-churches" kids="/kids/teens/02-real-letters-to-real-churches" >}}
 
 ## Anbetung (Kapitel 4-5) {#worship}
 
-Sieben Gemeinden haben gerade unverblümt zu hören bekommen, wie sehr sie versagen und wie wenig Zeit vielleicht noch bleibt, das zu ändern. Also lautet die naheliegende nächste Frage: Wie bereitest du dich auf etwas in dieser Größenordnung vor? Wo ist der Plan?
+Als Nächstes sah Johannes eine offene Tür im Himmel, und die Posaunenstimme sagte: „Komm herauf.“
 
-Es gibt keinen. Zumindest nicht die Art, die du erwartest. Statt einer Strategie bekommt Johannes eine Tür, die offen am Himmel steht, und eine Einladung: Komm hoch. Schau.
+Da stand ein Thron, und darauf saß einer, leuchtend wie Edelsteine. Ein Regenbogen wie ein Smaragd umgab den Thron. Rundherum standen vierundzwanzig weitere Throne mit vierundzwanzig Ältesten in weißen Kleidern und mit goldenen Kronen. Vom Thron gingen Blitze und Donner aus. Vor ihm brannten sieben Fackeln, die sieben Geister Gottes, und da war etwas wie ein gläsernes Meer, klar wie Kristall.
 
-Was auf der anderen Seite ist, ist kein Schlachtplan. Es ist ein Thronsaal - der einzige Ort im ganzen Universum, an dem endgültig alles und jeder genau dort ist, wo er wirklich hingehört, keine Verwirrung mehr darüber, wer eigentlich das Sagen hat. Blitze schießen vom Thron. Wesen, deren ganzer Körper mit Augen bedeckt ist, umkreisen ihn und rufen Tag und Nacht. Vierundzwanzig Älteste werfen ihre eigenen Kronen flach auf den Boden vor ihm.
+Vier lebendige Wesen umgaben den Thron, voller Augen, jedes mit sechs Flügeln. Eines glich einem Löwen, eines einem Stier, eines hatte ein Menschengesicht, eines glich einem fliegenden Adler. Tag und Nacht hörten sie nicht auf: „Heilig, heilig, heilig ist der Herr, Gott, der Allmächtige, der war, der ist und der kommt.“
 
-Dieses Detail ist wichtiger, als es aussieht. Das sind Leute mit echter Autorität, echtem Status, und das Erste, was Anbetung mit ihnen macht, ist, ihnen das abzustreifen und es hinzulegen. Anbetung war nie als schnelles Gruppenfoto gedacht. Sie kostet dich etwas Echtes - jeden Teil deines Lebens, keine VIP-Zone, die du für dich behältst.
+Und jedes Mal fielen die Ältesten nieder und legten ihre Kronen vor dem Thron ab.
 
-Und dann, mitten in all dieser furchteinflößenden Herrlichkeit, drückt jemand Johannes den Plottwist des ganzen Buches in die Hand: eine Schriftrolle, versiegelt, und niemand irgendwo wird für würdig befunden, sie zu öffnen. Niemand. Kein einziger Name im ganzen Himmel oder auf der ganzen Erde reicht aus.
+Dann bemerkte Johannes eine Schriftrolle in der rechten Hand dessen, der auf dem Thron saß, auf beiden Seiten beschrieben und mit sieben Siegeln verschlossen. Ein starker Engel rief: „Wer ist würdig, sie zu öffnen?“ Niemand im Himmel, auf der Erde oder unter der Erde konnte es. Johannes weinte und weinte.
 
-Bis auf einen. Johannes hält Ausschau nach einem Löwen - der erobernden Sorte, der Sorte, die gewinnt, weil sie beängstigender ist als alles andere - und was tatsächlich vortritt, ist ein Lamm. Geschlachtet. Kehle durchgeschnitten, und trotzdem noch auf den Beinen.
+„Weine nicht“, sagte einer der Ältesten. „Sieh, der Löwe aus dem Stamm Juda hat gesiegt. Er kann sie öffnen.“
 
-Das ist dein Held. Kein Kriegsherr. Keiner, der die Konkurrenz niedergerungen hat. Jemand, der gewonnen hat, indem er starb - und der sich dann weigerte, tot zu bleiben. Er ist der Einzige, der würdig ist, zu öffnen, was geöffnet werden muss, und zu regieren, was regiert werden muss, und sobald du das gesehen hast - sobald du ihm tatsächlich durch diese offene Tür gefolgt bist - kannst du es nicht mehr ungesehen machen. Du kommst nicht mehr zurück zu der Person, die du vor fünf Minuten warst.
+Johannes hielt Ausschau nach einem Löwen und sah ein Lamm, das dastand und die Zeichen trug, dass es geschlachtet worden war. Es hatte sieben Hörner und sieben Augen. Es kam und nahm die Schriftrolle aus der Hand dessen, der auf dem Thron saß.
+
+Die Wesen und die Ältesten fielen vor dem Lamm nieder und sangen ein neues Lied: „Du bist würdig, denn du wurdest geschlachtet und hast mit deinem Blut Menschen für Gott erkauft, aus jedem Stamm, jeder Sprache und jedem Volk. Du hast sie zu einem Königreich und zu Priestern gemacht, und sie werden auf der Erde herrschen.“
+
+Dann kamen Engel, mehr, als irgendjemand zählen konnte, und danach alle Geschöpfe überall, und alle priesen den, der auf dem Thron saß, und das Lamm. Die vier Wesen sagten: „Amen“, und die Ältesten beteten an.
 
 {{< story_links base="/quick/content/worship" appl="/appl/content/worship" expl="/expl/content/worship/worship-in-the-throne-room" kids="/kids/teens/05-worship-fixes-everything" >}}
 
 ## Die Siegel (Kapitel 6) {#seals}
 
-Das Lamm fängt an, die Siegel auf dieser Schriftrolle zu brechen, eins nach dem anderen, und jedes Einzelne lässt etwas auf die Welt los.
+Das Lamm brach das erste Siegel, und eines der Wesen rief mit Donnerstimme: „Komm!“ Heraus kam ein weißes Pferd. Sein Reiter hatte einen Bogen, bekam eine Krone und zog aus, um zu siegen.
 
-Erstes Siegel: ein weißes Pferd. Sein Reiter trägt einen Bogen, bekommt eine Krone verpasst und reitet schon auf Eroberung aus. Für einen Atemzug sieht es nach einem Sieg aus. Es ist Betrug. Es gibt einen echten König, der anderswo in diesem Buch auf einem weißen Pferd reitet - das hier ist eine billige Kopie in denselben Farben, die dasselbe Versprechen von Ruhm verkauft, und es ist gelogen. Achte darauf, wie viele Dinge in deinem Leben sich als Sieg verkleiden und sich als der Hustle von irgendjemand anderem entpuppen.
+Zweites Siegel: ein rotes Pferd. Sein Reiter bekam ein großes Schwert und die Macht, den Frieden von der Erde zu nehmen, sodass Menschen einander umbrachten.
 
-Zweites Siegel: Zieh dem ersten Reiter das Kostüm aus, und darunter ist nur Gewalt. Als Nächstes kommt ein blutrotes Pferd, und der Frieden wird von der Erde gerissen wie ein Schorf, den man zu früh abgekratzt hat - Menschen gehen sich gegenseitig an die Kehle, wortwörtlich.
+Drittes Siegel: ein schwarzes Pferd, dessen Reiter eine Waage hielt. Eine Stimme rief die Preise aus: ein ganzer Tageslohn für eine Tagesration Weizen. Aber dem Öl und dem Wein tu nichts.
 
-Drittes Siegel: ein schwarzes Pferd, sein Reiter hält eine Waage. Ein voller Tageslohn kauft ein einziges Tagesbrot. Öl und Wein gibt es noch, aber es bleibt nichts übrig, um sie zu kaufen. Am härtesten trifft es die, die am wenigsten haben. Auch das ist keine moderne Erfindung.
+Viertes Siegel: ein leichenfahles Pferd. Sein Reiter hieß Tod, und das Totenreich folgte ihm. Sie bekamen Macht über ein Viertel der Erde, zu töten durch Schwert, Hunger, Krankheit und wilde Tiere.
 
-Viertes Siegel: ein aschfahles Pferd. Sein Reiter heißt Tod, und das Totenreich schleicht hinter ihm her wie ein Schatten, der nie loslässt.
-
-Eroberung wird zu Krieg. Krieg wird zu Hunger. Hunger wird zu Tod. Das ist die Kette, und sie ist nicht abstrakt - das ist die tatsächliche Form jedes Jahrhunderts seitdem, dieses hier eingeschlossen.
-
-Fünftes Siegel: kein Pferd diesmal. Ein Altar, und darunter die Seelen von Leuten, die genau deswegen getötet wurden, weil sie sich weigerten, ihre Loyalität vorzutäuschen. Sie schweigen auch nicht dazu - sie schreien, gleichzeitig wütend und trauernd: Wie lange noch, Gott, bis du das hier klärst? Die Antwort ist nicht die, die sie hören wollen. Warten. Nur noch ein bisschen.
-
-Wenn du je um etwas gebetet hast, das dir wichtig war, und nichts zurückbekommen hast außer *warte* – dann hast du gerade deine eigenen Worte im Mund derer gefunden, die in diesem ganzen Buch am dichtesten bei Gott stehen. Das ist kein Scheitern deines Glaubens. Und beachte: Niemand sagt ihnen, sie sollen aufhören zu fragen – sie bekommen etwas zum Anziehen für die Wartezeit.
+Fünftes Siegel: Unter dem Altar sah Johannes die Seelen derer, die wegen Gottes Wort und wegen ihres Zeugnisses getötet worden waren. Sie riefen: „Wie lange noch, Herr? Wann hältst du Gericht und bringst in Ordnung, was uns angetan wurde?“ Jeder bekam ein weißes Gewand, und ihnen wurde gesagt, sie sollten noch eine kurze Zeit ruhen, bis die Zahl ihrer Brüder und Schwestern voll sei, die noch getötet werden sollten.
 
 {{< story_links base="/quick/content/seals" appl="/appl/content/seals" expl="/expl/content/seals/the-mystery-of-the-four-horse-men" kids="/kids/teens/06-the-four-horsemen-and-the-wrath-of-the-lamb" >}}
 
 ## Die Armee Gottes (Kapitel 7) {#army}
 
-Sechstes Siegel: Der Himmel selbst hält nicht mehr zusammen. Die Sonne wird schwarz. Der Mond wird blutrot. Sterne fallen vom Himmel wie Früchte, die hart von einem Ast geschüttelt werden. Der Himmel rollt sich zusammen wie eine Schriftrolle, die endgültig zugerollt wird. Die Welt ertrinkt bereits in den Trümmern, die sie sich selbst gebaut hat - und die Leute, die nichts falsch gemacht haben, stehen genau in diesen Trümmern mit drin und schreien gleich mit allen anderen. Auf der richtigen Seite zu stehen, war nie ein Versprechen, dass nichts wehtut.
+Sechstes Siegel: Die Erde bebte. Die Sonne wurde schwarz, der Mond wurde zu Blut, die Sterne fielen wie unreife Feigen im Sturm, und der Himmel rollte sich zusammen wie eine Schriftrolle. Könige, Generäle, Reiche, Mächtige, Sklaven und Freie versteckten sich in Höhlen und flehten die Berge an, auf sie zu fallen. „Der große Tag ihres Zorns ist gekommen“, sagten sie, „und wer kann bestehen?“
 
-Kurz bevor das Chaos des sechsten Siegels fertig landen kann, hält alles inne. Vier Engel halten die vier Winde der Erde fest, mit Gewalt zurückgehalten, der ganze Sturm auf Pause, und ein fünfter Engel ruft: Wartet. Noch nicht. Nicht bevor wir sie markiert haben.
+Die Antwort kam als Nächstes.
 
-Markiert. Das ist das Wort. Bevor das Schlimmste zuschlägt, wird Gottes Volk versiegelt - ein Zeichen auf die Stirn gestempelt, sichtbar, unverkennbar, so wie du etwas tragen würdest, das genau zeigt, zu wem du gehörst, egal wer hinschaut. Hundertvierundvierzigtausend, sagt der Text, aus jedem Stamm Israels - eine Zahl, die vollständig und ganz bedeutet, keine Liste mit Obergrenze. Dann schaut Johannes noch mal hin, und die Zahl wird zu etwas, das niemand jemals zählen könnte: eine Menge aus jeder Nation, jedem Stamm, jeder Sprache, die es je gegeben hat, sicher vor dem Thron stehend.
+Vier Engel standen an den vier Ecken der Erde und hielten die Winde fest. Ein anderer stieg im Osten auf, mit dem Siegel des lebendigen Gottes. „Fügt nichts Schaden zu“, rief er, „bis wir Gottes Diener an der Stirn versiegelt haben.“
 
-Das ist die Armee Gottes. Sag das laut und stell dir vor, was du erwarten würdest - Waffen, Formation, Gewalt. Vergiss das jetzt, denn nichts davon steht da tatsächlich. Diese Armee trägt Palmzweige, keine Schwerter. Sie kämpft, indem sie loyal bleibt, auch wenn Loyalität alles kostet, und indem sie sich weigert, ihre Treue gegen Sicherheit einzutauschen, egal wie heftig der Druck wird. Das ist die ganze Strategie. Anbetung statt Gewalt. Durchhalten statt Flucht.
+Johannes hörte die Zahl der Versiegelten: 144.000, zwölftausend aus jedem Stamm Israels.
 
-Hier ist, was das für dich bedeutet, jetzt gerade, bevor du überhaupt weißt, wie hart es wirklich werden wird: Die Entscheidung, auf wessen Seite du stehst, fällt nicht mitten in der Krise. Sie fällt jetzt, leise, an einem ganz normalen Tag, an dem dich niemand beobachtet und dich noch nichts wirklich bedroht - denn nur so hält sie, wenn der echte Druck endlich kommt. Warte, bis der Raum feindselig wird, um zu entscheiden, was du glaubst, und du wirst einknicken. Entscheide es jetzt, und du stehst schon in der Menge, die niemand zählen konnte.
+Dann schaute er hin, und da war eine Menschenmenge, so riesig, dass niemand sie zählen konnte, aus allen Völkern, Stämmen, Nationen und Sprachen. Sie standen vor dem Thron und vor dem Lamm, in weißen Gewändern, mit Palmzweigen in den Händen, und riefen: „Die Rettung kommt von unserem Gott, der auf dem Thron sitzt, und vom Lamm!“
 
-Was auch immer als Nächstes in dieser Geschichte kommt - und da kommt einiges - eines steht schon fest, bevor es losgeht: Du weißt genau, zu wem du gehörst.
+„Wer sind diese?“, fragte ihn einer der Ältesten und sagte es ihm dann: „Das sind die, die aus der großen Bedrängnis kommen. Sie haben ihre Gewänder im Blut des Lammes weiß gewaschen. Sie werden nie wieder Hunger oder Durst haben. Das Lamm wird ihr Hirte sein und sie zu den Quellen des lebendigen Wassers führen, und Gott wird jede Träne von ihren Augen abwischen.“
 
 {{< story_links base="/quick/content/army" appl="/appl/content/army" expl="/expl/content/army/the-end-time-and-the-great-tribulation" kids="/kids/teens/07-the-crowd-nobody-could-count" >}}
 
 ## Die Posaunen (Kapitel 8-9) {#trumpets}
 
-Erst Stille im Himmel - dreißig Minuten davon, was in einem so lauten Buch eine ganz eigene Art von beängstigend ist. Dann steigen die Gebete all derer, die je für ihre Treue schlecht behandelt wurden, auf wie Weihrauch von einem Altar, und sieben Engel heben sieben Posaunen. Jetzt ist die Gemeinde dran, die Welt zu erschüttern. Nicht mit Waffen - mit dem, was wie Schwäche aussieht: Gebet, Anbetung, sich weigern, so zurückzuschlagen, wie es alle erwarten. So hat auch Jesus immer gearbeitet.
+Als das Lamm das siebte Siegel brach, wurde es im Himmel etwa eine halbe Stunde lang still.
 
-Posaune für Posaune fällt die Welt auseinander. Ein Drittel der Erde brennt. Ein Drittel des Meeres wird zu Blut, Schiffe und Meereslebewesen gleich mit. Ein Stern namens Wermut vergiftet ein Drittel der Flüsse, und Menschen sterben an Wasser, das sie eigentlich am Leben halten sollte. Ein Drittel des Himmels verdunkelt sich - Sonne, Mond, Sterne, alle auf einmal gedimmt. Dann wird es schlimmer: Heuschrecken, die stechen wie Skorpione, eine Armee, die in die Hunderte Millionen geht, und mittendrin ein Teil der Menschheit, so elend, dass sie den Tod sucht und ihn nicht mal finden kann. Der Tod selbst läuft vor ihnen weg.
+Sieben Engel bekamen sieben Posaunen. Ein anderer Engel stand am Altar und brachte Weihrauch dar mit den Gebeten des ganzen Volkes Gottes, und der Rauch stieg vor Gott auf. Dann füllte er das Räuchergefäß mit Feuer vom Altar und schleuderte es auf die Erde: Donner, Blitze, Erdbeben.
 
-Nahrung versagt. Wasser wendet sich gegen die Leute, die es trinken. Handel bricht zusammen. Jedes Sicherheitsnetz, auf das irgendjemand gebaut hat, verschwindet unter ihren Füßen. Jetzt - jetzt bestimmt - ist der Moment, wo Menschen endlich innehalten und fragen, was tatsächlich wahr ist.
+Die erste Posaune: Hagel und Feuer, mit Blut vermischt, und ein Drittel des Landes und der Bäume verbrannte. Die zweite: Etwas wie ein brennender Berg stürzte ins Meer, und ein Drittel des Meeres wurde zu Blut. Die dritte: Ein lodernder Stern namens Wermut machte ein Drittel der Flüsse bitter, und viele starben. Die vierte: Ein Drittel der Sonne, des Mondes und der Sterne wurde dunkel. Dann flog ein Adler über den Himmel und schrie: „Wehe, wehe, wehe denen, die auf der Erde wohnen!“
 
-Ist er nicht. Selbst während sie zusehen, wie ihre eigenen Götzen sich gegen sie wenden, selbst während dieselben Götzen ihnen den letzten Rest Hoffnung nehmen, bis Sterben leichter aussieht als Weiterleben, klammern sich Menschen fester, statt loszulassen. Der Text sagt es klipp und klar: Sie taten nicht Buße. Keine einzige Plage reichte, um ein Herz aufzubrechen, das sich schon entschieden hatte, wo seine Loyalität liegt.
+Die fünfte Posaune: Ein vom Himmel gefallener Stern bekam den Schlüssel zum Abgrund. Rauch quoll heraus, und aus dem Rauch kamen Heuschrecken, die stachen wie Skorpione. Sie hatten so etwas wie Menschengesichter und goldene Kronen, und ihr König hieß der Verderber. Sie durften nur Menschen antasten, die Gottes Siegel nicht trugen. Fünf Monate lang sehnten sich Menschen danach zu sterben und konnten es nicht.
 
-Das ist die harte Wahrheit, die in diesen zwei Kapiteln steckt, und es lohnt sich, dabei zu verweilen: Schmerz erzeugt nicht automatisch Glauben. Am Boden zu sein, weckt nicht automatisch irgendjemanden auf. Du hast wahrscheinlich schon eine kleinere Version davon gesehen - jemand, der immer wieder von genau der Sache verletzt wird, die er nicht loslassen will, und trotzdem erst recht weitermacht. Leid kann fast alles aufbrechen. Es kann kein Herz aufbrechen, das seine Entscheidung schon getroffen hat.
+Die sechste Posaune: Vier Engel, die am Fluss Euphrat gebunden waren, wurden losgelassen mit zweihundert Millionen Reitern. Die Pferde hatten Köpfe wie Löwen und spien Feuer, Rauch und Schwefel. Ein Drittel der Menschheit starb.
 
-Genau deshalb hört das Buch auf zu posaunen. Was als Nächstes auftaucht, ist keine größere Katastrophe – es ist eine Schriftrolle, die dir hingehalten wird, mit der Anweisung, sie zu essen. Offenbar muss das, was Menschen wirklich verändert, erst einmal in sie hinein.
+Und die Übriggebliebenen? Sie kehrten nicht um. Sie beteten weiter Dämonen an und Götzen aus Gold und Stein, die weder sehen noch hören noch gehen können. Sie machten weiter mit ihren Morden, ihrer Zauberei, ihrer sexuellen Unmoral und ihren Diebstählen.
 
 {{< story_links base="/quick/content/trumpets" appl="/appl/content/trumpets" expl="/expl/content/trumpets/the-trumpets-in-revelation" kids="/kids/teens/08-the-warnings-nobody-listens-to" >}}
 
 ## Die kleine Schriftrolle (Kapitel 10) {#scroll}
 
-Neun Kapitel Katastrophe, und die Katastrophe hat nicht funktioniert. Das ist die schonungslose Wahrheit, mit der dieses Kapitel eröffnet. Gericht kann alles wegreißen, worauf sich ein Mensch stützt - Geld, Komfort, Gesundheit, Kontrolle - und trotzdem das eine Ding nicht anrühren, das sich eigentlich ändern müsste. Man kann niemanden in einen echten Glauben hineinerschrecken. Eine aufgebrochene Welt erzeugt nicht automatisch ein verändertes Herz.
+Dann kam ein mächtiger Engel vom Himmel herab, in eine Wolke gehüllt, mit einem Regenbogen über dem Kopf, einem Gesicht wie die Sonne und Beinen wie Feuersäulen. In seiner Hand hielt er eine kleine, geöffnete Schriftrolle. Er setzte den rechten Fuß auf das Meer und den linken auf das Land und brüllte wie ein Löwe, und sieben Donner antworteten.
 
-Also macht die Geschichte eine scharfe Wendung. Ein gewaltiger Engel kommt herab, in eine Wolke gehüllt, ein Regenbogen über dem Kopf, Gesicht wie die Sonne, Beine wie Feuersäulen, ein Fuß auf dem Meer, einer auf dem Festland - größer als die Krise selbst, größer als alles, was bisher passiert ist. Er hält eine kleine Schriftrolle, schon geöffnet, und er schreit, und sieben Donner antworten ihm mit etwas, das Johannes nicht aufschreiben soll. Manche Dinge sind noch nicht für dich bestimmt. Nicht jede Frage wird nach deinem Zeitplan beantwortet.
+Johannes wollte gerade aufschreiben, was sie sagten, aber eine Stimme befahl ihm: „Versiegle es. Schreib es nicht auf.“
 
-Dann sagt eine Stimme zu Johannes, er solle die Schriftrolle holen und essen. Wirklich essen. Sie wird süß in seinem Mund sein, wird ihm gesagt, und das ist sie auch - und dann dreht sie ihm den Magen um, genau wie angekündigt.
+Der Engel hob die Hand und schwor bei dem, der in Ewigkeit lebt: „Kein Aufschub mehr. Wenn der siebte Engel in seine Posaune stößt, ist Gottes verborgener Plan vollendet, so wie er es seinen Propheten gesagt hat.“
 
-Das ist kein beiläufiges Detail. Das ist der ganze Punkt dieses kurzen, seltsamen Kapitels. Was auch immer in dieser Schriftrolle steht, es ist keine weitere Strafe, die von außen runterregnet. Es ist etwas Wahres darüber, wer Gott wirklich ist, und Wahrheit dieser Art bleibt nie lange bequem. Sie schmeckt gut beim Reingehen - Erleichterung, Klarheit, endlich etwas verstehen - und sie kostet dich etwas beim Rauskommen, weil echte Wahrheit dich neu sortiert. Sie lässt dich nicht genau die Person bleiben, die du warst.
+„Geh“, sagte die Stimme, „nimm die Schriftrolle.“ Der Engel sagte: „Iss sie. Sie wird dir den Magen sauer machen, aber in deinem Mund wird sie süß sein wie Honig.“
 
-Harte Zeiten allein würden nie das sein, was irgendjemanden verändert. Die Offenbarung ist keine Horrorgeschichte, gebaut, um Leute geradezuschrecken. Was durchbricht, wo neun Kapitel Katastrophe es nicht geschafft haben, ist eine Botschaft - etwas, das du tatsächlich aufnehmen musst, schlucken, dabei sitzen, es von innen an dir arbeiten lassen, Süße und Bitterkeit zusammen. Johannes wird gesagt, dass er noch mehr weissagen muss, über Völker und Nationen und Sprachen und Könige. Was als Nächstes passiert, wird persönlich sein, auf eine Art, wie Gericht es nie sein konnte.
+Johannes aß sie. Sie war süß wie Honig, und dann wurde ihm der Magen sauer.
+
+„Du musst noch einmal prophetisch reden“, wurde ihm gesagt, „über viele Völker, Nationen, Sprachen und Könige.“
 
 {{< story_links base="/quick/content/scroll" appl="/appl/content/scroll" expl="/expl/content/scroll/the-little-scroll" kids="/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach" >}}
 
 ## Die zwei Zeugen (Kapitel 11) {#witnesses}
 
-Johannes bekommt einen Messstab in die Hand gedrückt und soll den Tempel vermessen - den Altar, die Leute, die dort wirklich anbeten - aber den äußeren Vorhof soll er auslassen. Der ist preisgegeben, zweiundvierzig Monate lang von Außenstehenden zertrampelt. Der Punkt sitzt sofort: Der Tempel war nie ein Gebäude, das man einmauern und beschützen kann. Er ist eine Linie, die mitten durch Menschen läuft - zwischen denen, die wirklich loyal sind, und denen, die nur danebenstehen.
+Johannes bekam einen Messstab. „Miss Gottes Tempel und den Altar und zähle die, die dort anbeten. Den äußeren Vorhof lass weg. Er ist den Völkern überlassen, und sie werden die heilige Stadt zweiundvierzig Monate lang niedertreten.
 
-Dann tauchen zwei Zeugen auf, in Sacktuch gekleidet, mit der Vollmacht, 1.260 Tage lang zu weissagen - und das läuft nicht sanft ab. Feuer kommt aus ihrem Mund gegen jeden, der versucht, ihnen etwas anzutun. Sie verschließen den Himmel, sodass es nicht regnet. Sie verwandeln Wasser in Blut. Diese zwei gehen nicht leise unter, und über drei Jahre lang kann ihnen nichts etwas anhaben.
+Und ich werde meine zwei Zeugen senden, damit sie 1260 Tage lang prophetisch reden, in Sackleinen gekleidet.“
 
-Bis es doch geht. Ein Tier steigt aus dem Abgrund und tötet sie. Und hier kommt der Teil, der dich wirklich verstören sollte: Die Welt trauert nicht. Die Welt schmeißt eine Party. Leute schicken sich gegenseitig Geschenke, feiern, denn diese zwei waren ein nagendes Gewissen, mit dem sich niemand mehr abgeben wollte, und endlich sind sie weg. Die Leichen liegen dreieinhalb Tage auf der Straße - nicht begraben, sondern zur Schau gestellt, verspottet. Für alle, die zuschauen, sieht das aus wie der Beweis: Wer für die Wahrheit einsteht, wird umgebracht und dann ausgelacht. Totale, endgültige, demütigende Niederlage.
+Sie sind zwei Ölbäume und zwei Leuchter vor dem Herrn der Erde. Feuer kommt aus ihrem Mund gegen jeden, der ihnen schaden will. Sie können den Himmel verschließen, sodass kein Regen fällt, und Wasser in Blut verwandeln.
 
-Dann fährt Atem in sie, und sie stehen auf. Alle, die zuschauen, sehen es. Blankes Entsetzen ersetzt die Party. Ein gewaltiges Erdbeben schlägt zu, und die Zeugen werden in einer Wolke in den Himmel gerufen, während ihre Feinde zusehen.
+Als sie ihr Zeugnis beendet hatten, kämpfte das Tier aus dem Abgrund gegen sie, besiegte sie und tötete sie. Ihre Leichen lagen auf der Straße der großen Stadt, die man Sodom und Ägypten nennt, wo auch ihr Herr gekreuzigt wurde. Dreieinhalb Tage lang starrten Menschen aus allen Völkern sie an und ließen nicht zu, dass man sie begrub. Sie feierten und schickten einander Geschenke, denn diese beiden Propheten hatten ihnen das Leben schwer gemacht.
 
-Das ist kein Plottwist für den Schockeffekt - das ist das tatsächliche Muster, das die Gemeinde leben soll. Keine Abkürzung am Leiden vorbei, keine Rettung, die ankommt, bevor der Schmerz kommt. Ein Weg mitten durch das Schlimmste hindurch - durch Spott, durch scheinbar totale Niederlage, durch Leute, die deinen Absturz feiern - und auf der anderen Seite wieder raus, immer noch stehend, immer noch atmend, rehabilitiert vor genau den Leuten, die dachten, sie hätten gewonnen. Falls du dich je gefühlt hast, als hätte dich das Richtige-Tun nur zur Pointe gemacht: Dieses Kapitel ist deine Erinnerung, dass die Geschichte an der Pointe nicht vorbei ist.
+Nach dreieinhalb Tagen kam der Lebensatem von Gott in sie, und sie standen auf. Alle, die es sahen, packte das Entsetzen. Eine laute Stimme vom Himmel sagte: „Kommt herauf“, und sie stiegen in einer Wolke hinauf, während ihre Feinde zusahen. In derselben Stunde ließ ein Erdbeben ein Zehntel der Stadt einstürzen, und siebentausend Menschen starben. Die Übrigen erschraken und gaben dem Gott des Himmels die Ehre.
+
+Dann stieß der siebte Engel in seine Posaune, und Stimmen im Himmel riefen: „Die Herrschaft über die Welt gehört jetzt unserem Herrn und seinem Christus, und er wird für immer und ewig herrschen!“ Die Ältesten fielen auf ihr Gesicht und dankten ihm, denn die Zeit war gekommen, die Toten zu richten und seine Diener zu belohnen. Gottes Tempel im Himmel öffnete sich, und darin sah Johannes die Lade seines Bundes.
 
 {{< story_links base="/quick/content/witnesses" appl="/appl/content/witnesses" expl="/expl/content/witnesses/the-two-witnesses" kids="/kids/teens/10-the-three-days-when-it-looked-like-you-lost" >}}
 
 ## Der Sieg Jesu (Kapitel 12) {#jesus}
 
-Dieselbe Geschichte, Kamera weiter rausgezoomt, und jetzt siehst du den Rahmen, den dir vorher niemand gezeigt hat - eine Weihnachtsgeschichte, wie du sie noch nie gehört hast. Eine Frau erscheint am Himmel, in Sonnenlicht gekleidet, der Mond unter ihren Füßen, eine Krone aus zwölf Sternen um ihren Kopf. Sie ist schwanger, und sie schreit vor Wehen, denn etwas zur Welt zu bringen, das die Welt braucht, ist nie schmerzfrei.
+Ein großes Zeichen erschien am Himmel: eine Frau, mit der Sonne bekleidet, den Mond unter ihren Füßen und auf dem Kopf eine Krone aus zwölf Sternen. Sie war schwanger und schrie in den Wehen.
 
-Dann reißt der Himmel ein zweites Mal auf, und ab hier hört es auf, hübsch zu sein: ein gewaltiger roter Drache, sieben gekrönte Köpfe, zehn Hörner, ein Schwanz, massig genug, um ein Drittel der Sterne vom Himmel zu reißen und auf die Erde zu schleudern. Er postiert sich direkt vor ihr, zusammengekauert, lauernd. In der Sekunde, in der das Baby geboren wird, will er es komplett verschlingen. Das ist die echte Bedrohung hinter jeder anderen Bedrohung in diesem Buch - keine Metapher für Pech, ein tatsächlicher Feind, der tatsächlich Jagd auf ein Kind macht.
+Ein zweites Zeichen erschien: ein riesiger roter Drache mit sieben Köpfen, zehn Hörnern und sieben Kronen. Sein Schwanz fegte ein Drittel der Sterne vom Himmel und schleuderte sie hinab. Er lauerte vor der Frau, um ihr Kind zu verschlingen, sobald es geboren war.
 
-Das Kind wird trotzdem geboren. Ein Sohn, der alle Nationen regieren wird - und eine halbe Sekunde bevor die Kiefer des Drachen zuschnappen, wird der Junge sicher hinaufgerissen, direkt zu Gottes eigenem Thron. Der Drache verfehlt ihn. Komplett.
+Sie brachte einen Sohn zur Welt, der alle Völker mit eisernem Stab regieren wird. Und das Kind wurde zu Gott und zu seinem Thron entrückt. Die Frau floh in die Wüste, wo Gott für 1260 Tage einen Ort für sie vorbereitet hatte.
 
-Direkt danach bricht Krieg im Himmel aus: Michael und seine Engel gegen den Drachen und die seinen. Der Drache verliert, und für ihn ist da oben kein Platz mehr - er wird endgültig auf die Erde hinabgeschleudert, und eine Stimme verkündet genau, warum: Der Ankläger ist gestürzt, besiegt durch das Blut des Lammes und durch das schlichte, sture Zeugnis von Leuten, die sich weigerten, ihre eigene Haut zu retten, nur um ihm zu entkommen. Sich zu weigern, etwas vorzuspielen, selbst unter Bedrohung - das ist selbst eine Waffe, die ihn besiegt.
+Im Himmel brach Krieg aus. Michael und seine Engel kämpften gegen den Drachen und seine Engel, und der Drache verlor. Für ihn war dort kein Platz mehr. Er wurde hinabgeworfen, die uralte Schlange, die Teufel und Satan heißt und die ganze Welt verführt.
 
-Wütend, und weil ihm eine Zeit davonläuft, von der er weiß, dass er sie nicht hat, wendet sich der Drache gegen die Frau - und als sie entkommt, richtet er seine Wut gegen alle, die zu ihr gehören. Das bist du, wenn du auf dieser Seite stehst. Lies das als Warnung, aber lies es vor allem als Erleichterung: Den Drachen zu besiegen, war zu keinem einzigen Zeitpunkt dein Auftrag. Jesus hat das bereits erledigt, im Himmel, bevor dieser Kampf je bis in dein Leben runterreichte. Dein Job war nie, den Krieg zu gewinnen. Er ist nur, weiter auf den zu zeigen, der ihn schon gewonnen hat - selbst während der Drache, in die Enge getrieben und mit ablaufender Uhr, härter auf dich losgeht als je zuvor.
+Eine laute Stimme sagte: „Jetzt sind die Rettung und das Reich unseres Gottes da! Der Ankläger unserer Brüder und Schwestern, der sie Tag und Nacht angeklagt hat, ist hinabgeworfen. Sie haben ihn besiegt durch das Blut des Lammes und durch das Wort ihres Zeugnisses, und sie haben ihr Leben nicht so geliebt, dass sie vor dem Tod zurückgeschreckt wären. Darum freut euch, ihr Himmel. Aber wehe euch, Erde und Meer, denn der Teufel ist voller Wut zu euch herabgekommen, weil er weiß, dass er wenig Zeit hat.“
+
+Der Drache verfolgte die Frau. Sie bekam die Flügel eines großen Adlers, um in die Wüste zu gelangen. Er spie ihr einen Strom nach, um sie fortzuschwemmen, und die Erde öffnete ihren Mund und verschluckte ihn. Rasend vor Wut zog er los, um gegen ihre übrigen Kinder Krieg zu führen: gegen die, die Gottes Gebote halten und am Zeugnis für Jesus festhalten.
+
+Und er stand am Strand des Meeres.
 
 {{< story_links base="/quick/content/jesus" appl="/appl/content/jesus" expl="/expl/content/jesus/a-different-christmas-story" kids="/kids/teens/11-the-christmas-story-with-a-dragon-in-it" >}}
 
 ## Der Drache und die zwei Tiere (Kapitel 13) {#beasts}
 
-Check die Bilanz des Drachen, bevor er seinen nächsten Zug macht, denn sie zählt: Er hat versucht, Jesus zu töten - gescheitert. Er hat versucht, seinen Platz im Himmel zu behalten - rausgeworfen. Er hat über Jahrhunderte versucht, Israel auszulöschen - auch daran gescheitert. Das ist kein ungeschlagener Gegner. Das ist etwas, das in die Enge getrieben wurde, keine guten Optionen mehr hat und deswegen tobt.
+Aus dem Meer stieg ein Tier mit zehn Hörnern und sieben Köpfen. Es glich einem Leoparden, mit den Tatzen eines Bären und dem Maul eines Löwen, und der Drache gab ihm seine Macht und seinen Thron. Einer seiner Köpfe schien tödlich verwundet gewesen zu sein, aber die Wunde war verheilt. Die ganze Welt staunte. „Wer ist wie das Tier?“, sagten sie. „Wer kann gegen es kämpfen?“
 
-Also greift er zu neuen Waffen - zwei Tieren. Das erste kriecht aus dem Meer: rohe, brutale Gewalt, angebetet von fast allen, ausgestattet mit Macht über jeden Stamm, jede Sprache und jede Nation. Die Leute reihen sich ein und fragen: Wer kann schon gegen es kämpfen? - als wäre nackte Macht automatisch die Gewinnerseite, als hätte der Stärkere einfach offensichtlich recht. Kommt dir das bekannt vor? Es ist genau derselbe Sog wie bei der lautesten, mächtigsten Stimme im Raum, der zu widersprechen sich niemand traut.
+Zweiundvierzig Monate lang durfte es große Reden führen und Gott lästern. Es durfte gegen Gottes Volk Krieg führen und es besiegen. Alle, deren Name nicht im Lebensbuch des Lammes stand, beteten es an.
 
-Das zweite Tier kriecht aus der Erde. Dieses herrscht nicht mit Gewalt - es täuscht: vollführt Zeichen, lässt Feuer vom Himmel fallen, blendet die Leute in den Gehorsam. Es errichtet ein Bild des ersten Tieres und zwingt alle, wirklich alle, es anzubeten oder komplett ausgeschlossen zu werden: kein Kaufen, kein Verkaufen, keinerlei Teilnahme am ganz normalen Leben ohne ein Zeichen auf der Hand oder der Stirn. Wirtschaftliche Ausgrenzung dafür, dass man nicht mitspielt, ist keine Zukunftsprognose, die für den Schockeffekt in dieses Buch geworfen wurde - es ist genau die Art von Druck, unter der die ersten Leser schon lebten, und genau die Art von Druck, die es heute noch gibt, in kleineren, leiseren Versionen: Mach mit oder werd rausgefroren.
+„Wer Ohren hat, soll hören“, schrieb Johannes. „Hier braucht Gottes Volk Ausdauer und Treue.“
 
-Nimm die beiden zusammen, und du bekommst eine groteske Kopie des Echten - eine Fälschung der Dreieinigkeit: der Drache als Ersatz für Gott, das erste Tier für Christus, das zweite Tier für den Geist. Nah genug dran, gut genug verkleidet, um fast jeden zu täuschen, der nicht genau hinsieht.
+Dann stieg ein anderes Tier aus der Erde auf. Es hatte zwei Hörner wie ein Lamm und redete wie ein Drache. Es tat große Zeichen, ließ sogar Feuer vom Himmel fallen und verführte die Menschen dazu, ein Standbild des ersten Tieres zu machen. Es gab dem Standbild Atem, sodass es sprechen konnte, und wer es nicht anbeten wollte, sollte getötet werden.
 
-Aber schau noch mal hin, denn die Nähte platzen schon. Der ganze Laden läuft auf Gewalt und Trickserei - nichts wird freiwillig angeboten, nichts überlebt ohne Drohungen, die es stützen. Er kann kein einziges Ding bauen, das wirklich Bestand hat. Währenddessen hat das, was er kopiert - der echte König - längst gewonnen, endgültig, bevor diese Fälschung überhaupt aus dem Meer geklettert ist. Das zu wissen, lässt den Druck nicht verschwinden. Es sagt dir nur, welche Seite am Ende tatsächlich noch stehen wird.
+Es zwang alle, Kleine und Große, Reiche und Arme, Freie und Sklaven, ein Zeichen an der rechten Hand oder an der Stirn anzunehmen. Ohne das Zeichen, den Namen des Tieres oder seine Zahl konnte niemand kaufen oder verkaufen.
+
+„Hier braucht es Weisheit“, schrieb Johannes. „Wer Verstand hat, berechne die Zahl des Tieres, denn es ist die Zahl eines Menschen: 666.“
 
 {{< story_links base="/quick/content/beasts" appl="/appl/content/beasts" expl="/expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation" kids="/kids/teens/12-the-beast-the-number-and-why-666-isnt-about-you" >}}
 
 ## Die zwei Ernten (Kapitel 14) {#harvest}
 
-Nach zwei Kapiteln voller Tiere, Zeichen und erzwungenem Mitmachen kommt hier der Reset: das Lamm, stehend auf dem Berg Zion, und bei ihm 144.000, die seinen Namen und den Namen seines Vaters auf der Stirn tragen - statt des Zeichens des Tieres. Sie singen ein Lied, das sonst niemand lernen kann - ein Lied, das nur Leuten gehört, die durchgemacht haben, was sie durchgemacht haben, und trotzdem loyal geblieben sind. Jesus hat diesen Kampf schon am Kreuz gewonnen. Die Gemeinde hat den Krieg nicht gewonnen; sie hat einem Sieg die Treue gehalten, der schon feststand - eine ganz gewöhnliche Weigerung, sich zu verbiegen, nach der anderen. Das ist alles. Das ist die komplette Qualifikation dafür, da zu stehen und zu singen: Sie sind nicht eingeknickt.
+Dann schaute Johannes hin, und da stand das Lamm auf dem Berg Zion und mit ihm die 144.000, die seinen Namen und den Namen seines Vaters an der Stirn trugen. Sie sangen ein neues Lied, das sonst niemand lernen konnte. Sie hatten sich rein gehalten, sie folgten dem Lamm, wohin es auch ging, und in ihrem Mund fand sich keine Lüge.
 
-Als Nächstes fliegen drei Engel über den Himmel, jeder schreit eine Warnung in voller Lautstärke: Fürchtet Gott, betet das Tier nicht an, das Gericht kommt für jeden, der den bequemen Weg nimmt. Das ist kein Kleingedrucktes. Es ist die letzte, lauteste Chance, es sich anders zu überlegen, bevor der nächste Teil passiert.
+Drei Engel flogen über den Himmel. Der erste hatte eine gute Nachricht für alle Völker: „Fürchtet Gott und gebt ihm die Ehre, denn die Stunde seines Gerichts ist gekommen. Betet den an, der Himmel, Erde und Meer gemacht hat.“ Der zweite rief: „Gefallen, gefallen ist Babel, die große Stadt!“ Der dritte warnte: Wer das Tier anbetet und sein Zeichen annimmt, wird den Wein von Gottes Zorn trinken und keine Ruhe haben, weder Tag noch Nacht.
 
-Und der nächste Teil ist unverblümt: Nicht alle dürfen singen. Die Leute, die auf Nummer sicher gegangen sind, die das Zeichen genommen haben, um ihren Platz am Tisch zu behalten und den Preis fürs Auffallen zu vermeiden, werden nicht von der härteren Konsequenz verschont - sie bekommen eine schwerere, hier beschrieben als eine Kelter, die vor der Stadt getreten wird, Blut so hoch wie die Zügel eines Pferdes. Dieses Buch mildert das Bild nicht ab, damit es sich leichter aushalten lässt. Es soll sich nicht leicht aushalten lassen.
+„Hier“, schrieb Johannes, „braucht Gottes Volk Ausdauer.“ Und eine Stimme vom Himmel sagte: „Schreib auf: Glücklich sind die Toten, die von jetzt an im Herrn sterben.“ „Ja“, sagte der Geist, „sie dürfen sich von ihrer Mühe ausruhen, denn was sie getan haben, geht mit ihnen.“
 
-Zwei Sicheln fahren über die Erde. Ein Engel sammelt eine Getreideernte ein - das ist das Einbringen, Menschen, die sicher nach Hause geholt werden. Ein anderer sammelt eine Traubenernte und wirft sie in die große Kelter von Gottes Zorn - das ist Gericht, vollständig und endgültig. Dasselbe Feld, derselbe Moment, zwei komplett verschiedene Ausgänge, die einzig und allein davon abhängen, auf welcher Seite du tatsächlich standest, als die Sichel durchkam.
+Dann sah Johannes eine weiße Wolke, und darauf saß einer wie ein Menschensohn, mit einer goldenen Krone auf dem Kopf und einer scharfen Sichel in der Hand. „Die Ernte ist reif“, rief ein Engel. Er schwang seine Sichel über die Erde, und die Erde wurde abgeerntet.
 
-Das ist das Kapitel, in dem die Entscheidung, die du vor dir herschiebst - die, um die sich alle um dich herum genauso still drücken - aufhört, etwas zu sein, das man offenlassen kann. Wahrheit hört auf, eine Debatte zu sein, bei der man sich raushalten kann. Eingesammelt wird am Ende jeder. Die einzige echte Frage, die dieses Kapitel dir dalässt, ist, in welcher Ernte du bist.
-
-Und falls sich das anfühlt, als würdest du in die Ecke gedrängt: Schau auf den Zeitpunkt. Das ist nicht das letzte Kapitel – acht weitere folgen, und das Allerletzte, was das Buch sagt, ist *Komm*. Die Entscheidung ist echt. Aber niemand wird auf eine Tür zugetrieben, die schon zufällt.
+Ein anderer Engel mit einer Sichel erntete die Trauben der Erde und warf sie in die große Kelter von Gottes Zorn. Die Kelter wurde draußen vor der Stadt getreten, und Blut floss aus ihr, so hoch wie die Zügel eines Pferdes, Hunderte von Kilometern weit.
 
 {{< story_links base="/quick/content/harvest" appl="/appl/content/harvest" expl="/expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation" kids="/kids/teens/13-two-harvests-and-which-one-youre-in" >}}
 
 ## Die Zornschalen (Kapitel 15-16) {#bowls}
 
-Bevor die Schalen überhaupt ausgegossen werden, gibt es eine Szene, bei der es sich lohnt anzuhalten: Menschen, die das Tier und sein Zeichen abgelehnt haben, stehen auf einem Meer aus Glas, mit Feuer vermischt, halten Harfen und singen das Lied des Mose und das Lied des Lammes. Nach der Rechnung der Welt haben sie alles verloren - Status, Sicherheit, manchmal ihr Leben - und da stehen sie und singen. Das ist keine Verdrängung. So sieht Treue tatsächlich aus, von der anderen Seite des Preises betrachtet.
+Johannes sah so etwas wie ein gläsernes Meer, mit Feuer vermischt. Daneben standen die, die das Tier, sein Standbild und seine Zahl besiegt hatten, mit Harfen von Gott. Sie sangen das Lied des Mose und das Lied des Lammes: „Groß und wunderbar sind deine Taten, Herr, Gott, Allmächtiger. Gerecht und wahr sind deine Wege. Alle Völker werden kommen und dich anbeten.“
 
-Dann bekommen sieben Engel sieben Schalen in die Hand, voll von Gottes Zorn, und er ergießt sich - nicht wahllos, sondern gezielt. Jede einzelne Schale landet exakt da, wo sie hinsoll: Geschwüre auf den Leuten, die das Zeichen des Tieres tragen und sein Bild anbeten. Das Meer wird zu Blut, wie etwas, das schon tot ist. Flüsse und Quellen werden auch zu Blut, und eine Stimme sagt, das ist gerecht - denn das sind dieselben Leute, die das Blut derer vergossen haben, die treu geblieben sind. Sie trinken nur zurück, was sie selbst ausgeschüttet haben. Die Sonne versengt die Menschen mit Feuer, und statt umzukehren, verfluchen sie Gottes Namen und verweigern ihm Anerkennung und Umkehr. Als Nächstes fällt Finsternis, und die Menschen zerbeißen sich vor Schmerz die eigene Zunge - und ändern trotzdem nicht den Kurs.
+Dann kamen sieben Engel aus dem Tempel und bekamen sieben goldene Schalen voll von Gottes Zorn. Der Tempel füllte sich mit Rauch von seiner Herrlichkeit, und niemand konnte hineingehen, bis alles vorbei war.
 
-Das ist das Muster, das sich durch das Ganze zieht: Verhärtet ist nicht dasselbe wie ahnungslos. Diese Leute wissen genau, wer das tut, und rühren sich trotzdem nicht. Lange nach dem Punkt, an dem sich eigentlich etwas lösen müsste, lösen sich manche Herzen einfach nicht.
+Die erste Schale brachte schlimme Geschwüre über die, die das Zeichen des Tieres trugen. Die zweite machte das Meer zu Blut, und alles darin starb. Die dritte machte die Flüsse und Quellen zu Blut. „Du bist gerecht“, sagte ein Engel. „Sie haben das Blut deines Volkes und deiner Propheten vergossen, und du hast ihnen Blut zu trinken gegeben.“ Bei der vierten versengte die Sonne die Menschen, und sie verfluchten Gottes Namen und wollten nicht umkehren. Bei der fünften wurde das Reich des Tieres finster, und sie zerbissen sich vor Schmerz die Zunge, verfluchten Gott wieder und kehrten immer noch nicht um.
 
-Die sechste Schale trocknet den Euphrat aus, um den Königen aus dem Osten den Weg freizumachen, und dämonische Geister ziehen los und versammeln die Herrscher der ganzen Welt für eine letzte Konfrontation - an einem Ort, dessen Name längst Kurzform für die totale Katastrophe geworden ist: Harmagedon. Sie versammeln sich dort siegessicher - bewaffnet, verbündet, überzeugt, dass das der Kampf ist, den sie endlich gewinnen.
+Die sechste trocknete den Fluss Euphrat aus, um den Weg für die Könige aus dem Osten frei zu machen. Drei widerliche Geister wie Frösche kamen aus den Mäulern des Drachen, des Tieres und des falschen Propheten und zogen los, um die Könige der ganzen Welt zum Kampf am großen Tag Gottes zu versammeln.
 
-Sie sind schon erledigt. Sie wissen es nur noch nicht. Die siebte Schale ergießt sich in die Luft selbst, und eine Stimme vom Thron sagt: Es ist geschehen. Blitze, Donner, das schlimmste Erdbeben, seit es Menschen gibt, einstürzende Städte, Hagel, schwer genug, um zu zermalmen - und selbst dann, selbst angesichts von all dem, verfluchen die Menschen Gott, statt umzukehren. Die Heere bei Harmagedon glauben, sie stehen kurz davor, um die Welt zu kämpfen. Sie stehen kurz davor, zuzusehen, wie sie endet.
+„Sieh, ich komme wie ein Dieb. Glücklich, wer wach bleibt und seine Kleider anbehält.“
 
-Das klingt nach dem denkbar schlimmsten Cliffhanger – bis dir auffällt, wer sich keine Sorgen macht. Niemand auf Gottes Seite wird bei Harmagedon als kämpfend beschrieben. Sie kommen nicht einmal vor. Die Schlacht, auf die sich alle gefasst gemacht haben, braucht sie am Ende gar nicht.
+Sie versammelten die Könige an dem Ort, der Harmagedon heißt.
+
+Der siebte Engel goss seine Schale in die Luft, und eine laute Stimme vom Thron sagte: „Es ist geschehen!“ Es gab das schlimmste Erdbeben, seit es Menschen auf der Erde gibt. Die große Stadt zerbrach in drei Teile, die Städte der Völker stürzten ein, Inseln verschwanden, und riesige Hagelbrocken krachten herab. Und immer noch verfluchten die Menschen Gott.
 
 {{< story_links base="/quick/content/bowls" appl="/appl/content/bowls" expl="/expl/content/bowls/the-bowls-of-wrath" kids="/kids/teens/14-when-knowing-better-changes-nothing" >}}
 
 ## Die Hure (Kapitel 17-19) {#harlot}
 
-Eine letzte Täuschung muss entlarvt werden, bevor diese Geschichte enden darf, und ihre Entlarvung zeigt, worauf das ganze Buch eigentlich hinauslief: nicht nur ein Kampf gegen das Böse, sondern Gott, der sich für immer an sein Volk bindet - eine Hochzeit, nicht nur ein Krieg.
+Einer der sieben Engel sagte: „Komm, ich zeige dir das Gericht über die große Hure.“
 
-Hier ist die Täuschung, und es ist die verführerischste im ganzen Buch: eine Frau, blendend schön, reitet auf dem Tier, gekleidet in Purpur und Scharlach, behängt mit Gold und Juwelen und Perlen, in der Hand einen goldenen Kelch. Alles an ihr schreit Erfolg, Luxus, das gute Leben - die Art Leben, die du bekommst, wenn du einfach mitspielst, aus ihrem Kelch trinkst, aufhörst, dir selbst das Leben schwer zu machen. Sie heißt Babel, und das Etikett auf ihrer Stirn sagt es unverblümt: Mutter der Huren und von allem Abscheulichen auf der Erde.
+Johannes sah eine Frau auf einem scharlachroten Tier mit sieben Köpfen und zehn Hörnern sitzen. Sie war in Purpur und Scharlach gekleidet, funkelte von Gold, Edelsteinen und Perlen und hielt einen goldenen Becher voller Dreck in der Hand. Auf ihrer Stirn stand: Babel, die Große, Mutter der Huren. Sie war betrunken vom Blut des Volkes Gottes, vom Blut derer, die für Jesus den Mund aufgemacht hatten.
 
-Zieh das Kleid zurück, und da ist das Tier, direkt darunter, mit allen Zähnen. Sie war nie eine Braut. Sie ist ein Betrug, der exakt dieselbe Lüge fährt wie die Tiere, nur hübscher angezogen - und hier kommt der Teil, der dich wirklich beunruhigen sollte: Sie ist betrunken vom Blut der Leute, die treu geblieben sind, und jede Menge Leute innerhalb der Gemeinde selbst sind auf ihre Show reingefallen. Weil sie nicht wie eine Bedrohung aussieht. Sie sieht aus wie Erfolg. Es sieht aus, als hätten alle anderen längst, was sie verkauft - warum bist also ausgerechnet du der, der sich sperrt?
+Der Engel erklärte es. Die sieben Köpfe waren sieben Berge und zugleich sieben Könige. Die zehn Hörner waren zehn Könige, die dem Tier ihre Macht geben würden. „Sie werden gegen das Lamm Krieg führen, und das Lamm wird sie besiegen, denn es ist der Herr aller Herren und der König aller Könige, und die bei ihm sind, sind berufen, auserwählt und treu. Die Frau, die du gesehen hast, ist die große Stadt, die über die Könige der Erde herrscht. Und die Hörner und das Tier werden sie hassen. Sie werden sie ausplündern, sie verschlingen und im Feuer verbrennen.“
 
-Ihr letzter Auftritt wirkt makellos, bis er in sich zusammenfällt. Genau die Mächte, die der Teufel losgeschickt hat, um Gottes Volk zu zerstören, wenden sich stattdessen gegen sie und reißen sie komplett in Stücke - verbrennen sie, plündern sie aus, verschlingen sie. Seine eigene Waffe, gegen ihn selbst gerichtet - denn nichts, was auf einer Lüge gebaut ist, hält zusammen, sobald die Leute, die den Laden führen, einander nicht mehr brauchen.
+Ein anderer Engel kam herab, so hell, dass die Erde aufleuchtete: „Gefallen, gefallen ist Babel, die große Stadt!“ Und eine Stimme sagte: „Geh hinaus aus ihr, mein Volk, damit du an ihren Sünden keinen Anteil bekommst.“
 
-Und dann feiert der Himmel seine eigene Feier - nicht über ein Partykleid, sondern über ein Hochzeitskleid. Die Braut hat sich bereitgemacht. Ein Reiter auf einem weißen Pferd - diesmal der echte, keine Fälschung - zieht aus, um zu vollenden, was der falsche Reiter auf dem weißen Pferd aus Kapitel sechs nur nachahmen konnte. Das Tier und der falsche Prophet werden gestürzt. Der Weg ist endlich, vollständig frei.
+Die Könige, die mit ihr gefeiert hatten, standen weit weg und weinten: „In einer einzigen Stunde ist dein Gericht gekommen!“ Die Händler weinten, weil niemand mehr ihre Ware kaufte: Gold, Seide, Gewürze, Wein, Getreide, Rinder, Schafe, Pferde, Wagen und Menschen mit Leib und Seele. Auch die Seeleute streuten sich Staub auf den Kopf und weinten.
 
-Das war nie nur eine Geschichte darüber, den Druck zu überleben. Es ging immer schon um eine Hochzeit, die auf der anderen Seite davon wartet.
+Ein starker Engel hob einen Stein auf, groß wie ein Mühlstein, und schleuderte ihn ins Meer. „So wird Babel niedergeworfen und nie wieder gefunden werden. Keine Harfen und Flöten mehr in dir, keine Handwerker, kein Geräusch der Mühle, kein Licht einer Lampe, keine Stimme von Bräutigam und Braut.“ In ihr fand man das Blut der Propheten und des Volkes Gottes.
+
+Dann brauste es im Himmel wie von einer riesigen Menge: „Halleluja! Rettung, Herrlichkeit und Macht gehören unserem Gott! Seine Urteile sind wahr und gerecht.“ Und wieder: „Halleluja! Der Herr, unser Gott, der Allmächtige, regiert. Die Hochzeit des Lammes ist gekommen, und seine Braut hat sich bereit gemacht.“ Sie durfte feines Leinen anziehen, strahlend und rein: das Gute, das Gottes Volk getan hat.
+
+„Schreib auf“, sagte der Engel. „Glücklich sind, die zum Hochzeitsmahl des Lammes eingeladen sind.“ Johannes fiel dem Engel zu Füßen. „Tu das nicht!“, sagte der Engel. „Ich bin ein Diener wie du. Bete Gott an.“
+
+Dann sah Johannes den Himmel weit offen, und da war ein weißes Pferd. Sein Reiter heißt Treu und Wahrhaftig. Seine Augen sind wie Feuerflammen, auf seinem Kopf sind viele Kronen, sein Gewand ist in Blut getaucht, und sein Name ist: das Wort Gottes. Die Heere des Himmels folgten ihm auf weißen Pferden, in reines weißes Leinen gekleidet. Aus seinem Mund kam ein scharfes Schwert, und auf seinem Gewand stand: König aller Könige und Herr aller Herren.
+
+Ein Engel, der in der Sonne stand, rief die Vögel zu einem großen und schrecklichen Festmahl. Das Tier und die Könige der Erde versammelten ihre Heere, um gegen den Reiter zu kämpfen. Das Tier wurde gefangen und mit ihm der falsche Prophet, der die Menschen mit seinen Zeichen getäuscht hatte, und beide wurden lebendig in den Feuersee geworfen. Die Übrigen wurden durch das Schwert aus dem Mund des Reiters getötet, und die Vögel fraßen sich satt.
 
 {{< story_links base="/quick/content/harlot" appl="/appl/content/harlot" expl="/expl/content/harlot/who-is-the-harlot-babylon-part-1" kids="/kids/teens/15-babylon-falls" >}}
 
 ## Das Millennium (Kapitel 20) {#1000y}
 
-Der Drache wird gefesselt und für tausend Jahre in den Abgrund geworfen - weggesperrt, unfähig, die Nationen weiter zu täuschen. Und die Menschen, die sich geweigert haben, das Tier anzubeten, die das Zeichen nicht genommen haben, selbst als es sie alles kostete, werden lebendig und regieren mit Christus. Das ist der Twist, der unter dem ganzen Buch vergraben liegt: Während es die ganze Zeit so aussah, als würde die Gemeinde verlieren - gehasst, ausgegrenzt, verspottet, manchmal getötet -, hat sie in Wirklichkeit regiert. Nur eben nicht mit der Art von Macht, auf die irgendjemand geachtet hat, und nach niemandes Zeitplan außer dem von Gott.
+Ein Engel kam herab mit dem Schlüssel zum Abgrund und einer großen Kette. Er packte den Drachen, die uralte Schlange, den Teufel, fesselte ihn für tausend Jahre, warf ihn hinein und schloss über ihm zu, damit er die Völker nicht mehr verführen konnte, bis die tausend Jahre vorbei waren.
 
-Denk mal durch, was das für jeden zermürbenden, demütigenden Moment weiter vorn in dieser Geschichte wirklich bedeutet: die Zeugen, die tot auf der Straße lagen, während die Welt über ihren Leichen feierte. Die Gemeinde, die nichts mehr auf dem Konto hatte und trotzdem ohne eine einzige Beschwerde gelobt wurde. Jeder Jugendliche, der je still geblieben ist in einem Raum, der ihn lauter wollte, oder loyal geblieben ist in einem Raum, der ihn zum Einknicken bringen wollte. Nichts davon war umsonst. Nichts davon war unsichtbar für das einzige Publikum, das wirklich zählte. Es war Regieren, das nur noch nicht nach Regieren aussah.
+Johannes sah Throne, und denen, die darauf saßen, wurde das Recht gegeben zu richten. Er sah die Seelen derer, die wegen ihres Zeugnisses für Jesus und wegen Gottes Wort enthauptet worden waren, die das Tier nicht angebetet und sein Zeichen nicht angenommen hatten. Sie wurden lebendig und herrschten mit Christus tausend Jahre. Die übrigen Toten wurden nicht lebendig, bis die tausend Jahre vorbei waren. Das ist die erste Auferstehung. Glücklich und heilig ist, wer daran teilhat. Der zweite Tod hat keine Macht über sie.
 
-Nach den tausend Jahren wird der Drache ein letztes Mal freigelassen, täuscht die Nationen ein letztes Mal, versammelt sie für einen letzten Angriff - und Feuer fällt vom Himmel und beendet es. Der Teufel, der hinter allem steckte - hinter jeder Fälschung, jeder Täuschung, jedem Zeichen, jeder Drohung, jedem Tier -, wird endgültig in den Feuersee geworfen. Für immer. Keine weiteren Freilassungen, kein zweiter Akt.
+Wenn die tausend Jahre vorbei sind, wird der Satan freigelassen. Er wird losziehen und die Völker verführen, Gog und Magog, und sie zum Krieg versammeln, so zahlreich wie der Sand am Meer. Sie umzingelten das Lager des Volkes Gottes und die Stadt, die er liebt. Da fiel Feuer vom Himmel und verzehrte sie. Und der Teufel wurde in den Feuersee geworfen, wo auch das Tier und der falsche Prophet waren.
 
-Dann kommt der Moment, auf den das ganze Buch zugelaufen ist: ein großer weißer Thron, und die Toten - alle, ohne Ausnahme - stehen davor. Bücher werden geöffnet. Die Menschen werden nach dem gerichtet, was sie getan haben. Und ein weiteres Buch wird geöffnet: das Buch des Lebens. Jeder, dessen Name dort nicht geschrieben steht, wird in den Feuersee geworfen, zusammen mit dem Teufel, der versucht hat, ihn dazu zu bringen, sich selbst rauszustreichen.
-
-Das ist die letzte Abrechnung. Keine Panikmache - die tatsächliche, endgültige Antwort auf die Frage, die diese ganze Geschichte seit Kapitel eins stellt: Zu wem hast du wirklich gehört, als es dich etwas gekostet hat, das zu sagen?
+Dann sah Johannes einen großen weißen Thron und den, der darauf saß. Erde und Himmel flohen vor ihm. Die Toten, Große und Kleine, standen vor dem Thron, und Bücher wurden geöffnet. Noch ein Buch wurde geöffnet, das Buch des Lebens. Die Toten wurden nach dem gerichtet, was sie getan hatten, wie es in den Büchern stand. Das Meer gab seine Toten heraus, ebenso der Tod und das Totenreich. Dann wurden der Tod und das Totenreich in den Feuersee geworfen. Das ist der zweite Tod. Wessen Name nicht im Buch des Lebens stand, der wurde auch hineingeworfen.
 
 {{< story_links base="/quick/content/1000y" appl="/appl/content/1000y" expl="/expl/content/1000y/the-thousand-year-kingdom" kids="/kids/teens/16-the-thousand-years-that-isnt-a-countdown" >}}
 
 ## Der neue Himmel und die neue Erde (Kapitel 21-22) {#paradise}
 
-Alles, was du durchgestanden hast, um hier anzukommen - der Druck, der Spott, das Dagegenhalten, die Momente, in denen es so viel leichter gewesen wäre, einfach still zu werden -, hat immer schon hierhin geführt: zu einer Hochzeit. Eine Stadt kommt aus dem Himmel herab, geschmückt wie eine Braut an ihrem Hochzeitstag, und eine Stimme vom Thron sagt den Satz, auf den die ganze Geschichte zugelaufen ist: „Sieh her - Gottes Wohnung ist jetzt bei den Menschen. Er wird bei ihnen wohnen. Er wird jede Träne von ihren Augen abwischen. Es wird keinen Tod mehr geben, keine Trauer, kein Geschrei, keinen Schmerz mehr, denn all das ist bereits vergangen."
+Dann sah Johannes einen neuen Himmel und eine neue Erde. Die ersten waren vergangen, und das Meer gab es nicht mehr. Er sah die heilige Stadt, das neue Jerusalem, von Gott aus dem Himmel herabkommen, geschmückt wie eine Braut für ihren Mann.
 
-Lies das noch mal, langsam, denn das ist kein vager Trost - das ist eine Liste, und sie ist konkret. Kein Tod mehr. Kein Weinen mehr. Kein Schmerz mehr. Jedes einzelne Ding, das Treue etwas hat kosten lassen: weg, endgültig, ersetzt durch ein Leben so solide, dass alles davor wie der grobe Entwurf aussieht.
+Eine laute Stimme vom Thron sagte: „Sieh! Gottes Wohnung ist jetzt bei den Menschen. Er wird bei ihnen wohnen, und sie werden sein Volk sein. Er wird jede Träne von ihren Augen abwischen. Es wird keinen Tod mehr geben, keine Trauer, kein Weinen und keinen Schmerz, denn das Alte ist vergangen.“
 
-Die Stadt selbst ist fast zu viel, um sie zu beschreiben: Mauern aus Jaspis, Straßen aus so reinem Gold, dass es wie Glas aussieht, Grundsteine besetzt mit Edelsteinen in jeder vorstellbaren Farbe, zwölf Tore, jedes aus einer einzigen Perle geschnitten. Nirgendwo darin ein Tempel, denn Gott selbst und das Lamm sind jetzt der Tempel - kein Gebäude mehr nötig, um in seine Nähe zu kommen, weil zwischen ihm und seinem Volk keine Distanz mehr übrig ist, die man überbrücken müsste. Keine Sonne, kein Mond, weil nichts davon gebraucht wird: Die Herrlichkeit Gottes ist das Licht, das Lamm ist die Lampe, und die Tore schließen sich nie, weil nirgendwo mehr Nacht übrig ist, vor der man sie verschließen müsste.
+Und der auf dem Thron saß, sagte: „Sieh, ich mache alles neu. Schreib es auf, denn auf diese Worte ist Verlass. Es ist geschehen. Ich bin das Alpha und das Omega, der Anfang und das Ende. Wer durstig ist, dem gebe ich umsonst Wasser aus der Quelle des Lebens. Wer siegt, wird das alles erben, und ich werde sein Gott sein, und er wird mein Kind sein. Aber die Feigen, die Untreuen, die Mörder, die Unmoralischen, die Zauberei treiben, die Götzendiener und alle Lügner werden ihren Platz im Feuersee haben.“
 
-Mittendurch fließt ein Fluss, klar wie Kristall, direkt vom Thron, mit einem Baum an jedem Ufer, der jeden Monat Früchte trägt, und Blättern zur Heilung jeder Nation, die je für irgendetwas geblutet hat - jeder Krieg, jede Verfolgung, jede stille, unfaire Sache, wegen der je irgendjemand ausgegrenzt wurde. Der Fluch, der die Welt aufgerissen hat, ganz am Anfang dieser Geschichte, in einem anderen Garten, ist weg. Vorbei. Erledigt. Gottes Volk sieht endlich sein Angesicht, trägt seinen Namen und regiert mit ihm für immer.
+Einer der Engel trug Johannes auf einen hohen Berg, um ihm die Braut zu zeigen, die Frau des Lammes. Die Stadt leuchtete wie ein kostbarer Edelstein. Sie hatte eine hohe Mauer mit zwölf Toren, benannt nach den zwölf Stämmen Israels, und zwölf Grundsteine, benannt nach den zwölf Aposteln des Lammes. Der Engel maß sie aus: ein vollkommener Würfel, mehr als zweitausend Kilometer in jede Richtung. Die Stadt war aus reinem Gold, klar wie Glas. Die Grundsteine waren mit allen Arten von Edelsteinen geschmückt, und jedes Tor war eine einzige Perle.
 
-Die Braut und der Bräutigam, endlich zusammen, für immer. Und jetzt, wo du genau weißt, wie es endet - geh und lebe so, als würdest du es wirklich glauben.
+Es gab keinen Tempel in ihr, denn der Herr, Gott, der Allmächtige, und das Lamm sind ihr Tempel. Sie braucht weder Sonne noch Mond, denn Gottes Herrlichkeit erleuchtet sie, und das Lamm ist ihre Lampe. Die Völker werden in ihrem Licht gehen, und die Könige werden ihre Pracht in sie hineinbringen. Ihre Tore werden nie geschlossen, denn dort gibt es keine Nacht. Nichts Unreines wird je hineinkommen, nur die, die im Lebensbuch des Lammes stehen.
+
+Dann zeigte ihm der Engel den Strom mit dem Wasser des Lebens, klar wie Kristall, der vom Thron Gottes und des Lammes ausgeht und mitten durch die Straße der Stadt fließt. Auf beiden Seiten des Stroms wuchs der Baum des Lebens, der zwölfmal im Jahr Früchte trägt, und seine Blätter dienen zur Heilung der Völker. Der Fluch ist verschwunden. Gottes Diener werden ihm dienen. Sie werden sein Gesicht sehen, sein Name wird an ihrer Stirn stehen, und sie werden für immer und ewig herrschen.
+
+„Diese Worte sind zuverlässig und wahr“, sagte der Engel. „Versiegle sie nicht, denn die Zeit ist nahe.“
+
+„Sieh, ich komme bald“, sagte Jesus. „Glücklich sind, die an den Worten dieses Buches festhalten. Ich werde jedem geben, was seinen Taten entspricht. Ich, Jesus, habe meinen Engel gesandt, um euch dies für die Gemeinden zu sagen. Ich bin die Wurzel und der Nachkomme Davids, der helle Morgenstern.“
+
+Der Geist und die Braut sagen: „Komm!“ Wer es hört, soll sagen: „Komm!“ Wer durstig ist, soll kommen. Wer will, soll das Wasser des Lebens nehmen, umsonst.
+
+Johannes warnte alle, die das Buch hören, nichts hinzuzufügen und nichts wegzunehmen.
+
+Der dies alles bezeugt, sagt: „Ja, ich komme bald.“
+
+Amen. Komm, Herr Jesus.
+
+Die Gnade des Herrn Jesus sei mit euch allen.
 
 {{< story_links base="/quick/content/paradise" appl="/appl/content/paradise" expl="/expl/content/paradise/the-new-jerusalem" kids="/kids/teens/17-the-ending-you-actually-want" >}}

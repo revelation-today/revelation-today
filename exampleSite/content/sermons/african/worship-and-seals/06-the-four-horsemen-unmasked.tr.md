@@ -29,11 +29,11 @@ Dört atlı ayrıca, tıpkı Zekeriya'nın dört atının ve savaş arabasının
 
 İşte tablo şudur: ilk binici zaferli bir Mesih figürü gibi görünür — taçlı, fetheden, beyaz at üzerinde — ama gerçek Kuzu'nun tomarı açmaya layık ilan edildiği an başlatılan (Vahiy 5), gizlice iblisin kendi müjde kampanyasıdır. Önce aldatma gelir, sonra tırmanır: savaş (aldatmayı satın almayı reddedenlerin zulmü), sonra kıtlık (üçüncü binicinin terazisi: temel tahıl olağan fiyatının sekiz ile on altı katına çıkar, öyle ki bir günlük ücret ancak bir günlük ekmeğe yeter — en ağır biçimde yoksulları vuran bir kıtlık), ve son olarak ölüm ve onun tam hasadı. Bir sonraki sahnenin sunağın altındakilerin haykırışı olmasının nedeni budur: "Ne zamana dek?" (Vahiy 6:9-11). Aldatma, şiddet ve kıtlık seyrini tamamladıktan sonra, bu haykırış tam olarak anlam kazanır.
 
-## Bu, refah müjdesinin en eski atası
+## Bu, İman Hareketi’nin en eski atası
 
 İşte bu metnin kendi zamanımıza olağanüstü bir kesinlikle konuştuğu yer. İlk binicinin bütün cazibesi, Mesih'e benzeyip Mesih olmamasıdır — çarmıh, acı ya da Vahiy'in geri kalanının gerçek öğrencilikte ısrar ettiği sabırlı dayanıklılık olmadan zafer, güvenlik ve fetih vaat eder. Bu, atılımı, refahı ve zaferi imanın bedelsiz, garantili, doğrudan mirası olarak sunan her mesajın tam olarak şeklidir.
 
-Bu, dünyanın birçok yerinden burada daha önemlidir, çünkü en hızlı büyüyen kilise hareketlerimizin çoğunda, sağlık ve zenginlik öğretisi kenarda bir konum değildir — sıklıkla ana akıma yakındır. İlk binici, Vahiy'in tam olarak bu mesaja karşı kendi uyarısıdır: zaferle giren, bereket gibi görünen ama birkaç ayet sonra diğer üç binicinin getirdiği aynı yıkımla biten sahte bir Mesih. Bir bölüm önce ortaya konan gerçek İsa ise çarmıhla kazanır — kesilmiş bir Kuzu, kolay bir zafer sunan fetheden bir binici değil.
+Bu, dünyanın birçok yerinden burada daha önemlidir, çünkü en hızlı büyüyen kilise hareketlerimizin çoğunda, İman Hareketi öğretisi kenarda bir konum değildir — sıklıkla ana akıma yakındır. İlk binici, Vahiy'in tam olarak bu mesaja karşı kendi uyarısıdır: zaferle giren, bereket gibi görünen ama birkaç ayet sonra diğer üç binicinin getirdiği aynı yıkımla biten sahte bir Mesih. Bir bölüm önce ortaya konan gerçek İsa ise çarmıhla kazanır — kesilmiş bir Kuzu, kolay bir zafer sunan fetheden bir binici değil.
 
 ## Kapanış
 

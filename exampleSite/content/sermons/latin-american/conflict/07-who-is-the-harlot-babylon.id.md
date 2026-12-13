@@ -65,7 +65,7 @@ yang sesungguhnya sedang terjadi (lihat Wahyu 13:4, 7, 10, 13-14, 16-17; 17:6). 
 
 ## Menyebutkan benturan itu secara langsung
 
-Di sinilah kita perlu berbicara secara terang-terangan, bukan samar-samar. Injil kemakmuran —
+Di sinilah kita perlu berbicara secara terang-terangan, bukan samar-samar. Ajaran Gerakan Iman —
 ajaran bahwa iman secara pasti menghasilkan kekayaan dan kesehatan, bahwa memberi secara
 finansial berfungsi sebagai semacam transaksi rohani yang menjamin pengembalian, bahwa kekayaan
 seorang pemimpin yang tampak itu sendiri adalah bukti urapan Allah — secara fungsional, adalah

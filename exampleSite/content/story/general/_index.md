@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Poetic story"
 linkTitle: "Poetic Story (start here)"
 weight: 10

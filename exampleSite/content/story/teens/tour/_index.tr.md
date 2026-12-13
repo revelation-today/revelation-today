@@ -6,315 +6,292 @@ next: /welcome/done_story
 docType: story
 ---
 
-
-Geri sayım saatli, haberlerin içine gizlenmiş şifreli filmleri unut. Bu onlardan biri değil. Bu, etrafındaki herkes seni sessizce ve durmadan farklı biri olmaya zorlarken kendin kalmakla ilgili bir hikaye. On dakika. Dipnot yok. Sadece hikaye.
+Vahiy, baştan sona yeniden anlatılıyor. Sadece hikâye.
 
 ## Her şey nasıl başladı
 
-Başlangıçta her şey nefes alıyordu. Işık suyun üzerinde çatladı, denizler geri çekildi ve Tanrı toprağa diz çöküp bir insan şekillendirdi, ona kendi nefesini üfledi. Adem gözlerini hayatla dolup taşan bir bahçede açtı ve Tanrı bütün bunları ona teslim etti — kıskançlıkla bekçilik etsin diye değil, yönetsin diye.
-
-Bir şey eksikti: Adem yalnızdı. Bu yüzden Tanrı, Adem'in kaburgasından Havva'yı yarattı ve bir an için her şey tam olması gerektiği gibiydi. Ama uzun sürmedi. Adem, kendisine verileni, onu verenden daha çok istedi. Küçücük bir karar, ve dünya tam ortasından ikiye bölündü.
-
-Bahçeden kovulan Adem'in çocukları, kendi bahçelerini kurdular: şehirler, kuleler, imparatorluklar — gerçek olanın bıraktığı boşluğu doldurabilecek her şey. Ama Tanrı öylece çekip gitmedi. Bir adam buldu, İbrahim, ve ona bildiği her şeyi bırakıp onun yerine kendisine güvenmesini söyledi. İbrahim evet dedi — bu, bir ömür boyu beklediği oğluna mal olsa bile. Ondan Tanrı bir millet yetiştirdi: İsrail.
+Tanrı göğü ve yeri yarattı, ve her şey iyiydi. İnsanları, bir erkekle bir kadını yarattı, onlara içinde yaşam ağacı olan bir bahçe verdi ve orada onlarla birlikte yürüdü. Onlar kendi kendilerinin tanrısı olmak istediler. Yılanı dinlediler, kendilerine ait olmayanı aldılar, bahçeyi de ağacı da yitirdiler.
 
 ## Vaat
 
-İsrail vaadi taşıyordu, ama senaryosu farklı değildi. Onlar da, tıpkı Adem gibi, hediyeleri Hediye Veren'den daha çok sevecekler miydi? Sevdiler. Nesilden nesile sürüklendiler, ta ki Tanrı'yla yaptıkları anlaşma paramparça olana ve kendi topraklarından sürüklenip çıkarılana kadar — tıpkı bir zamanlar Adem'in bahçesinden kovulması gibi.
+Tanrı onlardan vazgeçmedi. İbrahim'i seçti ve onun aracılığıyla yeryüzündeki bütün aileleri kutsayacağına söz verdi. İbrahim'in soyunu Mısır'daki kölelikten çıkardı ve onları kendi halkı yaptı. Tekrar tekrar yüz çevirdiler ve sonunda ülkelerini de yitirdiler. Tanrı peygamberler aracılığıyla Davut'un soyundan bir kral, halkı için yeni bir yürek ve hiç sona ermeyecek bir krallık vaat etti.
 
-Ama Tanrı işi bitirmemişti. Bir Kurtarıcı vaat etti — asla yıkılamayacak bir krallık kuracak biri, kapısı girmek isteyen herkese sonuna kadar açık.
+## Yuhanna'nın Dünyası (Arka Plan) {#background}
 
-## Herkesin Kabul Ettiği Teklif (Arka Plan) {#background}
+Sonra İsa geldi. Roma onu çarmıha çiviledi, üçüncü gün Tanrı onu ölümden diriltti.
 
-Baskı hakkında kimsenin sana söylemediği şey şu: sende gerçekten işe yarayan türü asla baskı gibi görünmez. Herkesin çoktan kullandığı bir kestirme yol gibi görünür.
+Birkaç on yıl sonra dünyayı hâlâ Roma yönetiyordu. Yolları, limanları, askerleri ve tapınılmaktan hoşlanan bir imparatoru vardı. Asya ilinde herkesle iyi geçinmenin yolu katılmaktı: bir tutam günnük, bir put tapınağında şölen, birkaç övgü sözü. İsa'nın ardından gidenler ona Rab diyorlardı ve bu adı başka kimseye veremezlerdi.
 
----
-
-Roma'nın bir teklifi vardı ve teklif gerçekten iyiydi.
-
-İşleyen yollar. İşleyen limanlar. Varan tahıl gemileri. İnsan hafızasında ilk kez, dünyanın bir ucundan öbür ucuna soyulmadan yolculuk edebiliyordun ve birisi bunu senin için yapmıştı ve yüzü cebindeki her paranın üzerindeydi.
-
-Bedeli bir cümleydi. *Sezar Rab'dir.* Pazarda söyle. Yemekte söyle. Geçerken tapınak kapısındaki mangala bir tutam buhur at, adını listede işaretlet, evine git.
-
-Üç saniye. Kimse buna inanmıyordu. Neredeyse mesele de buydu - inanmak hiçbir zaman şart değildi. **Söylemek şarttı.**
-
-Bunu zaten biliyorsun. Doğru olduğunu düşünmedikleri bir şeyi tekrarlayan insanlar gördün; çünkü oda çoktan anlaşmıştı ve itiraz etmek değdiğinden fazlasına mal olacaktı.
-
----
-
-Hristiyanlar bunu söylemedi.
-
-Herkesten daha cesur oldukları için değil. Roma'nın olağan yöntemiyle - alenen, yavaşça, bir uyarı olarak - idam edilmiş ve ölü kalmayı reddetmiş birini duydukları için. *O'na* Rab diyorlardı ve bu sözcüğün aynı anda yalnızca bir kişiye sığdığını anlamışlardı.
-
-Bu yüzden buhuru bırakmadılar. Ve bedeli dramatik değildi. Zor olan da buydu.
-
-Kimse kapılarını kırmadı. İşleri sadece sessizleşti. İsimleri davet listelerinden düştü. Hamamlarda kimse yanlarında durmaz oldu. Bu, büyük harfle Zulüm değildi - bin tane küçük kapının kapanmasıydı ve herkes kimin kapattığını fark etmemiş gibi yapıyordu.
-
-Bazıları dayandı. Bazıları buhuru attı ve kendinden nefret etti. Çoğu bir orta yol buldu - dışarıdan uyum sağlamak, içeriden inanmaya devam etmek - ve orta yolun da bir bedeli olduğunu, sadece daha yavaş ödendiğini keşfetti.
-
----
-
-Onlardan biri Yuhanna adında biriydi.
-
-Dayandı. Ve dayandığı için, insanlar onu dinlediği için, onu Patmos'a gönderdiler: Ege'de çıplak bir kaya, on beş kilometre taş ve rüzgâr ve başka hiçbir şey.
-
-Bu bir idam değildi. İdamdan daha akıllıcaydı. Birini öldürürsen şehit yaratırsın; insanlar hikâyeyi anlatır. Bir kayanın üzerine koyarsan, o kişi sadece önemsizleşir. Konuşma onsuz devam eder. Bir yıl içinde çoğu insan neden önemli olduğunu hatırlamaz.
-
-Roma'nın sahip olduğu her ölçüte göre - etki, güvenlik, erişim, özgürlük - Yuhanna tamamen kaybetmişti.
-
----
-
-Sonra sıradan bir pazar günü, o kayanın üzerinde, gök yarıldı.
-
-Ve ona gösterilen şey bir kaçış planı değildi; sana kim ne demiş olursa olsun, dünyanın sonu için bir takvim de değildi. Anakaradaki herkesin üçer saniyelik parçalar hâlinde yanıtladığı, ama yanıtladığını hiç fark etmediği bir sorunun cevabıydı.
-
-**Burada aslında kim yönetiyor?**
-
-Gördüğünü yazdı. Biri onu adadan kaçırdı. İki bin yıl sonra bu, Kutsal Kitabındaki son kitaptır ve hâlâ soruyor.
-
-Kimse senden asla ateşe buhur atmanı istemeyecek. Soru yine de sana sorulacak, muhtemelen bu hafta ve neredeyse kesinlikle hiç soru gibi görünmeyen bir biçimde.
+Onlardan biri Yuhanna'ydı. Tanrı'nın sözünü duyurduğu ve İsa hakkında bildiklerine tanıklık ettiği için Patmos adında küçük, kayalık bir adaya düştü.
 
 {{< story_links appl="/appl/content/vision" expl="/expl/background/history/pax-romana-key-to-understand-the-book-of-revelation" kids="/kids/teens-prep/01-your-own-pax-romana" >}}
 
 ## Görüm (Bölüm 1) {#vision}
 
-Yuhanna adında yaşlı bir adam Patmos'ta mahsur — çıplak bir kaya parçası olan bir adada, gözetim altında, dünyadan koparılmış, oraya özellikle İsa hakkında susmadığı için konulmuş. Bir suçtan dolayı sürgün değil. Gerçekten kimin peşinden gittiği konusunda yalan söylemeyi reddettiği için sürgün. Bu kitabın açılış sahnesi işte bu: sadakati konusunda dürüst kaldığı için gerçek bir bedel ödeyen bir insan. Biri sana Vahiy'in tarih tahmin etmekle ilgili olduğunu söylemeden önce bunu aklında tut.
+Rab'bin günüydü. Yuhanna Ruh'un etkisindeyken arkasında borazan gibi gür bir ses yankılandı: "Gördüklerini bir kitaba yaz ve yedi kiliseye gönder."
 
-Sıradan bir pazar günü. Sonra arkasında bir ses patlıyor — bir fısıltı değil, bir his değil, havayı yaran bir borazan sesi gibi bir ses. Yuhanna arkasına dönüyor, ve her ne bekliyorsa, bu değildi.
+Konuşanın kim olduğunu görmek için döndü.
 
-Yedi kandillik havada asılı duruyor, altın rengi, alev alev — ve tam ortalarında, hiçbir kalıba sığdıramadığı biri duruyor. Ateş gibi gözler, sanki derinin altını görebilecek gibi. Fırından kor halinde çekilmiş metal gibi ayaklar. Kayaların üzerinde gürleyen bir şelale gibi bir ses. Doğrudan bakılamayacak kadar parlak bir yüz — hani güneşe dosdoğru bakamazsın, gözlerin sulanır ve kaçırırsın ya, işte öyle. Sağ elinde yedi yıldız, sanki hiç ağırlıkları yokmuş gibi duruyor. Ve ağzından: iki tarafı da bilenmiş bir kılıç.
+Yedi altın kandillik gördü, ortalarında da insanoğluna benzer biri vardı. Uzun bir kaftan giymiş, göğsüne altın bir kuşak sarmıştı. Saçları kar gibi aktı. Gözleri alev alev yanıyordu. Ayakları ocakta kızmış tunç gibi parlıyor, sesi gürül gürül akan sular gibi çınlıyordu. Sağ elinde yedi yıldız tutuyordu, ağzından iki ağızlı keskin bir kılıç çıkıyordu, yüzü de bütün gücüyle parlayan güneş gibiydi.
 
-Yuhanna'nın ağzından tek kelime çıkmıyor. Ayakta bile duramıyor. Bacakları yok olmuş gibi yere yığılıyor.
+Yuhanna ölü gibi onun ayaklarına yığıldı.
 
-Sonra — bir el. Omzunda. Ve dehşet daha yere inemeden onu çözen bir ses: "Korkma. Ben İlk ve Sonuncu'yum, Diri Olan'ım. Öldüm, ve bak — sonsuza dek yaşıyorum. Ölüm'ün ve Mezar'ın anahtarları bende."
+Sonra o sağ eli üzerinde hissetti. "Korkma. İlk ve Son benim, diri olan benim. Ölmüştüm, ama işte sonsuzlara dek diriyim. Ölümün ve ölüler diyarının anahtarları bende."
 
-Bu bir teselli konuşması değil. Bu bir iddia: başına gelebilecek en kötü şey — ölüm — Yuhanna'nın karşısında duran kişi tarafından çoktan içinden geçilmiş ve yenilmiş. Ve işte kimsenin seni uyarmadığı sürpriz: bu kitabın vaat edip durduğu krallık "bir gün gelecek" bir şey değil. Çoktan başladı. Sen zaten içindesin. Bu kitaba göre sen zaten bir kral ve bir kâhinsin — bir gün değil, şimdi.
-
-Ama bütün bunların tadını çıkarmadan önce bir şart var. O yedi kandillik, kiliseler — gerçek topluluklar, senin yaşında ve daha büyük gerçek insanlardan oluşuyorlar, ve bütün işleri parlamak. Kendi pilleriyle ışıldamak değil. Yanmak — çünkü O tam orada duruyor ve onları yanık tutuyor.
-
-Peki: sen yanıyor musun, yoksa sadece rol mü yapıyorsun?
+Ve açıkladı: Yedi yıldız yedi kilisenin melekleriydi, yedi kandillik de kiliselerin kendisi. O, onların arasında yürüyordu.
 
 {{< story_links base="/quick/content/vision" appl="/appl/content/vision" expl="/expl/content/vision/setting-the-foundation" kids="/kids/teens/01-a-vision-too-big-to-ignore" >}}
 
 ## Kiliselere mektuplar (Bölüm 2-3) {#letters}
 
-Yedi kilise. Yedi mektup. Yedi ayna — ve hiçbiri kimseyi ucuz kurtarmıyor.
+Her kiliseye bir mektup vardı ve o her birini içinden tanıyordu.
 
-Efes, kağıt üzerinde her şeyi doğru yapan grup — sağlam öğreti, taviz yok, sahtelere sıfır tolerans — ve bir şekilde, bütün bunları yaparken, sevginin bütün operasyondan sessizce akıp gitmesine izin vermişler. İsa burada çabaya göre not vermiyor. Dümdüz söylüyor: sevgi olmadan bütün o doğruluk hiçten bile daha az eder. Bu kilise hiç var olmasa daha iyiydi.
+**Efes'e:** "Ne kadar emek verdiğini, nasıl dayandığını biliyorum. Kendilerine elçi diyenleri sınadın ve iç yüzlerini ortaya çıkardın. Ama başlangıçtaki sevgini bıraktın. Hatırla, geri dön, o zaman yaptıklarını yine yap; yoksa kandilliğini yerinden kaldırırım. Galip gelene yaşam ağacının meyvesinden yedireceğim."
 
-Simirna'nın hiçbir şeyi yok. Ne para, ne itibar, koca bir şehir onlardan nefret ediyor ve gitmelerini istiyor — bazıları inandıkları şey uğruna ölmek üzere. Ve Simirna, İsa'nın tek bir eleştiri bile yöneltmediği tam olarak iki kiliseden biri. Bunu iki kere oku. Gerçeği söylediğin için nefret edilmek, yanlış yaptığının işareti değil.
+**İzmir'e:** "Sıkıntını ve yoksulluğunu biliyorum, ama zenginsin. Bazılarınız hapse atılacak. Korkma. Canına mal olsa bile sadık kal, sana yaşam tacını vereceğim. İkinci ölüm galip gelene dokunamayacak."
 
-Bergama, mektubun Şeytan'ın taht odası dediği yerin tam ortasında yaşıyor — gerçek düşmanlık, gerçek tehlike, kendilerinden bazıları bu yüzden çoktan öldürülmüş. Ve orada bile, o baskının altında bile, yalancıların arka kapıdan sızıp rahatlarına geleni öğretmesine göz yummuşlar. Ateş altında cesaret göstermekle içeriden kandırılmak birbirini dışlamıyor.
+**Bergama'ya:** "Nerede yaşadığını biliyorum, Şeytan'ın tahtının bulunduğu yerde. Sadık tanığım Antipa öldürüldüğünde bile beni inkâr etmedin. Ama aranızda Balam'ın ve Nikolas yanlılarının öğretisine uyan, putlara sunulan yiyecekleri yiyen, cinsel ahlaksızlık yapanlar var. Tövbe et; yoksa gelip ağzımın kılıcıyla onlarla savaşacağım. Galip gelene saklı man ve üzerinde yeni bir ad yazılı beyaz bir taş vereceğim."
 
-Tiyatira'nın sorunu kilisenin içinde: İzebel adlı bir kadın onları tavizin içine yürütmüş ve onlar buna izin vermiş.
+**Tiyatira'ya:** "Sevgini, imanını, hizmetini ve şimdi başlangıçtakinden daha çok iş yaptığını biliyorum. Ama kendine peygamber diyen ve kullarımı aynı şeylere sürükleyen o İzebel denen kadına göz yumuyorsun. Tövbe etmesi için ona zaman verdim, istemedi. Geri kalanlarınız, elinizde olanı sıkı tutun. Galip gelene uluslar üzerinde yetki ve sabah yıldızını vereceğim."
 
-Sart'ın bir şöhreti var. Herkes Sart'ın büyüdüğünü söylüyor. Sart ölü — kalbi çoktan durmuş, işlev görmek için Tanrı'ya aslında ihtiyacı olmadığı varsayımıyla dönüyor, ve kendine "biz iyiyiz" derken neredeyse her konuda sessizce çuvallıyor.
+**Sart'a:** "Yaşıyorsun diye adın var, ama ölüsün. Uyan! Geri kalan ne varsa o da ölmeden güçlendir; yoksa hırsız gibi geleceğim. Aranızda giysilerini kirletmemiş birkaç kişi var. Galip gelen beyaz giysiler giyecek ve adını yaşam kitabından asla silmeyeceğim."
 
-Filadelfiya beş parasız, bitkin, dışarıdan bakınca bir kilisenin görünebileceği en sıradan halde — ve İsa'nın tek bir şikayet bile etmeden övdüğü öbür kilise bu. Küçük ve sadık olmak, büyük ve içi boş olmayı her seferinde yener.
+**Filadelfya'ya:** "İşte, önüne kimsenin kapatamayacağı açık bir kapı koydum. Gücün az, yine de sözüme uydun ve adımı inkâr etmedin. Bütün dünyanın üzerine gelecek deneme saatinde seni koruyacağım. Sıkı tutun. Galip geleni Tanrım'ın tapınağında sütun yapacağım."
 
-Sonra Laodikya: rahat, hali vakti yerinde, kendinden memnun, ve kendi durumuna o kadar kör ki İsa'nın hakkında söyleyecek tek bir iyi şey bulamadığı tek kilise olduğunu fark etmiyor bile. Ve yine de — yine de — İsa onları terk etmiyor. Kapıyı çalıyor. Kapıda duruyor. Geri girmek istiyor.
+**Laodikya'ya:** "Ne soğuksun ne sıcak; seni ağzımdan kusacağım. 'Zenginim, hiçbir şeye ihtiyacım yok' diyorsun, ama zavallı, yoksul, kör ve çıplak olduğunu görmüyorsun. Gerçek altın, beyaz giysi ve görebilmen için göz merhemi almaya bana gel. Sevdiklerimi azarlarım. İşte kapıda durmuş, kapıyı çalıyorum. Biri sesimi duyup kapıyı açarsa içeri gireceğim ve birlikte yemek yiyeceğiz. Galip gelen benimle birlikte tahtıma oturacak."
 
-İşte biraz canını acıtması gereken kısım: o yediyi bir daha oku, ama bu sefer yedi grup sohbeti, yedi arkadaş grubu, ortama boyun eğmenin yedi farklı yolu gibi oku. Sessizleşme, uyum sağlama, kimse sana tuhaf bakmasın diye inandıklarını kendine saklama baskısı — bu, telefonlar ve takipçilerle icat edilmiş bir şey değil. Bu kitabın ikinci bölümü; gerçek tehlike altındaki gerçek gençlere yazılmış, birinin kaydıracak bir akışı olmasından iki bin yıl önce.
+Her mektup aynı şekilde bitiyordu: Kulağı olan, Ruh'un kiliselere ne dediğini işitsin.
 
 {{< story_links base="/quick/content/letters" appl="/appl/content/letters" expl="/expl/content/letters/the-angel-of-the-churches" kids="/kids/teens/02-real-letters-to-real-churches" >}}
 
 ## Tapınma (Bölüm 4-5) {#worship}
 
-Yedi kiliseye az önce, hiç lafı dolandırmadan, ne kadar kötü durumda oldukları ve bunu düzeltmek için ne kadar az zaman kalmış olabileceği söylendi. O zaman bir sonraki soru bariz: bu kadar büyük bir şeye nasıl hazırlanırsın? Plan nerede?
+Sonra Yuhanna gökte açık bir kapı gördü ve borazana benzeyen ses, "Buraya çık" dedi.
 
-Plan yok. En azından beklediğin türden değil. Bir strateji yerine, Yuhanna'ya gökte açık duran bir kapı ve bir davet veriliyor: buraya çık. Bak.
+Bir taht vardı ve üzerinde değerli taşlar gibi parlayan biri oturuyordu. Tahtı zümrüt gibi bir gökkuşağı çevreliyordu. Çevresinde yirmi dört taht daha vardı; bunlarda beyaz giysili, altın taçlı yirmi dört ihtiyar oturuyordu. Tahttan şimşekler ve gök gürlemeleri çıkıyordu. Önünde yedi meşale yanıyordu, Tanrı'nın yedi ruhu; ve billur gibi berrak, camdan denize benzer bir şey vardı.
 
-Kapının öbür tarafındaki şey bir savaş planı değil. Bir taht odası — varoluştaki, her şeyin ve herkesin sonunda tam olarak ait olduğu yerde durduğu, gerçekte kimin yönettiği konusunda hiçbir karışıklığın kalmadığı tek yer. Tahttan şimşekler çakıyor. Bütün bedenleri gözlerle kaplı yaratıklar etrafında dönüyor, gece gündüz sesleniyorlar. Yirmi dört ihtiyar, kendi taçlarını çıkarıp tahtın önüne, yere fırlatıyor.
+Tahtın çevresinde her yanı gözlerle kaplı, altışar kanatlı dört canlı yaratık vardı. Biri aslana, biri öküze benziyordu, birinin insan yüzü vardı, biri uçan kartal gibiydi. Gece gündüz durmadan şöyle diyorlardı: "Kutsal, kutsal, kutsaldır Her Şeye Gücü Yeten Rab Tanrı; o hep vardı, var ve gelecek."
 
-Bu ayrıntı göründüğünden çok daha önemli. Bunlar gerçek yetkisi, gerçek statüsü olan insanlar, ve tapınmanın onlara yaptığı ilk şey bunu üzerlerinden söküp yere serdirmek. Tapınma hiçbir zaman hızlı bir toplu fotoğraf anı olmayacaktı. Sana gerçek bir şeye mal oluyor — hayatının her parçasına, kendine ayırdığın hiçbir VIP bölümü olmadan.
+Ve her seferinde ihtiyarlar yere kapanıp taçlarını tahtın önüne koyuyorlardı.
 
-Ve sonra, bütün o dehşet verici görkemin ortasında, biri Yuhanna'ya bütün kitabın büyük sürprizini uzatıyor: mühürlenmiş bir tomar — ve hiçbir yerde, onu açmaya layık kimse bulunamıyor. Hiç kimse. Göğün ve yerin tamamında tek bir isim bile yeterli değil.
+Derken Yuhanna tahtta oturanın sağ elinde bir tomar gördü; iki yanı da yazılmış ve yedi mühürle mühürlenmişti. Güçlü bir melek, "Onu açmaya kim layık?" diye seslendi. Gökte, yerde ya da yerin altında hiç kimse açamadı. Yuhanna ağladı, ağladı.
 
-Biri hariç. Yuhanna bir aslan arıyor — fetheden türden, her şeyden daha korkutucu olarak kazanan türden — ama gerçekte öne çıkan bir Kuzu. Boğazlanmış. Kesilmiş, ve hâlâ ayakta.
+İhtiyarlardan biri, "Ağlama" dedi. "Bak, Yahuda oymağından gelen Aslan galip geldi. Tomarı o açabilir."
 
-İşte kahramanın bu. Bir savaş ağası değil. Rakiplerini kas gücüyle ezen biri değil. Ölerek kazanan ve sonra ölü kalmayı reddeden biri. Açılması gerekeni açmaya ve yönetilmesi gerekeni yönetmeye layık olan tek kişi O — ve bunu bir kez gördün mü, o açık kapıdan O'nu gerçekten bir kez takip ettin mi, görmemiş gibi yapamazsın. Beş dakika önce olduğun kişiye geri dönme şansın yok.
+Yuhanna bir aslan görmeyi beklerken, boğazlanmış olduğunun izlerini taşıyan, ayakta duran bir Kuzu gördü. Yedi boynuzu, yedi gözü vardı. Gelip tomarı tahtta oturanın elinden aldı.
+
+Yaratıklar ve ihtiyarlar Kuzu'nun önünde yere kapanıp yeni bir ezgi söylediler: "Sen layıksın, çünkü boğazlandın ve kanınla her oymaktan, dilden ve ulustan insanları Tanrı için satın aldın. Onları bir krallık ve kâhinler yaptın; yeryüzünde egemenlik sürecekler."
+
+Sonra sayılamayacak kadar çok melek geldi, ardından her yerdeki bütün yaratıklar; hepsi tahtta oturanı ve Kuzu'yu övüyordu. Dört yaratık "Amin" dedi, ihtiyarlar da yere kapanıp tapındılar.
 
 {{< story_links base="/quick/content/worship" appl="/appl/content/worship" expl="/expl/content/worship/worship-in-the-throne-room" kids="/kids/teens/05-worship-fixes-everything" >}}
 
 ## Mühürler (Bölüm 6) {#seals}
 
-Kuzu o tomarın mühürlerini teker teker açmaya başlıyor, ve her biri dünyanın üzerine bir şey salıyor.
+Kuzu birinci mührü açtı ve yaratıklardan biri gök gürültüsü gibi bir sesle "Gel!" dedi. Beyaz bir at çıktı. Binicisinin bir yayı vardı; kendisine bir taç verildi ve fethetmek üzere yola çıktı.
 
-Birinci mühür: beyaz bir at. Binicisinin elinde bir yay var, ona bir taç veriliyor, ve daha yola çıkarken fetih peşinde. Bir nefeslik an için zafer gibi görünüyor. Bir dolandırıcılık bu. Bu kitabın başka bir yerinde beyaz ata binen gerçek bir Kral var — bu ise aynı renkleri giyen, aynı ihtişam vaadini satan bir taklit, ve yalan söylüyor. Hayatında kaç şeyin zafer kılığına girip aslında başkasının üçkağıdı çıktığına dikkat et.
+İkinci mühür: kızıl bir at. Binicisine büyük bir kılıç ve yeryüzünden barışı kaldırma yetkisi verildi; insanlar birbirini öldürsün diye.
 
-İkinci mühür: o ilk binicinin kostümünü çıkar, altında gerçekte olan tek şey şiddet. Sırada kan kırmızısı bir at, ve barış, vakti gelmeden koparılan bir kabuk gibi dünyanın üzerinden sökülüyor — insanlar birbirinin boğazında, kelimenin tam anlamıyla.
+Üçüncü mühür: kara bir at; binicisinin elinde bir terazi vardı. Bir ses fiyatları duyurdu: bir günlük buğday için tam bir günlük ücret. Ama zeytinyağına ve şaraba dokunma.
 
-Üçüncü mühür: siyah bir at, binicisinin elinde bir çift terazi. Bir günlük ücret, tek bir günlük ekmek alıyor. Zeytinyağı ve şarap hâlâ var, ama onları almaya para kalmıyor. En ağır darbeyi en az şeyi olanlar alıyor. Bu da modern bir icat değil.
+Dördüncü mühür: ceset renginde soluk bir at. Binicisinin adı Ölüm'dü, ölüler diyarı da peşinden geliyordu. Onlara yeryüzünün dörtte biri üzerinde kılıçla, kıtlıkla, salgınla ve yabanıl hayvanlarla öldürme yetkisi verildi.
 
-Dördüncü mühür: kül renginde bir at. Binicisinin adı Ölüm, ve mezar peşinden hiç bırakmayan bir gölge gibi sürükleniyor.
-
-Fetih savaşa dönüşüyor. Savaş kıtlığa. Kıtlık ölüme. Zincir bu, ve soyut da değil — o günden bu yana her yüzyılın gerçek şekli bu, içinde yaşadığın yüzyıl dahil.
-
-Beşinci mühür: bu sefer at yok. Bir sunak, ve altında, tam olarak sadakatlerini sahtelemeyi reddettikleri için öldürülmüş insanların ruhları. Sessiz de değiller — haykırıyorlar, aynı anda hem öfkeli hem yaslı: ne zamana kadar, Tanrım, bununla ne zaman hesaplaşacaksın? Cevap, istedikleri cevap değil. Bekleyin. Sadece biraz daha.
-
-Senin için önemli bir şey uğruna dua edip *bekle*den başka bir karşılık almadıysan, kendi sözlerini bu kitapta Tanrı'ya en yakın duran insanların ağzında bulmuş oldun. Bu, imanının çökmesi değil. Ve dikkat et: kimse onlara sormayı bırakın demiyor — beklerken giymeleri için bir şey veriliyor.
+Beşinci mühür: Yuhanna sunağın altında Tanrı'nın sözü ve tanıklıkları yüzünden öldürülmüş olanların canlarını gördü. "Daha ne kadar, ey Rab?" diye haykırıyorlardı. "Ne zaman yargılayıp bize yapılanların hesabını soracaksın?" Her birine beyaz bir kaftan verildi ve daha öldürülecek olan kardeşlerinin sayısı tamamlanıncaya dek kısa bir süre daha dinlenmeleri söylendi.
 
 {{< story_links base="/quick/content/seals" appl="/appl/content/seals" expl="/expl/content/seals/the-mystery-of-the-four-horse-men" kids="/kids/teens/06-the-four-horsemen-and-the-wrath-of-the-lamb" >}}
 
 ## Tanrı'nın ordusu (Bölüm 7) {#army}
 
-Altıncı mühür: gökyüzünün kendisi artık bir arada duramıyor. Güneş kararıyor. Ay kan rengine dönüyor. Yıldızlar, sertçe silkelenen bir daldan dökülen meyveler gibi gökten düşüyor. Gökyüzü, temelli kapatılan bir tomar gibi geri kıvrılıyor. Dünya, kendi kendine kurduğu enkazda çoktan boğuluyor — ve hiçbir şey yapmamış insanlar da o enkazın içinde duruyor, herkesle birlikte onlar da haykırıyor. Doğru tarafta olmak, hiçbir şeyin acıtmayacağının sözü değildi hiçbir zaman.
+Altıncı mühür: Yer sarsıldı. Güneş karardı, ay kana döndü, yıldızlar fırtınada dökülen ham incirler gibi düştü, gök de bir tomar gibi dürüldü. Krallar, komutanlar, zenginler, güçlüler, köleler ve özgürler mağaralara saklandı ve dağlara üzerlerine düşmeleri için yalvardı. "Gazaplarının büyük günü geldi" diyorlardı, "kim dayanabilir?"
 
-Altıncı mührün kaosu tam yere inmeden hemen önce, her şey duruyor. Dört melek dünyanın dört rüzgarını kavramış, bütün fırtınayı zorla geride tutuyor, ve beşinci bir melek sesleniyor: durun. Henüz değil. Onları işaretlemeden olmaz.
+Yanıt hemen ardından geldi.
 
-Onları işaretlemek. Kelime bu. En kötüsü vurmadan önce, Tanrı'nın halkı mühürleniyor — alınlarına basılmış bir işaret, görünür, karıştırılması imkansız; kim izliyor olursa olsun kime ait olduğunu açıkça söyleyen bir şey taşımak gibi. Metin, yüz kırk dört bin diyor, İsrail'in her oymağından — bütün ve eksiksiz anlamına gelen bir sayı, kontenjanı dolunca kapanan bir liste değil. Sonra Yuhanna tekrar bakıyor ve sayı, kimsenin asla sayamayacağı bir şeye dönüşüyor: gelmiş geçmiş her ulustan, her oymaktan, her dilden bir kalabalık, tahtın önünde, güvende.
+Dört melek yerin dört köşesinde durmuş rüzgârları tutuyordu. Doğudan, elinde yaşayan Tanrı'nın mührüyle bir başka melek yükseldi. "Tanrı'nın kullarını alınlarından mühürleyinceye dek hiçbir şeye zarar vermeyin" diye seslendi.
 
-Bu, Tanrı'nın ordusu. Bunu yüksek sesle söyle ve ne beklediğini gözünde canlandır — silahlar, düzen, güç. Şimdi hepsini çöpe at, çünkü orada duran şey bunların hiçbiri değil. Bu ordu kılıç değil, hurma dalları taşıyor. Sadık kalmak her şeye mal olduğunda sadık kalarak savaşıyor, ve baskı ne kadar kötüleşirse kötüleşsin bağlılığını güvenlikle takas etmeyi reddederek. Bütün strateji bu. Şiddet yerine tapınma. Kaçış yerine dayanma.
+Yuhanna mühürlenenlerin sayısını işitti: 144.000; İsrail'in her oymağından on iki bin.
 
-İşte bunun senin için, şu anda, işlerin ne kadar zorlaşacağını daha bilmezken anlamı şu: hangi tarafta olduğun kararı krizin ortasında verilmez. Şimdi verilir — sessizce, kimsenin izlemediği, henüz hiçbir şeyin seni gerçekten tehdit etmediği sıradan bir günde. Çünkü gerçek baskı sonunda geldiğinde kararın dayanmasının tek yolu bu. Neye inandığına karar vermek için ortamın düşmanlaşmasını beklersen, bükülürsün. Şimdi karar verirsen, kimsenin sayamadığı o kalabalığın içinde çoktan duruyorsun demektir.
+Sonra baktı ve her ulustan, oymaktan, halktan ve dilden, kimsenin sayamayacağı kadar büyük bir kalabalık gördü. Beyaz kaftanlar giymiş, ellerinde hurma dallarıyla tahtın ve Kuzu'nun önünde duruyor, haykırıyorlardı: "Kurtarış, tahtta oturan Tanrımız'ın ve Kuzu'nundur!"
 
-Bu hikayede bundan sonra ne gelirse gelsin — ve çok şey geliyor — bir şey daha başlamadan kilitlenmiş durumda: kime ait olduğunu tam olarak biliyorsun.
+İhtiyarlardan biri ona, "Bunlar kim?" diye sordu ve sonra kendisi söyledi: "Bunlar büyük sıkıntıdan geçip gelenlerdir. Kaftanlarını Kuzu'nun kanında yıkayıp bembeyaz etmişlerdir. Bir daha acıkmayacak, susamayacaklar. Kuzu onların çobanı olacak ve onları yaşam suyunun pınarlarına götürecek; Tanrı da gözlerinden bütün yaşları silecek."
 
 {{< story_links base="/quick/content/army" appl="/appl/content/army" expl="/expl/content/army/the-end-time-and-the-great-tribulation" kids="/kids/teens/07-the-crowd-nobody-could-count" >}}
 
 ## Borazanlar (Bölüm 8-9) {#trumpets}
 
-Önce gökte sessizlik — otuz dakika boyunca, ki bu kadar gürültülü bir kitapta bu bile başlı başına ürkütücü. Sonra, sadık kaldığı için kötü muamele görmüş herkesin duaları bir sunaktan yükselen tütsü gibi yükseliyor, ve yedi melek yedi borazan kaldırıyor. Dünyayı sarsma sırası Kilise'de. Silahlarla değil — zayıflık gibi görünen şeyle: dua, tapınma, herkesin beklediği şekilde karşılık vermeyi reddetmek. İsa da zaten hep böyle çalışmıştı.
+Kuzu yedinci mührü açınca gökte yarım saat kadar sessizlik oldu.
 
-Borazan borazan, dünya dağılmaya başlıyor. Yeryüzünün üçte biri yanıyor. Denizin üçte biri kana dönüyor, gemiler ve deniz canlıları da onunla birlikte. Pelin adında bir yıldız nehirlerin üçte birini zehirliyor, ve insanlar onları hayatta tutması gereken sudan ölüyor. Gökyüzünün üçte biri kararıyor — güneş, ay, yıldızlar, hepsi aynı anda sönükleşiyor. Sonra daha da kötüleşiyor: akrep gibi sokan çekirgeler, yüz milyonları bulan bir ordu, ve bütün bunların ortasında, insanlığın bir kısmı o kadar perişan ki ölümü arıyor ve bulamıyor bile. Ölümün kendisi onlardan kaçıyor.
+Yedi meleğe yedi borazan verildi. Başka bir melek sunağın yanında durup Tanrı'nın bütün halkının dualarıyla birlikte günnük sundu; duman Tanrı'nın önüne yükseldi. Sonra buhurdanı sunaktan aldığı ateşle doldurup yeryüzüne fırlattı: gök gürlemeleri, şimşekler, deprem.
 
-Yiyecek tükeniyor. Su, onu içenlere karşı dönüyor. Ticaret çöküyor. Herkesin güvendiği her güvenlik ağı ayaklarının altından çekiliveriyor. Artık — artık kesin — insanların sonunda durup neyin gerçekten doğru olduğunu soracağı an bu.
+Birinci borazan: kanla karışık dolu ve ateş; karaların ve ağaçların üçte biri yandı. İkincisi: yanan bir dağa benzer bir şey denize atıldı, denizin üçte biri kana döndü. Üçüncüsü: Pelin adında alev alev bir yıldız ırmakların üçte birini acılaştırdı ve birçok insan öldü. Dördüncüsü: güneşin, ayın ve yıldızların üçte biri karardı. Sonra bir kartal gökte uçarak haykırdı: "Yeryüzünde yaşayanların vay, vay, vay haline!"
 
-Sormuyorlar. Kendi putlarının onlara sırt çevirmesini izlerken bile, o aynı putlar son umut kırıntısını da söküp alıp ölmek yaşamaktan kolay görünmeye başlarken bile, insanlar bırakmak yerine daha sıkı tutunuyor. Metin bunu açıkça söylüyor: tövbe etmediler. Tek bir bela bile, sadakatinin nerede yaşadığına çoktan karar vermiş bir kalbi çatlatmaya yetmedi.
+Beşinci borazan: gökten düşmüş bir yıldıza dipsiz derinliklerin anahtarı verildi. Duman yükseldi, dumanın içinden akrep gibi sokan çekirgeler çıktı. İnsan yüzüne benzer yüzleri ve altın taçları vardı; krallarının adı Yok Edici'ydi. Yalnızca Tanrı'nın mührünü taşımayanlara dokunabiliyorlardı. Beş ay boyunca insanlar ölmeyi özlediler, ama ölemediler.
 
-Bu iki bölümün içine gömülü acı gerçek bu, ve üzerinde durmaya değer: acı, otomatik olarak iman üretmez. Dibi görmek, kimseyi otomatik olarak uyandırmaz. Bunun daha küçük bir versiyonunu muhtemelen zaten görmüşsündür — birinin, bırakmayı reddettiği şey tarafından tekrar tekrar incitilip yine de daha da yüklenmesini. Acı çekmek neredeyse her şeyi çatlatabilir. Seçimini çoktan yapmış bir kalbi çatlatamaz.
+Altıncı borazan: Fırat Irmağı'nda bağlı duran dört melek, iki yüz milyon atlıyla birlikte salıverildi. Atların başları aslan başı gibiydi; ağızlarından ateş, duman ve kükürt püskürüyordu. İnsanlığın üçte biri öldü.
 
-İşte tam bu yüzden kitap borazan çalmayı bırakıyor. Sırada daha büyük bir felaket yok — uzatılan bir tomar ve onu ye diyen bir buyruk var. Anlaşılan insanları gerçekten değiştiren şeyin önce onların içine girmesi gerekiyor.
+Ya geride kalanlar? Tövbe etmediler. Cinlere ve göremeyen, işitemeyen, yürüyemeyen altın ve taş putlara tapmayı sürdürdüler. Adam öldürmeye, büyücülüğe, cinsel ahlaksızlığa ve hırsızlığa devam ettiler.
 
 {{< story_links base="/quick/content/trumpets" appl="/appl/content/trumpets" expl="/expl/content/trumpets/the-trumpets-in-revelation" kids="/kids/teens/08-the-warnings-nobody-listens-to" >}}
 
 ## Küçük tomar (Bölüm 10) {#scroll}
 
-Dokuz bölüm felaket, ve felaket işe yaramadı. Bu bölümün açıldığı çıplak gerçek bu. Yargı, bir insanın yaslandığı her şeyi söküp alabilir — para, konfor, sağlık, kontrol — ve gerçekten değişmesi gereken o tek şeye yine de dokunamayabilir. Birini korkutarak gerçekten inanmasını sağlayamazsın. Çatlayıp açılmış bir dünya, otomatik olarak değişmiş bir kalp üretmez.
+Sonra gökten güçlü bir melek indi; buluta sarınmıştı, başının üzerinde gökkuşağı vardı, yüzü güneş gibi, bacakları ateşten sütunlar gibiydi. Elinde açılmış küçük bir tomar tutuyordu. Sağ ayağını denize, sol ayağını karaya koydu ve aslan gibi kükredi; yedi gök gürlemesi yanıt verdi.
 
-Bu yüzden hikaye sert bir dönüş yapıyor. Devasa bir melek buluta sarınmış olarak iniyor, başının üzerinde bir gökkuşağı, yüzü güneş gibi, bacakları ateşten sütunlar gibi, bir ayağı denize bir ayağı karaya basıyor — krizin kendisinden büyük, şimdiye kadar olan her şeyden büyük. Elinde küçük, çoktan açılmış bir tomar var, ve haykırıyor, ve yedi gök gürlemesi ona Yuhanna'nın yazmaması söylenen bir şeyle karşılık veriyor. Bazı şeyler henüz senin için değil. Her soru senin takvimine göre cevaplanmıyor.
+Yuhanna tam söylediklerini yazacaktı ki bir ses, "Onu mühürle, yazma" dedi.
 
-Sonra bir ses Yuhanna'ya gidip tomarı almasını ve yemesini söylüyor. Gerçekten yemesini. Ağzında tatlı olacak diye uyarılıyor, ve öyle de oluyor — sonra da karnında acılaşıyor, tam kendisine söylendiği gibi.
+Melek elini kaldırıp sonsuzlara dek yaşayanın adıyla ant içti: "Artık gecikme olmayacak. Yedinci melek borazanını çaldığında Tanrı'nın gizli tasarısı, peygamberlerine bildirdiği gibi tamamlanacak."
 
-Bu, gelişigüzel bir ayrıntı değil. Bu kısa, tuhaf bölümün bütün meselesi bu. O tomarın içindeki şey, dışarıdan yağan daha fazla ceza değil. Tanrı'nın gerçekte kim olduğuna dair doğru bir şey — ve böyle bir gerçek uzun süre rahat kalmaz. Girerken tadı güzel — rahatlama, netlik, sonunda bir şeyi anlamak — ve çıkarken sana bir şeye mal oluyor, çünkü gerçek hakikat seni yeniden düzenler. Tam olarak eskiden olduğun kişi olarak kalmana izin vermez.
+Ses, "Git, tomarı al" dedi. Melek de, "Al, ye" dedi. "Mideni ekşitecek, ama ağzında bal gibi tatlı olacak."
 
-Zor zamanlar tek başına hiçbir zaman kimseyi değiştirecek şey olmayacaktı. Vahiy, insanları korkutup yola getirmek için tasarlanmış bir korku hikayesi değil. Dokuz bölümlük felaketin başaramadığı yerde gedik açan şey bir mesaj — gerçekten içine alman, yutman, üzerinde oturman, tatlısıyla acısıyla içeriden seni işlemesine izin vermen gereken bir şey. Yuhanna'ya hâlâ peygamberlik edecek daha çok şeyi olduğu söyleniyor — halklara, uluslara, dillere ve krallara. Bundan sonra olacak şey, yargının hiçbir zaman olamayacağı kadar kişisel olacak.
+Yuhanna tomarı yedi. Bal gibi tatlıydı; sonra midesi ekşidi.
+
+Ona, "Birçok halk, ulus, dil ve kral hakkında yine peygamberlik etmelisin" denildi.
 
 {{< story_links base="/quick/content/scroll" appl="/appl/content/scroll" expl="/expl/content/scroll/the-little-scroll" kids="/kids/teens/09-sweet-in-your-mouth-sour-in-your-stomach" >}}
 
 ## İki tanık (Bölüm 11) {#witnesses}
 
-Yuhanna'nın eline bir ölçü kamışı veriliyor ve tapınağı ölçmesi söyleniyor — sunağı, orada gerçekten tapınan insanları — ama dış avluya dokunmaması. Orası teslim edilmiş, kırk iki ay boyunca yabancılar tarafından çiğnenecek. Daha en baştan mesaj yerine oturuyor: tapınak hiçbir zaman duvarla çevirip koruyabileceğin bir bina değildi. İnsanların arasından geçen bir çizgi o — gerçekten sadık olanlarla sadece yakınında duranlar arasında.
+Yuhanna'ya bir ölçü kamışı verildi. "Tanrı'nın Tapınağı'nı ve sunağı ölç, orada tapınanları say. Dış avluyu bırak. O uluslara verildi; onlar kutsal kenti kırk iki ay çiğneyecekler.
 
-Sonra iki tanık ortaya çıkıyor, çula sarınmış, 1.260 gün boyunca peygamberlik etme gücü verilmiş — ve hiç de kibarca değil. Onlara zarar vermeye kalkan herkese karşı ağızlarından ateş çıkıyor. Gökyüzünü kapatıyorlar, yağmur yağmıyor. Suları kana çeviriyorlar. Bu ikisi sessiz sedasız gitmiyor, ve üç yıldan uzun bir süre boyunca hiçbir şey onlara dokunamıyor.
+İki tanığımı göndereceğim; çula sarınıp 1260 gün peygamberlik edecekler."
 
-Ta ki dokunana kadar. Dipsiz derinliklerden bir canavar çıkıyor ve onları öldürüyor. Ve işte seni gerçekten rahatsız etmesi gereken kısım: dünya yas tutmuyor. Dünya parti veriyor. İnsanlar birbirlerine hediyeler gönderiyor, kutlama yapıyorlar — çünkü bu ikisi kimsenin artık yanında oturmak istemediği, dırdırcı bir vicdan olmuştu, ve sonunda gittiler. Cesetler sokakta üç buçuk gün yatıyor — gömülmüyor, sergileniyor, alay ediliyor. İzleyen herkes için bu, gerçeğin arkasında durmanın insanı önce öldürttüğünün, sonra da güldürdüğünün kanıtı gibi görünüyor. Topyekûn, nihai, küçük düşürücü bir yenilgi.
+Onlar yeryüzünün Rabbi önünde duran iki zeytin ağacı ve iki kandilliktir. Onlara zarar vermek isteyene karşı ağızlarından ateş çıkar. Yağmur yağmasın diye göğü kapatabilir, suları kana çevirebilirler.
 
-Sonra içlerine soluk giriyor, ve ayağa kalkıyorlar. İzleyen herkes bunu görüyor. Partinin yerini dehşet alıyor. Büyük bir deprem vuruyor, ve tanıklar, düşmanlarının gözleri önünde bir bulut içinde göğe çağrılıyor.
+Tanıklıklarını bitirince dipsiz derinliklerden çıkan canavar onlarla savaştı, onları yendi ve öldürdü. Cesetleri Sodom ve Mısır denen büyük kentin caddesinde kaldı; Rableri de orada çarmıha gerilmişti. Üç buçuk gün boyunca her ulustan insanlar onlara baktı ve gömülmelerine izin vermedi. Sevinip eğlendiler, birbirlerine armağanlar gönderdiler; çünkü bu iki peygamber onlara rahat yüzü göstermemişti.
 
-Bu, şok etkisi için araya sıkıştırılmış bir senaryo sürprizi değil — Kilise'den yaşaması istenen asıl örüntü tam olarak bu. Acının etrafından dolaşan bir kestirme değil, acı gelmeden yetişen bir kurtarma operasyonu değil. En kötüsünün tam içinden geçen bir yürüyüş — alayın içinden, görünürdeki topyekûn yenilginin içinden, düşüşünü kutlayan insanların içinden — ve öbür taraftan çıkmak, hâlâ ayakta, hâlâ nefes alarak, kazandıklarını sananların gözleri önünde haklı çıkarılmış olarak. Doğru olanı yapmanın seni sadece bir alay konusu yaptığını hissettiğin bir an olursa, bu bölüm sana şunu hatırlatıyor: hikaye, alay konusu olduğun yerde bitmiyor.
+Üç buçuk gün sonra Tanrı'dan gelen yaşam soluğu içlerine girdi ve ayağa kalktılar. Onları görenleri dehşet sardı. Gökten gür bir ses, "Buraya çıkın" dedi ve düşmanlarının gözü önünde bir bulut içinde göğe yükseldiler. Aynı saatte bir deprem kentin onda birini yıktı, yedi bin kişi öldü. Geri kalanlar korkuya kapıldı ve göğün Tanrısı'nı yücelttiler.
+
+Sonra yedinci melek borazanını çaldı ve gökte sesler yükseldi: "Dünyanın egemenliği artık Rabbimiz'in ve Mesihi'nin oldu; O sonsuzlara dek egemenlik sürecek!" İhtiyarlar yüzüstü kapanıp ona şükrettiler; çünkü ölüleri yargılama ve kullarını ödüllendirme zamanı gelmişti. Tanrı'nın gökteki Tapınağı açıldı ve Yuhanna içinde onun Antlaşma Sandığı'nı gördü.
 
 {{< story_links base="/quick/content/witnesses" appl="/appl/content/witnesses" expl="/expl/content/witnesses/the-two-witnesses" kids="/kids/teens/10-the-three-days-when-it-looked-like-you-lost" >}}
 
 ## İsa'nın zaferi (Bölüm 12) {#jesus}
 
-Aynı hikaye, kamera geri çekilmiş, ve şimdi daha önce kimsenin sana göstermediği çerçeveyi görüyorsun — duyduğun hiçbir Noel hikayesine benzemeyen bir Noel hikayesi. Gökyüzünde bir kadın beliriyor, güneş ışığına bürünmüş, ayaklarının altında ay, başının çevresinde on iki yıldızdan bir taç. Hamile, ve doğum sancısıyla çığlık atıyor — çünkü dünyanın ihtiyacı olan bir şeyi doğurmak hiçbir zaman acısız olmuyor.
+Gökte büyük bir belirti göründü: güneşe sarınmış bir kadın; ayaklarının altında ay, başında on iki yıldızdan bir taç vardı. Hamileydi ve doğum sancısıyla haykırıyordu.
 
-Sonra gökyüzü ikinci kez yırtılıyor, ve işte burada güzellik bitiyor: devasa kırmızı bir ejderha, yedi taçlı baş, on boynuz, gökteki yıldızların üçte birini sürükleyip yeryüzüne fırlatacak kadar kocaman bir kuyruk. Kendini kadının tam karşısına yerleştiriyor, kıvrılmış, bekliyor. O bebek doğduğu an, onu bütün olarak yutmaya niyetli. Bu kitaptaki her tehdidin arkasındaki asıl tehdit bu — kötü şansın bir metaforu değil, gerçek bir düşman, gerçekten bir çocuğun peşinde.
+İkinci bir belirti göründü: yedi başlı, on boynuzlu, yedi taçlı, kızıl ve dev bir ejderha. Kuyruğu gökteki yıldızların üçte birini sürükleyip aşağı attı. Doğar doğmaz çocuğunu yutmak için kadının önünde pusuda bekliyordu.
 
-Çocuk yine de doğuyor. Bütün ulusları yönetecek bir oğul — ve ejderhanın çeneleri kapanmadan yarım saniye önce, çocuk kapılıp güvenle, dosdoğru Tanrı'nın tahtına çıkarılıyor. Ejderha ıskalıyor. Tamamen.
+Kadın bir oğul doğurdu; o bütün ulusları demir çomakla güdecek. Ve çocuk alınıp Tanrı'ya, onun tahtına götürüldü. Kadın çöle kaçtı; Tanrı orada ona 1260 günlüğüne bir yer hazırlamıştı.
 
-Hemen ardından gökte savaş patlak veriyor: Mikail ve melekleri, ejderhaya ve onunkilere karşı. Ejderha kaybediyor, ve yukarıda ona yer kalmıyor — temelli olarak yeryüzüne fırlatılıyor, ve bir ses tam olarak nedenini ilan ediyor: suçlayıcı aşağı atıldı; Kuzu'nun kanıyla ve ondan kaçmak uğruna kendi canını kurtarmayı reddeden insanların yalın, inatçı tanıklığıyla yenildi. Tehdit altındayken bile rol yapmayı reddetmek, kendi başına onu yenen bir silah.
+Gökte savaş çıktı. Mikail ile melekleri ejderha ile meleklerine karşı savaştı ve ejderha yenildi. Orada ona artık yer yoktu. Aşağı atıldı; İblis ve Şeytan diye anılan, bütün dünyayı saptıran o eski yılan.
 
-Öfkeden kudurmuş, ve kalmadığını bildiği zamanı tükenirken, ejderha kadına dönüyor — ve kadın kaçınca, öfkesini kadına ait olan herkese çeviriyor. Bu tarafta duruyorsan, o sensin. Bunu bir uyarı olarak oku, ama en çok da bir rahatlama olarak oku: ejderhayı yenmek, hiçbir zaman, hiçbir noktada senin görevin değildi. İsa bunu çoktan yaptı, gökte, bu kavga aşağı inip hayatına dokunmadan önce. Senin işin hiçbir zaman savaşı kazanmak değildi. Sadece insanlara, savaşı çoktan kazanmış olanı göstermeye devam etmek — ejderha, köşeye sıkışmış ve süresi tükenirken, üzerine her zamankinden daha sert gelse bile.
+Gür bir ses şöyle dedi: "Tanrımız'ın kurtarışı ve egemenliği şimdi geldi! Kardeşlerimizi gece gündüz suçlayan suçlayıcı aşağı atıldı. Onlar onu Kuzu'nun kanıyla ve ettikleri tanıklık sözüyle yendiler; ölümden kaçacak kadar canlarını sevmediler. Onun için sevinin, ey gökler. Ama vay halinize, yer ve deniz! Çünkü İblis büyük bir öfkeyle üzerinize indi; zamanının az olduğunu biliyor."
+
+Ejderha kadının peşine düştü. Çöle ulaşabilsin diye kadına büyük bir kartalın kanatları verildi. Ejderha onu sürükleyip götürsün diye ardından ağzından bir ırmak püskürttü; yer ağzını açıp ırmağı yuttu. Öfkeden kudurmuş halde, kadının geri kalan çocuklarıyla savaşmaya gitti: Tanrı'nın buyruklarını tutan ve İsa'ya tanıklığı sürdürenlerle.
+
+Ve denizin kıyısında durdu.
 
 {{< story_links base="/quick/content/jesus" appl="/appl/content/jesus" expl="/expl/content/jesus/a-different-christmas-story" kids="/kids/teens/11-the-christmas-story-with-a-dragon-in-it" >}}
 
 ## Ejderha ve iki canavar (Bölüm 13) {#beasts}
 
-Ejderha bir sonraki hamlesini yapmadan önce siciline bak, çünkü bu önemli: İsa'yı öldürmeye çalıştı, başaramadı. Gökteki yerini korumaya çalıştı, kovuldu. Yüzyıllar boyunca İsrail'i yok etmeye çalıştı, onda da başarısız oldu. Bu, yenilgi yüzü görmemiş bir rakip değil. Bu, köşeye sıkışmış, iyi seçenekleri tükenmiş ve buna öfkeli bir şey.
+Denizden on boynuzlu, yedi başlı bir canavar yükseldi. Leopara benziyordu; ayı ayakları ve aslan ağzı vardı; ejderha ona gücünü ve tahtını verdi. Başlarından biri ölümcül bir yara almış gibiydi, ama yara iyileşmişti. Bütün dünya şaşıp kaldı. "Bu canavar gibisi var mı?" diyorlardı. "Onunla kim savaşabilir?"
 
-Bu yüzden yeni silahlara uzanıyor — iki canavar. İlki denizden sürünerek çıkıyor: çıplak, kaba güç, neredeyse herkes tarafından tapınılan, her oymak, her dil ve her ulus üzerinde yetki verilmiş. İnsanlar sıraya girip soruyor: kim onunla savaşabilir ki? — çıplak gücü otomatik olarak kazanan tarafmış gibi görüyorlar, sanki güçlü olan bariz şekilde haklıymış gibi. Tanıdık geliyor mu? Bu, odadaki en yüksek sesli, en güçlü sesin çekim gücüyle birebir aynı — herkesin karşı çıkmaya korktuğu o ses.
+Kırk iki ay boyunca büyük sözler söylemesine ve Tanrı'ya küfretmesine izin verildi. Tanrı'nın halkıyla savaşıp onları yenmesine izin verildi. Adı Kuzu'nun yaşam kitabına yazılmamış olan herkes ona taptı.
 
-İkinci canavar yerden sürünerek çıkıyor. Bu, güçle hükmetmiyor — aldatıyor: işaretler yapıyor, gökten ateş indiriyor, insanların gözünü kamaştırıp boyun eğdiriyor. İlk canavarın bir heykelini dikiyor ve herkesi, istisnasız herkesi, ona tapınmaya zorluyor — yoksa tamamen dışarıda kalıyorsun: elinde ya da alnında bir işaret olmadan alışveriş yok, satış yok, sıradan hayata katılmak diye bir şey yok. Oyuna katılmayı reddettiğin için ekonomik dışlanma, bu kitaba şok etkisi için serpiştirilmiş bir gelecek tahmini değil — ilk okuyucuların zaten altında yaşadığı baskının ta kendisi, ve bugün hâlâ daha küçük, daha sessiz versiyonlarıyla ortaya çıkan baskının da: ya ayak uydur, ya da dışlan.
+Yuhanna, "Kulağı olan işitsin" diye yazdı. "Bu, Tanrı'nın halkından dayanma gücü ve sadakat ister."
 
-İkisini yan yana koy, ve gerçeğin iğrenç bir taklidini elde ediyorsun — sahte bir üçlük: ejderha Tanrı'nın yerine geçmeye çalışıyor, ilk canavar Mesih'in, ikinci canavar Ruh'un. Yeterince yakın, yeterince iyi giydirilmiş — dikkatle bakmayan hemen herkesi kandıracak kadar.
+Sonra yerden başka bir canavar çıktı. Kuzu gibi iki boynuzu vardı, ama ejderha gibi konuşuyordu. Büyük belirtiler gerçekleştirdi, gökten ateş bile indirdi ve insanları kandırıp birinci canavarın bir heykelini yaptırdı. Heykel konuşabilsin diye ona soluk verdi; ona tapmayan herkes öldürülecekti.
 
-Ama bir daha bak, çünkü dikiş yerleri şimdiden görünüyor. Bütün bu operasyon güç ve hileyle dönüyor — özgürce sunulan hiçbir şey yok, tehditler ayakta tutmadan hayatta kalabilen hiçbir şey yok. Gerçekten kalıcı olan tek bir şey bile inşa edemiyor. Bu arada taklit ettiği şey, gerçek Kral, çoktan kazandı — kalıcı olarak, bu sahtekarlık daha denizden çıkmadan önce. Bunu bilmek baskıyı yok etmiyor. Sadece bütün bunlar bittiğinde hangi tarafın gerçekten hâlâ ayakta olacağını söylüyor.
+Küçük büyük, zengin yoksul, özgür köle, herkesi sağ eline ya da alnına bir işaret almaya zorladı. Bu işareti, yani canavarın adını ya da sayısını taşımayan kimse ne alışveriş edebilirdi.
+
+Yuhanna, "Burada bilgelik gerekir" diye yazdı. "Anlayışlı olan canavarın sayısını hesaplasın; çünkü bu bir insanın sayısıdır: 666."
 
 {{< story_links base="/quick/content/beasts" appl="/appl/content/beasts" expl="/expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation" kids="/kids/teens/12-the-beast-the-number-and-why-666-isnt-about-you" >}}
 
 ## İki hasat (Bölüm 14) {#harvest}
 
-İki bölüm boyunca canavarlar, işaretler ve zorla boyun eğdirmelerden sonra, işte sıfırlama anı: Kuzu, Siyon Dağı'nın üzerinde duruyor, ve yanında alınlarında canavarın işareti yerine O'nun adı ve Babası'nın adı yazılı 144.000 kişi. Başka hiç kimsenin öğrenemeyeceği bir ezgi söylüyorlar — yalnızca onların yaşadıklarını yaşamış ve buna rağmen sadık kalmış insanlara ait bir ezgi. İsa bu kavgayı çarmıhta çoktan kazandı. Kilise savaşı kazanmadı; çoktan güvence altına alınmış bir zafere sadık kaldı — taviz vermeyi reddeden sıradan kararlar, birer birer. Hepsi bu. Orada durup şarkı söylemenin bütün şartı bu: pes etmediler.
+Sonra Yuhanna baktı: Kuzu Siyon Dağı'nda duruyordu; yanında alınlarında onun ve Babası'nın adı yazılı 144.000 kişi vardı. Başka kimsenin öğrenemeyeceği yeni bir ezgi söylüyorlardı. Kendilerini temiz tutmuşlardı, Kuzu nereye giderse ardından gidiyorlardı ve ağızlarında yalan bulunmadı.
 
-Sonra üç melek gökyüzünü boydan boya geçiyor, her biri avazı çıktığı kadar bir uyarı haykırıyor — Tanrı'dan kork, canavara tapınma, kolay yolu seçen herkes için yargı geliyor. Bu, küçük puntolu dipnot değil. Bir sonraki kısım gerçekleşmeden önce yeniden düşünmek için son ve en gürültülü şans.
+Üç melek gökte uçtu. Birincisinin bütün uluslar için bir müjdesi vardı: "Tanrı'dan korkun ve onu yüceltin, çünkü yargı saati geldi. Göğü, yeri ve denizi yaratana tapının." İkincisi, "Yıkıldı, büyük Babil yıkıldı!" diye haykırdı. Üçüncüsü uyardı: Canavara tapan ve işaretini alan, Tanrı'nın gazap şarabını içecek, gece gündüz rahat yüzü görmeyecek.
 
-Ve bir sonraki kısım acımasızca net: herkes şarkı söyleyemiyor. Garanticiliği oynayanlar, masadaki yerini korumak ve öne çıkmanın bedelinden kaçmak için işareti alanlar, daha zor sonuçtan muaf tutulmuyor — onun yerine daha ağırını alıyorlar; burada şehrin dışında çiğnenen bir üzüm sıkma çukuru olarak anlatılıyor, at gemine kadar yükselen kan. Bu kitap, içine sindirmek kolay olsun diye o görüntüyü yumuşatmıyor. Zaten kolay sindirilmesi gerekmiyor.
+Yuhanna, "İşte burada Tanrı'nın halkına dayanma gücü gerekir" diye yazdı. Gökten bir ses, "Yaz" dedi, "bundan böyle Rab'be ait olarak ölenlere ne mutlu!" Ruh, "Evet" dedi, "emeklerinden dinlenecekler, çünkü yaptıkları onlarla birlikte gelir."
 
-Yeryüzünün üzerinden iki orak savruluyor. Bir melek tahıl hasadını topluyor — bu, içeri alınma; insanların sağ salim eve getirilmesi. Bir başkası üzüm hasadını topluyor ve onları Tanrı'nın öfkesinin büyük üzüm sıkma çukuruna atıyor — bu da yargı; eksiksiz ve nihai. Aynı tarla, aynı an, iki tamamen farklı sonuç — ve hangisi olacağı, orak geçtiği anda gerçekten hangi tarafta durduğuna bağlı, o kadar.
+Sonra Yuhanna beyaz bir bulut gördü; üzerinde başında altın taç, elinde keskin bir orak olan, insanoğluna benzer biri oturuyordu. Bir melek, "Ekin olgunlaştı" diye seslendi. O da orağını yeryüzüne salladı ve yeryüzü biçildi.
 
-Bu bölüm, ertelediğin o seçimin — etrafındaki herkesin de sessiz sessiz kaçındığı o seçimin — artık askıda bırakabileceğin bir şey olmaktan çıktığı bölüm. Gerçek, dışında kalabileceğin bir tartışma olmaktan çıkıyor. Eninde sonunda herkes toplanıyor. Bu bölümün sana bıraktığı tek gerçek soru şu: sen hangi hasattasın?
-
-Ve bu, köşeye sıkıştırılmak gibi geldiyse, zamanlamaya bak. Bu son bölüm değil — arkasından sekiz bölüm daha geliyor ve kitabın söylediği en son şey *gel*. Seçim gerçek. Ama kimse şimdiden kapanmakta olan bir kapıya doğru koşturulmuyor.
+Elinde orak olan başka bir melek yeryüzünün üzümlerini toplayıp Tanrı'nın gazabının büyük masarasına attı. Masara kentin dışında çiğnendi ve oradan atların gemlerine kadar yükselen kan yüzlerce kilometre aktı.
 
 {{< story_links base="/quick/content/harvest" appl="/appl/content/harvest" expl="/expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation" kids="/kids/teens/13-two-harvests-and-which-one-youre-in" >}}
 
 ## Gazap tasları (Bölüm 15-16) {#bowls}
 
-Taslar daha dökülmeden önce, üzerinde durmaya değer bir sahne var: canavarı ve işaretini reddetmiş insanlar, ateşle karışık camdan bir denizin üzerinde duruyor, ellerinde lirler, Musa'nın ezgisini ve Kuzu'nun ezgisini söylüyorlar. Dünyanın hesabına göre her şeyi kaybettiler — statüyü, güvenliği, bazen hayatlarını — ve işte buradalar, şarkı söylüyorlar. Bu inkâr değil. Sadık kalmanın, bedelin öbür tarafından bakınca gerçekte neye benzediği tam olarak bu.
+Yuhanna ateşle karışık, camdan denize benzer bir şey gördü. Canavarı, heykelini ve sayısını yenmiş olanlar Tanrı'nın verdiği lirlerle onun yanında duruyordu. Musa'nın ve Kuzu'nun ezgisini söylüyorlardı: "Her Şeye Gücü Yeten Rab Tanrı, işlerin büyük ve şaşılasıdır. Yolların adil ve gerçektir. Bütün uluslar gelip sana tapınacak."
 
-Sonra yedi meleğe Tanrı'nın öfkesiyle dolu yedi tas veriliyor, ve dökülüyor — rastgele değil, nişan alınmış. Her bir tas tam olarak inmesi gereken yere iniyor: canavarın işaretini taşıyan ve heykeline tapınan insanların üzerine yaralar. Deniz kana dönüyor, çoktan ölmüş bir şey gibi. Irmaklar ve pınarlar da kana dönüyor, ve bir ses bunun hak edildiğini söylüyor, çünkü bunlar, sadık kalanların kanını döken aynı insanlar — sadece döktüklerini geri içiyorlar. Güneş insanları ateşle kavuruyor, ve dönüş yapmak yerine Tanrı'nın adına lanet ediyor, O'na ne hakkını teslim ediyor ne de tövbe ediyorlar. Ardından karanlık çöküyor, ve insanlar acıdan kendi dillerini ısırıyorlar ama yine de rotayı değiştirmiyorlar.
+Sonra Tapınak'tan yedi melek çıktı; kendilerine Tanrı'nın gazabıyla dolu yedi altın tas verildi. Tapınak onun yüceliğinden çıkan dumanla doldu ve her şey bitinceye dek kimse içeri giremedi.
 
-Bütün olayın içinden geçen kalıp işte bu: katılaşmış olmak, habersiz olmakla aynı şey değil. Bu insanlar bunu kimin yaptığını gayet iyi biliyorlar ve yine de kıllarını kıpırdatmıyorlar. Bir şeylerin yerinden oynaması gereken noktayı çoktan geçmişler, ama bazı yürekler yerinden oynamıyor işte.
+Birinci tas canavarın işaretini taşıyanların üzerine korkunç yaralar getirdi. İkincisi denizi kana çevirdi ve içindeki her canlı öldü. Üçüncüsü ırmakları ve pınarları kana çevirdi. Bir melek, "Sen adilsin" dedi. "Onlar halkının ve peygamberlerinin kanını döktüler; sen de onlara içecek kan verdin." Dördüncüsünde güneş insanları kavurdu; Tanrı'nın adına lanet ettiler ve tövbe etmediler. Beşincisinde canavarın krallığı karanlığa gömüldü; acıdan dillerini ısırdılar, yine Tanrı'ya lanet ettiler ve hâlâ tövbe etmediler.
 
-Altıncı tas Fırat'ı kurutuyor — doğudan gelen krallara yol açılsın diye — ve cinlerin ruhları dışarı çıkıp bütün dünyanın yöneticilerini son bir hesaplaşma için topluyor, adı çoktan topyekûn felaketin kısaltması haline gelmiş bir yerde: Armagedon. Oraya zaferden emin toplanıyorlar — silahlanmış, ittifak kurmuş, bunun sonunda kazanacakları kavga olduğuna ikna olmuş halde.
+Altıncısı doğudan gelecek kralların yolunu açmak için Fırat Irmağı'nı kuruttu. Ejderhanın, canavarın ve sahte peygamberin ağzından kurbağaya benzer üç kötü ruh çıktı ve Tanrı'nın büyük gününde savaşmak üzere bütün dünyanın krallarını toplamaya gitti.
 
-Onlar çoktan bitmiş durumda. Sadece henüz bilmiyorlar. Yedinci tas havanın ta kendisine dökülüyor, ve tahttan bir ses geliyor: tamamlandı. Şimşekler, gök gürültüleri, insanlık var olduğundan beri görülmüş en beter deprem, çöken şehirler, ezecek kadar ağır dolu — ve o zaman bile, bütün bunlarla yüzleşirken bile, insanlar dönmek yerine Tanrı'ya lanet ediyorlar. Armagedon'daki ordular dünya için savaşmak üzere olduklarını sanıyorlar. Aslında onun bitişini izlemek üzereler.
+"İşte, hırsız gibi geliyorum. Uyanık kalıp giysilerini üstünde tutana ne mutlu!"
 
-Bu, olabilecek en kötü askıda son gibi geliyor — ta ki kimin endişelenmediğini fark edene kadar. Tanrı'nın tarafında Armagedon'da savaşan hiç kimse anlatılmıyor. Adları bile geçmiyor. Herkesin kendini hazırladığı savaşın onlara ihtiyacı yokmuş.
+Kralları Armagedon denen yerde topladılar.
+
+Yedinci melek tasını havaya boşalttı ve tahttan gür bir ses, "Tamam!" dedi. İnsanlar yeryüzünde var olalı görülmemiş şiddette bir deprem oldu. Büyük kent üçe bölündü, ulusların kentleri yıkıldı, adalar ortadan kayboldu, gökten dev dolu taneleri yağdı. İnsanlar yine de Tanrı'ya lanet ettiler.
 
 {{< story_links base="/quick/content/bowls" appl="/appl/content/bowls" expl="/expl/content/bowls/the-bowls-of-wrath" kids="/kids/teens/14-when-knowing-better-changes-nothing" >}}
 
 ## Fahişe (Bölüm 17-19) {#harlot}
 
-Bu hikâyenin bitmesine izin verilmeden önce son bir aldatmacanın daha maskesinin düşmesi gerekiyor, ve o maske düşünce bütün kitabın aslında neye doğru ilerlediği ortaya çıkıyor: sadece kötülüğe karşı bir savaş değil, Tanrı'nın kendini halkına sonsuza dek bağlaması — sadece bir savaş değil, bir düğün.
+Yedi melekten biri, "Gel" dedi, "sana büyük fahişenin yargısını göstereyim."
 
-Aldatmaca şu, ve bütün kitaptaki en baştan çıkarıcısı bu: bir kadın, göz kamaştırıcı, canavarın üzerine binmiş, mora ve kırmızıya bürünmüş, üzerinden altın, mücevher ve inci akıyor, elinde altın bir kâse. Onunla ilgili her şey başarı, lüks, tatlı hayat diye bağırıyor — hani sadece oyuna ayak uydurursan, kâsesinden içersen, kendi hayatını zorlaştırmayı bırakırsan elde edeceğin türden bir hayat. Adı Babil, ve alnındaki etiket açık açık söylüyor: fahişelerin ve yeryüzündeki bütün iğrençliklerin anası.
+Yuhanna yedi başlı, on boynuzlu kırmızı bir canavarın üzerinde oturan bir kadın gördü. Mora ve kırmızıya bürünmüş, altın, değerli taşlar ve incilerle ışıl ışıldı; elinde iğrençliklerle dolu altın bir kâse tutuyordu. Alnında şu yazılıydı: Büyük Babil, fahişelerin anası. Tanrı'nın halkının kanıyla, İsa için sesini yükseltenlerin kanıyla sarhoş olmuştu.
 
-Elbiseyi geri çek, ve canavar tam altında duruyor, dişleriyle falan. O hiçbir zaman bir gelin değildi. Canavarların çevirdiği yalanın birebir aynısını çeviren, sadece daha güzel giydirilmiş bir sahtekâr — ve seni asıl rahatsız etmesi gereken kısım şu: sadık kalanların kanıyla sarhoş, ve Kilise'nin ta içinden bir sürü insan onun numarasına kanmış durumda, çünkü tehdit gibi görünmüyor. Başarı gibi görünüyor. Sanki herkes onun sattığı şeye çoktan sahipmiş gibi görünüyor — o halde neden direnen sen olasın ki?
+Melek açıkladı. Yedi baş yedi dağ, aynı zamanda yedi kraldı. On boynuz, güçlerini canavara verecek on kraldı. "Kuzu'ya karşı savaşacaklar, ama Kuzu onları yenecek; çünkü o rablerin Rabbi, kralların Kralı'dır ve yanındakiler çağrılmış, seçilmiş ve sadık olanlardır. Gördüğün kadın yeryüzü krallarına egemen olan büyük kenttir. Boynuzlarla canavar ondan nefret edecek. Onu soyacak, etini yiyecek ve ateşle yakacaklar."
 
-Son gösterisi kusursuz görünüyor — ta ki çökene kadar. Şeytanın Tanrı'nın halkını yok etsin diye saldığı güçler, tam tersine ona dönüyor ve onu tamamen parçalıyor — yakıyorlar, soyuyorlar, yiyip bitiriyorlar — şeytanın kendi silahı, kendisine karşı kullanılıyor, çünkü yalan üzerine kurulmuş hiçbir şey, başındaki insanlar birbirine ihtiyaç duymayı bıraktığı anda bir arada durmaz.
+Başka bir melek indi; öyle parlaktı ki yeryüzü aydınlandı: "Yıkıldı, büyük Babil yıkıldı!" Ve bir ses şöyle dedi: "Ey halkım, onun günahlarına ortak olmamak için oradan çık."
 
-Ve sonra gök kendi kutlamasını yapıyor — bir parti elbisesi için değil, bir gelinlik için. Gelin kendini hazırladı. Beyaz atın üzerinde bir binici — bu sefer gerçeği, taklit yok — altıncı bölümdeki sahte beyaz at binicisinin sadece taklit edebildiği şeyi bitirmek için çıkıyor. Canavar ve sahte peygamber aşağı atılıyor. Yol nihayet, tamamen açık.
+Onunla eğlenmiş olan krallar uzakta durup ağladılar: "Bir saat içinde yargın geldi!" Tüccarlar ağladı, çünkü artık mallarını alan yoktu: altın, ipek, baharat, şarap, tahıl, sığır, koyun, at, araba ve insan, bedeniyle canıyla. Denizciler de başlarına toprak serpip ağladılar.
 
-Bu hiçbir zaman sadece baskıyı atlatma hikâyesi değildi. En başından beri, öbür tarafta bekleyen bir düğünün hikâyesiydi.
+Güçlü bir melek değirmen taşı büyüklüğünde bir taş kaldırıp denize fırlattı. "Babil işte böyle atılacak ve bir daha bulunmayacak. Artık sende ne lir ne kaval sesi, ne zanaatçı, ne değirmen sesi, ne kandil ışığı, ne de gelinle güveyin sesi olacak." Peygamberlerin ve Tanrı'nın halkının kanı onda bulundu.
+
+Sonra gökte büyük bir kalabalığın sesi gibi bir gürleme yükseldi: "Haleluya! Kurtarış, yücelik ve güç Tanrımız'ındır! Yargıları gerçek ve adildir." Ve yine: "Haleluya! Her Şeye Gücü Yeten Rab Tanrımız egemenlik sürüyor. Kuzu'nun düğünü geldi ve gelini hazırlandı." Ona giymesi için parlak ve temiz ince keten verildi: Tanrı'nın halkının yaptığı doğru işler.
+
+Melek, "Yaz" dedi. "Kuzu'nun düğün şölenine çağrılmış olanlara ne mutlu!" Yuhanna meleğin ayaklarına kapandı. Melek, "Sakın yapma!" dedi. "Ben de senin gibi bir kulum. Tanrı'ya tap."
+
+Sonra Yuhanna göğün ardına kadar açıldığını ve beyaz bir at gördü. Binicisinin adı Sadık ve Gerçek'tir. Gözleri alev alevdir, başında çok sayıda taç vardır, kaftanı kana batırılmıştır ve adı Tanrı'nın Sözü'dür. Gökteki ordular temiz beyaz ketene bürünmüş, beyaz atlarla onu izliyordu. Ağzından keskin bir kılıç çıkıyordu ve kaftanında şu yazılıydı: Kralların Kralı, Rablerin Rabbi.
+
+Güneşin içinde duran bir melek kuşları büyük ve korkunç bir şölene çağırdı. Canavar ve yeryüzü kralları atlıya karşı savaşmak için ordularını topladılar. Canavar yakalandı, onunla birlikte belirtileriyle insanları kandırmış olan sahte peygamber de; ikisi de diri diri ateş gölüne atıldı. Geri kalanlar atlının ağzından çıkan kılıçla öldürüldü ve kuşlar doyasıya yedi.
 
 {{< story_links base="/quick/content/harlot" appl="/appl/content/harlot" expl="/expl/content/harlot/who-is-the-harlot-babylon-part-1" kids="/kids/teens/15-babylon-falls" >}}
 
 ## Bin yıl (Bölüm 20) {#1000y}
 
-Ejderha bağlanıyor ve bin yıllığına dipsiz derinliklere atılıyor — kilit altında, ulusları daha fazla aldatamıyor; ve canavara tapınmayı reddedenler, her şeyine mal olduğunda bile işareti almayanlar, dirilip Mesih'le birlikte egemenlik sürüyorlar. Bütün kitabın altına gömülü sürpriz bu: Kilise'nin bunca zaman kaybediyormuş gibi göründüğü — nefret edilirken, dışlanırken, dalga geçilirken, bazen öldürülürken — o aslında egemenlik sürüyordu. Sadece kimsenin beklediği türden bir güçle değil, ve Tanrı'nınkinden başka kimsenin takvimine göre değil.
+Elinde dipsiz derinliklerin anahtarı ve büyük bir zincir olan bir melek indi. Ejderhayı, o eski yılanı, İblis'i yakaladı, bin yıl için bağladı, derinliğe attı ve üzerine kilit vurdu; bin yıl doluncaya dek ulusları bir daha saptıramasın diye.
 
-Bunun, bu hikâyedeki her yıkıcı, her aşağılayıcı an için gerçekte ne anlama geldiğini düşün: tanıklar sokakta ölü yatarken dünya bedenlerinin üzerinde parti yapıyordu. Hesabında hiçbir şey kalmamış o kadın, tek bir şikâyet bile etmeden övgü almaya devam etti. Herkesin daha yüksek sesle konuşmasını istediği bir odada susan, ya da herkesin pes etmesini istediği bir odada sadık kalan her genç. Bunların hiçbiri boşa gitmedi. Hiçbiri, gerçekten önemi olan tek seyircinin gözünden kaçmadı. Egemenlik sürmekti bu — sadece henüz egemenlik sürmek gibi görünmüyordu.
+Yuhanna tahtlar gördü; üzerlerinde oturanlara yargılama yetkisi verildi. İsa'ya tanıklıkları ve Tanrı'nın sözü yüzünden başı kesilenlerin, canavara tapmamış, işaretini almamış olanların canlarını gördü. Onlar dirildiler ve Mesih'le birlikte bin yıl egemenlik sürdüler. Geri kalan ölüler bin yıl tamamlanmadan dirilmedi. Birinci diriliş budur. Bunda payı olan mutlu ve kutsaldır. İkinci ölümün onlar üzerinde gücü yoktur.
 
-Bin yılın sonunda ejderha son bir kez serbest bırakılıyor, ulusları son bir kez aldatıyor, onları son bir saldırı için topluyor — ve gökten ateş yağıp her şeyi bitiriyor. Her şeyin — her taklidin, her aldatmacanın, her işaretin, her tehdidin ve her canavarın — arkasındaki iblis, temelli olarak ateş gölüne atılıyor. Kalıcı olarak. Artık salıverilme yok, ikinci perde yok.
+Bin yıl dolunca Şeytan serbest bırakılacak. Gidip ulusları, Gog'la Magog'u saptıracak ve deniz kumu kadar kalabalık olan bu orduları savaş için toplayacak. Tanrı'nın halkının ordugâhını ve onun sevdiği kenti kuşattılar. Gökten ateş indi ve onları yakıp yok etti. İblis de canavarla sahte peygamberin bulunduğu ateş gölüne atıldı.
 
-Sonra bütün kitabın kendisine doğru yürüdüğü an geliyor: büyük beyaz bir taht, ve ölüler — herkes, istisnasız herkes — onun önünde duruyor. Kitaplar açılıyor. İnsanlar yaptıklarına göre yargılanıyor. Ve bir kitap daha açılıyor: yaşam kitabı. Adı orada yazılı bulunmayan herkes, onları oradan kendi elleriyle silinmeye ikna etmeye çalışan iblisle birlikte ateş gölüne atılıyor.
-
-Bu, son hesaplaşma. Bir korkutma taktiği değil — bütün bu hikâyenin birinci bölümden beri sorduğu sorunun gerçek, nihai cevabı: söylemenin sana bir bedeli olduğunda, sen aslında kime aittin?
+Sonra Yuhanna büyük, beyaz bir taht ve üzerinde oturanı gördü. Yer ve gök onun önünden kaçtı. Büyük küçük bütün ölüler tahtın önünde duruyordu ve kitaplar açıldı. Bir kitap daha açıldı: yaşam kitabı. Ölüler, kitaplarda yazılanlara göre, yaptıklarıyla yargılandı. Deniz içindeki ölüleri verdi; ölüm ve ölüler diyarı da öyle. Sonra ölüm ve ölüler diyarı ateş gölüne atıldı. İkinci ölüm budur. Adı yaşam kitabında bulunmayan da oraya atıldı.
 
 {{< story_links base="/quick/content/1000y" appl="/appl/content/1000y" expl="/expl/content/1000y/the-thousand-year-kingdom" kids="/kids/teens/16-the-thousand-years-that-isnt-a-countdown" >}}
 
 ## Yeni gök ve yeni yeryüzü (Bölüm 21-22) {#paradise}
 
-Buraya gelene kadar atlattığın her şey — baskı, dalga geçmeler, göğüs germeler, sessiz kalmanın çok daha kolay olacağı o anlar — en başından beri buna çıkıyordu: bir düğün. Gökten, düğün gününde bir gelin gibi giyinmiş bir şehir iniyor, ve tahttan gelen bir ses, bütün hikâyenin kendisine doğru ilerlediği o cümleyi söylüyor: "Bak — Tanrı'nın evi artık halkının arasında. Onlarla birlikte yaşayacak. Gözlerinden bütün yaşları silecek. Artık ölüm olmayacak, yas olmayacak, ağlayış olmayacak, acı olmayacak — çünkü bunların hepsi çoktan geçip gitti."
+Sonra Yuhanna yeni bir gökle yeni bir yeryüzü gördü. Öncekiler geçip gitmişti, artık deniz de yoktu. Kutsal kentin, yeni Yeruşalim'in, kocası için süslenmiş bir gelin gibi gökten, Tanrı'nın yanından indiğini gördü.
 
-Bunu bir daha, yavaşça oku, çünkü bu belirsiz bir teselli değil — bu bir liste, ve gayet net. Artık ölüm yok. Artık ağlamak yok. Artık acı yok. Sadık kalmayı bedelli kılan her bir şey, gitmiş, kalıcı olarak, yerine öyle sağlam bir hayat gelmiş ki ondan önceki her şeyi karalama taslağı gibi gösteriyor.
+Tahttan gür bir ses şöyle dedi: "Bak! Tanrı'nın konutu artık insanların arasında. Onlarla birlikte yaşayacak, onlar da onun halkı olacaklar. Gözlerinden bütün yaşları silecek. Artık ölüm, yas, ağlayış ve acı olmayacak; çünkü eski şeyler geçip gitti."
 
-Şehrin kendisi neredeyse anlatılamayacak kadar fazla: yeşimden surlar, cam gibi görünecek kadar saf altından sokaklar, hayal edilebilecek her renkten mücevherle bezeli temeller, on iki kapı, her biri tek bir inciden oyulmuş. İçinde hiçbir yerde tapınak yok, çünkü artık tapınak Tanrı'nın kendisi ve Kuzu — O'na yaklaşmak için artık bir binaya gerek yok, çünkü O'nunla halkı arasında kapatılacak mesafe kalmadı. Güneş yok, ay yok, çünkü hiçbirine ihtiyaç yok: ışık Tanrı'nın görkemi, kandil Kuzu, ve kapılar hiç kapanmıyor — çünkü onları kapatmayı gerektirecek bir gece hiçbir yerde kalmadı.
+Tahtta oturan, "İşte her şeyi yeniliyorum" dedi. "Yaz, çünkü bu sözler güvenilirdir. Tamam. Alfa ve Omega, başlangıç ve son benim. Susayana yaşam suyunun pınarından karşılıksız su vereceğim. Galip gelen bunların hepsini miras alacak; ben onun Tanrısı olacağım, o da benim çocuğum olacak. Ama korkaklar, sadakatsizler, katiller, ahlaksızlar, büyücüler, putperestler ve bütün yalancılar kendi yerlerini ateş gölünde bulacaklar."
 
-Ortasından bir ırmak akıyor, kristal kadar berrak, doğrudan tahttan geliyor; iki kıyısında da her ay meyve veren bir ağaç, ve yaprakları, herhangi bir şey uğruna kanamış her ulusu iyileştirmek için — her savaşı, her zulmü, birinin yüzünden dışlandığı her sessiz haksızlığı. Dünyayı çatlatıp açan lanet — bu hikâyenin ta en başındaki, bambaşka bir bahçedeki lanet — artık yok. Bitti. Tamamlandı. Tanrı'nın halkı sonunda O'nun yüzünü görüyor, O'nun adını taşıyor ve O'nunla birlikte sonsuza dek egemenlik sürüyor.
+Meleklerden biri, gelini, Kuzu'nun eşini göstermek için Yuhanna'yı yüksek bir dağa götürdü. Kent değerli bir mücevher gibi parlıyordu. Yüksek bir suru, İsrail'in on iki oymağının adlarını taşıyan on iki kapısı ve Kuzu'nun on iki elçisinin adlarını taşıyan on iki temel taşı vardı. Melek kenti ölçtü: eksiksiz bir küptü, her yönü iki bin kilometreden fazlaydı. Kent cam gibi berrak saf altındandı. Temel taşları her tür değerli taşla süslenmişti ve her kapı tek bir inciydi.
 
-Gelin ve güvey, sonunda bir arada, temelli olarak. Ve artık sonunun tam olarak nasıl bittiğini bildiğine göre — git ve buna gerçekten inanıyormuş gibi yaşa.
+İçinde tapınak yoktu; çünkü Her Şeye Gücü Yeten Rab Tanrı ve Kuzu onun tapınağıdır. Güneşe de aya da ihtiyacı yok; çünkü Tanrı'nın yüceliği onu aydınlatıyor, Kuzu da onun kandilidir. Uluslar onun ışığında yürüyecek, krallar görkemlerini oraya getirecek. Kapıları hiç kapanmayacak, çünkü orada gece olmayacak. Oraya kirli hiçbir şey asla giremeyecek; yalnızca Kuzu'nun yaşam kitabında yazılı olanlar.
+
+Sonra melek ona Tanrı'nın ve Kuzu'nun tahtından çıkıp kentin caddesinin ortasından akan, billur gibi berrak yaşam suyu ırmağını gösterdi. Irmağın iki yanında yılda on iki kez meyve veren yaşam ağacı yetişiyordu; yaprakları uluslara şifa içindi. Artık lanet yok. Tanrı'nın kulları ona hizmet edecek. Onun yüzünü görecekler, adı alınlarında olacak ve sonsuzlara dek egemenlik sürecekler.
+
+Melek, "Bu sözler güvenilir ve gerçektir" dedi. "Onları mühürleme, çünkü zaman yakındır."
+
+İsa, "İşte tez geliyorum" dedi. "Bu kitabın sözlerine uyana ne mutlu! Herkese yaptığının karşılığını vereceğim. Ben, İsa, bunları kiliseler için size bildirsin diye meleğimi gönderdim. Davut'un kökü ve soyu, parlak sabah yıldızı benim."
+
+Ruh ve gelin "Gel!" diyorlar. İşiten de "Gel!" desin. Susayan gelsin. Dileyen yaşam suyundan karşılıksız alsın.
+
+Yuhanna kitabı işiten herkesi ona bir şey eklememeleri ve ondan bir şey çıkarmamaları için uyardı.
+
+Bunlara tanıklık eden, "Evet, tez geliyorum" diyor.
+
+Amin. Gel, ya Rab İsa.
+
+Rab İsa'nın lütfu hepinizle olsun.
 
 {{< story_links base="/quick/content/paradise" appl="/appl/content/paradise" expl="/expl/content/paradise/the-new-jerusalem" kids="/kids/teens/17-the-ending-you-actually-want" >}}

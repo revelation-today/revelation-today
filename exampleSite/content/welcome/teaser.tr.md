@@ -36,7 +36,7 @@ Bunların hiçbiri son söz olarak sunulmuyor. Bu site, metni dikkatle okumaya v
 
 Bu siteyi baştan sona okumak zorunda değilsin, ve kesinlikle her şeyi okumak zorunda değilsin. Şu anda ihtiyacına uyan derinliği seç:
 
-- **Şiirsel hikaye** - bütün kitap yaklaşık on dakikada, tek bir hikaye olarak sade bir şekilde anlatılmış.
+- **Yeniden anlatım** - bütün kitap tek bir hikaye olarak yeniden anlatılmış, çocuklar ve gençler için.
 - **Hızlı gözden geçirme** - bölüm bölüm, sade bir dille, tam da yeterince tarihsel arka planla.
 - **Vaazlar** - vaaz vermeye ya da öğretmeye hazır tam mesajlar, farklı kitleler için uyarlanmış versiyonlar dahil.
 - **Açıklama** - kaynakça ile desteklenmiş tam açıklama, belirli bir pasaja ne zaman daha derin inmek istersen.

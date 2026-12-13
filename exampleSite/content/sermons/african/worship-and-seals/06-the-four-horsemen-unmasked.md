@@ -29,11 +29,11 @@ The four horsemen also look like a unit, just as Zechariah's four horses and cha
 
 So here is the picture: the first horseman looks like a triumphant Christ-figure — crowned, conquering, riding a white horse — but he is secretly the devil's own gospel campaign, launched the moment the real Lamb is revealed as worthy to open the scroll (Revelation 5). Deception comes first, then it escalates: war (persecution of those who won't buy the deception), then hunger (the third horseman's scales: basic grain at eight to sixteen times its usual price, so that a day's wage buys a day's bread and nothing more — a famine that hits the poor hardest), and finally death and its full harvest. That's why the next scene is the cry of those under the altar: "How long?" (Revelation 6:9-11). Once the deception, violence, and hunger have run their course, that cry makes complete sense.
 
-## This is the prosperity gospel's oldest ancestor
+## This is Word of Faith teaching's oldest ancestor
 
 Here is where this passage speaks with unusual precision into our own moment. The first horseman's whole appeal is that he looks like Christ but isn't — he promises victory, security, and conquest without ever going through the cross. That is exactly the shape of every message that offers breakthrough, prosperity, and triumph as the immediate, guaranteed inheritance of faith, without the cost, the suffering, or the patient endurance the rest of Revelation insists belongs to genuine discipleship.
 
-This matters more here than in many other places in the world, because in a large number of our fastest-growing church movements, health-and-wealth teaching isn't a fringe position — it's often close to the mainstream. The first horseman is Revelation's own warning against exactly that message: a counterfeit Christ, riding in triumph, offering what looks like blessing but ends, several verses later, in the same devastation the other three horsemen bring. The real Jesus, revealed one chapter earlier, wins through the cross — a slaughtered Lamb, not a conquering rider offering an easy victory.
+This matters more here than in many other places in the world, because in a large number of our fastest-growing church movements, Word of Faith teaching isn't a fringe position — it's often close to the mainstream. The first horseman is Revelation's own warning against exactly that message: a counterfeit Christ, riding in triumph, offering what looks like blessing but ends, several verses later, in the same devastation the other three horsemen bring. The real Jesus, revealed one chapter earlier, wins through the cross — a slaughtered Lamb, not a conquering rider offering an easy victory.
 
 ## Closing
 

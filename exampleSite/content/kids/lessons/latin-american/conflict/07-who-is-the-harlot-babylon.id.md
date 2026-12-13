@@ -81,7 +81,7 @@ Ini sesi yang paling penting dalam seluruh seri ini untuk perhatian ekstra — j
 tetap hangat dan positif, persis seperti yang dirumuskan di atas ("keamanan yang sejati datang
 dari Yesus, bukan dari barang-barang"), daripada menyebut atau menyerang gereja, pengkhotbah,
 atau ajaran tertentu yang mungkin dikenali seorang anak dari keluarganya sendiri. Banyak anak di
-sini punya keluarga yang mengasihi Yesus dan juga meyakini ajaran kemakmuran dengan itikad baik;
+sini punya keluarga yang mengasihi Yesus dan juga meyakini ajaran Gerakan Iman dengan itikad baik;
 tidak ada apa pun di sini yang boleh menyiratkan bahwa keluarga mereka buruk atau salah.
 Tujuannya sederhana: menanamkan gambaran keamanan yang sejati dan tahan lama dalam Yesus, yang
 siap sedia kapan pun seorang anak nanti menjumpai ajaran yang menyamakan uang atau kesuksesan

@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: You Are Safe Here"
 linkTitle: "You Are Safe Here (after violence)"
 weight: 210

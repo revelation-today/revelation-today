@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 draft: true
 title: "Die Geschichte: Ein ehrlicher Blick"
 linkTitle: "Ein ehrlicher Blick (ohne Vorkenntnisse)"

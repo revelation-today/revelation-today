@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Kisah puitis"
 linkTitle: "Kisah puitis (mulai di sini)"
 weight: 10

@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Poetische Geschichte"
 linkTitle: "Poetische Geschichte (Einstieg)"
 weight: 10

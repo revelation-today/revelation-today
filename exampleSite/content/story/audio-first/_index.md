@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 draft: true
 title: "The Story: To Be Heard"
 linkTitle: "To Be Heard (read aloud)"

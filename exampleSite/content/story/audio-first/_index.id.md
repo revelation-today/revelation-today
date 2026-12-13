@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 draft: true
 title: "Kisah Ini: Untuk Didengar"
 linkTitle: "Untuk Didengar (dibacakan)"

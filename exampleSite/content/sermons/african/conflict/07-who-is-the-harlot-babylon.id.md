@@ -10,7 +10,7 @@ next: /sermons/african/worship-and-seals/08-the-144000-and-the-great-tribulation
 
 ## Sesi yang paling penting dalam seri ini
 
-Dari semua yang dibahas Kitab Wahyu, inilah bagian yang berbicara paling langsung dan paling personal ke dalam banyak gereja kita hari ini. Di sebuah wilayah di mana ajaran kesehatan-dan-kekayaan, di banyak tempat, bukan posisi pinggiran melainkan hampir menjadi arus utama Kekristenan Pentakosta-karismatik dan gereja-gereja independen, materi tentang perempuan sundal Babel dalam Kitab Wahyu ditujukan dengan ketepatan yang mencolok tepat pada wilayah ini. Ini bukan serangan terhadap siapa pun di ruangan ini. Ini adalah undangan untuk menguji apa yang telah kita diajarkan untuk kita harapkan dari Allah terhadap apa yang sesungguhnya dijanjikan Kitab Suci.
+Dari semua yang dibahas Kitab Wahyu, inilah bagian yang berbicara paling langsung dan paling personal ke dalam banyak gereja kita hari ini. Di sebuah wilayah di mana ajaran Gerakan Iman, di banyak tempat, bukan posisi pinggiran melainkan hampir menjadi arus utama Kekristenan Pentakosta-karismatik dan gereja-gereja independen, materi tentang perempuan sundal Babel dalam Kitab Wahyu ditujukan dengan ketepatan yang mencolok tepat pada wilayah ini. Ini bukan serangan terhadap siapa pun di ruangan ini. Ini adalah undangan untuk menguji apa yang telah kita diajarkan untuk kita harapkan dari Allah terhadap apa yang sesungguhnya dijanjikan Kitab Suci.
 
 ## Sebuah pasal yang penuh sesak, satu gambaran yang jelas
 
@@ -28,11 +28,11 @@ Ini diambil dari sebuah pola Perjanjian Lama yang panjang. Yehuda, Tirus, Niniwe
 
 ## Benturan langsung
 
-Marilah kita nyatakan ini dengan terus terang, karena Kitab Wahyu sendiri melakukannya. Tawaran inti perempuan sundal itu persis sama dengan apa yang ditawarkan ajaran kesehatan-dan-kekayaan: kekayaan dan keamanan sebagai bukti kelihatan dari perkenanan ilahi, berkat yang terlepas dari kesetiaan perjanjian, kemilau yang dibangun di atas dasar yang oleh teks ini digambarkan dengan hati-hati sebagai kekerasan, ketidakadilan, dan penyembahan berhala, betapapun anggunnya ia didandani.
+Marilah kita nyatakan ini dengan terus terang, karena Kitab Wahyu sendiri melakukannya. Tawaran inti perempuan sundal itu persis sama dengan apa yang ditawarkan ajaran Gerakan Iman: kekayaan dan keamanan sebagai bukti kelihatan dari perkenanan ilahi, berkat yang terlepas dari kesetiaan perjanjian, kemilau yang dibangun di atas dasar yang oleh teks ini digambarkan dengan hati-hati sebagai kekerasan, ketidakadilan, dan penyembahan berhala, betapapun anggunnya ia didandani.
 
 Lihatlah daftar muatannya dalam pasal 18 — emas, permata, kain lenan halus, rempah-rempah, dan kemudian, tepat di sampingnya, tanpa pemisahan apa pun dalam daftar itu: "manusia yang dijual sebagai budak" (Wahyu 18:13). Manusia, diperlakukan sebagai satu komoditas lagi di samping kayu manis dan ternak. Itulah yang terjadi di mana pun kekayaan dan keamanan menjadi ukuran berkat Allah: manusia itu sendiri pada akhirnya menjadi bisa dikorbankan demi melayani sistem itu.
 
-Ia memandang dirinya tak tersentuh: "Aku bersemayam sebagai ratu, aku bukanlah janda dan aku tidak akan berkabung" (Wahyu 18:7). Itulah bahasa keamanan yang mutlak dan permanen lewat kekayaan — tepatnya keyakinan yang ditawarkan ajaran kemakmuran sebagai tanda iman yang sejati. Dan kejatuhannya datang tanpa peringatan, dalam satu jam saja (Wahyu 18:10, 17, 19) — karena apa pun yang dibangun di atas kuasa duniawi yang berubah-ubah, dan bukan di atas Allah, runtuh tanpa peringatan tepat saat persekutuan-persekutuan pendukungnya berubah.
+Ia memandang dirinya tak tersentuh: "Aku bersemayam sebagai ratu, aku bukanlah janda dan aku tidak akan berkabung" (Wahyu 18:7). Itulah bahasa keamanan yang mutlak dan permanen lewat kekayaan — tepatnya keyakinan yang ditawarkan ajaran Gerakan Iman sebagai tanda iman yang sejati. Dan kejatuhannya datang tanpa peringatan, dalam satu jam saja (Wahyu 18:10, 17, 19) — karena apa pun yang dibangun di atas kuasa duniawi yang berubah-ubah, dan bukan di atas Allah, runtuh tanpa peringatan tepat saat persekutuan-persekutuan pendukungnya berubah.
 
 ## Keamanan siapa yang sesungguhnya sedang kau beli?
 

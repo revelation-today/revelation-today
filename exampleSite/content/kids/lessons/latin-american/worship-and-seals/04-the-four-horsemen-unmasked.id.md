@@ -97,7 +97,7 @@ demi aku. Tolong aku untuk mempercayai-Mu, bahkan di hari-hari yang tidak mudah.
 Ini salah satu sesi yang perlu perhatian ekstra. Jaga agar koreksinya tetap hangat dan positif —
 "keamanan yang sejati datang dari Yesus, bukan dari barang-barang" — daripada menyebut atau
 mengkritik gereja, pengkhotbah, atau ajaran tertentu yang mungkin dikenali seorang anak dari
-rumahnya. Banyak anak di sini mungkin punya keluarga yang meyakini ajaran kemakmuran dengan
+rumahnya. Banyak anak di sini mungkin punya keluarga yang meyakini ajaran Gerakan Iman dengan
 itikad baik; tujuannya adalah menanamkan gambaran keamanan yang lebih dalam dan lebih benar
 dalam Yesus, bukan membuat seorang anak merasa keluarganya salah. Jika anak-anak menyebutkan
 janji-janji tertentu yang pernah mereka dengar (kesehatan, kekayaan, selalu menang), teguhkan

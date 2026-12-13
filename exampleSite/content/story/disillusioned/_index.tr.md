@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Hikaye: Hiçbir Şey Değişmiyormuş Gibi Göründüğünde"
 linkTitle: "Hiçbir Şey Değişmediğinde (hayal kırıklığı)"
 weight: 220

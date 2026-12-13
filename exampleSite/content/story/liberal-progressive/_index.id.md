@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Kisah: Keadilan, Bukan Balas Dendam"
 linkTitle: "Keadilan, Bukan Balas Dendam (citra kekerasan)"
 weight: 240

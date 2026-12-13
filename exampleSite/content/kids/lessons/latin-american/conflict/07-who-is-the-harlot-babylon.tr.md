@@ -78,7 +78,7 @@ yıkılmadığı için teşekkür ederim. Amin."
 Bu, bütün seride ekstra özen gerektiren en önemli oturum — düzeltmeyi tam olarak yukarıda
 ifade edildiği gibi sıcak ve olumlu tutun ("gerçek güvenlik eşyadan değil, İsa'dan gelir"), bir
 çocuğun kendi ailesinden tanıyabileceği belirli bir kiliseyi, vaizi ya da öğretiyi adlandırmak
-ya da saldırmak yerine. Buradaki birçok çocuğun İsa'yı seven ve aynı zamanda refah öğretisini
+ya da saldırmak yerine. Buradaki birçok çocuğun İsa'yı seven ve aynı zamanda İman Hareketi öğretisini
 iyi niyetle benimseyen akrabaları var; burada hiçbir şey ailelerinin kötü ya da yanlış olduğunu
 ima etmemeli. Amaç sadece, bir çocuk daha sonra parayı ya da başarıyı Tanrı'nın sevgisiyle bir
 tutan bir öğretiyle karşılaştığında hazır bekleyen, İsa'da gerçek, kalıcı bir güvenlik resmi

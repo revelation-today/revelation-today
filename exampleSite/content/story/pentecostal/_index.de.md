@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Die Geschichte: Du bist dabei"
 linkTitle: "Du bist dabei (Gegenwartsform)"
 weight: 320

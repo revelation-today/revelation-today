@@ -25,8 +25,8 @@ layout: hextra-home
 
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
-    title="Poetische Geschichte"
-    subtitle="Das ganze Buch in ein paar Minuten, als eine Geschichte erzählt."
+    title="Nacherzählt"
+    subtitle="Die Offenbarung als eine Geschichte nacherzählt, für Kinder und Jugendliche."
     icon="book-open"
     link="story"
   >}}

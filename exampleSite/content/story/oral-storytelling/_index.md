@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "The Story: Told Aloud"
 linkTitle: "Told Aloud (for groups)"
 weight: 330

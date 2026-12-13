@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Hikaye: Bedel ödeyenler için"
 linkTitle: "Bedel Ödeyenler İçin (zulüm)"
 weight: 230

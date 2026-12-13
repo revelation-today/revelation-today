@@ -88,7 +88,7 @@ even on days that aren't easy. Amen."
 This is one of the sessions worth extra care. Keep the correction warm and positive — "real
 security comes from Jesus, not stuff" — rather than naming or criticizing any specific church,
 preacher, or teaching a child might recognize from home. Many children here may have relatives
-who hold prosperity teaching in good faith; the goal is to plant a deeper, truer picture of
+who hold Word of Faith teaching in good faith; the goal is to plant a deeper, truer picture of
 security in Jesus, not to make a child feel their family is wrong. If children mention specific
 promises they've heard (health, wealth, always winning), gently affirm the good desire behind
 them (wanting good things, wanting God's blessing) while pointing to Jesus' own example of love

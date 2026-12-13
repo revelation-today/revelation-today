@@ -10,7 +10,7 @@ next: /sermons/african/worship-and-seals/08-the-144000-and-the-great-tribulation
 
 ## The most important session in this series
 
-Of everything Revelation addresses, this is the one that speaks most directly and most personally into many of our churches today. In a region where health-and-wealth teaching is, in many places, not a fringe position but close to the mainstream of independent and Pentecostal-charismatic Christianity, Revelation's harlot Babel material is aimed with striking precision at exactly this territory. This isn't an attack on anyone in this room. It's an invitation to test what we've been taught to expect from God against what Scripture actually promises.
+Of everything Revelation addresses, this is the one that speaks most directly and most personally into many of our churches today. In a region where Word of Faith teaching is, in many places, not a fringe position but close to the mainstream of independent and Pentecostal-charismatic Christianity, Revelation's harlot Babel material is aimed with striking precision at exactly this territory. This isn't an attack on anyone in this room. It's an invitation to test what we've been taught to expect from God against what Scripture actually promises.
 
 ## A crowded chapter, one clear picture
 
@@ -28,11 +28,11 @@ This is drawn from a long Old Testament pattern. Judah, Tyre, Nineveh, Israel it
 
 ## The direct collision
 
-Let's name this plainly, because Revelation does. The harlot's core offer is exactly what health-and-wealth teaching offers: wealth and security as the visible proof of divine favor, blessing detached from covenant faithfulness, glamor built on a foundation the text is careful to describe as violence, injustice, and idolatry, however elegantly it's dressed up.
+Let's name this plainly, because Revelation does. The harlot's core offer is exactly what Word of Faith teaching offers: wealth and security as the visible proof of divine favor, blessing detached from covenant faithfulness, glamor built on a foundation the text is careful to describe as violence, injustice, and idolatry, however elegantly it's dressed up.
 
 Look at her cargo list in chapter 18 — gold, jewels, fine linen, spices, and then, right alongside all of it, without any separation in the list: "human beings sold as slaves" (Revelation 18:13). People, treated as one more commodity next to cinnamon and cattle. That's what happens wherever wealth and security become the measure of God's blessing: people themselves eventually become expendable in service of the system.
 
-She sees herself as untouchable: "I sit enthroned as queen. I am not a widow, and I will never mourn" (Revelation 18:7). That's the language of absolute, permanent security through wealth — precisely the confidence prosperity teaching offers as the mark of true faith. And her fall comes without warning, in a single hour (Revelation 18:10, 17, 19) — because anything built on shifting worldly power, rather than on God, collapses without notice the moment its supporting alliances change.
+She sees herself as untouchable: "I sit enthroned as queen. I am not a widow, and I will never mourn" (Revelation 18:7). That's the language of absolute, permanent security through wealth — precisely the confidence Word of Faith teaching offers as the mark of true faith. And her fall comes without warning, in a single hour (Revelation 18:10, 17, 19) — because anything built on shifting worldly power, rather than on God, collapses without notice the moment its supporting alliances change.
 
 ## Whose security are you actually buying?
 

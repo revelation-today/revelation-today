@@ -1,4 +1,8 @@
 ---
+# retired: hidden on website and app, kept in the repository
+draft: true
+cascade:
+  draft: true
 title: "Die Geschichte: Hier bist du sicher"
 linkTitle: "Hier bist du sicher (nach Gewalt)"
 weight: 210
