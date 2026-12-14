@@ -1,0 +1,49 @@
+{{- /*
+  The application page with its "Written for" choice. One version is shown at a
+  time; the reader's choice is remembered in this browser.
+  Context: the result of custom/appl_for_data.
+*/ -}}
+{{ .head | safeHTML }}
+
+<p class="appl-for not-prose hx-mt-4" hidden>
+  <label><strong>Written for</strong>
+    <select id="appl-for" class="hx-ml-2 hx-rounded-md hx-border hx-p-1 dark:hx-bg-neutral-800">
+      <option value="">Everyone</option>
+      {{- range .variants }}
+      <option value="{{ .id }}">{{ .label }}</option>
+      {{- end }}
+    </select>
+  </label>
+</p>
+
+<div data-appl-for="">
+{{ .general | safeHTML }}
+</div>
+{{ range .variants }}
+<div data-appl-for="{{ .id }}" hidden>
+<h2>{{ .title }}</h2>
+{{ .html | safeHTML }}
+</div>
+{{ end }}
+<script>
+(function () {
+  var box = document.getElementById('appl-for');
+  if (!box) return;
+  box.closest('.appl-for').hidden = false;
+  function show(id) {
+    var found = false;
+    var blocks = document.querySelectorAll('[data-appl-for]');
+    blocks.forEach(function (b) { if (b.getAttribute('data-appl-for') === id) found = true; });
+    if (!found) id = '';
+    blocks.forEach(function (b) { b.hidden = b.getAttribute('data-appl-for') !== id; });
+    box.value = id;
+  }
+  var saved = '';
+  try { saved = localStorage.getItem('appl-for') || ''; } catch (e) {}
+  show(saved);
+  box.addEventListener('change', function () {
+    try { localStorage.setItem('appl-for', box.value); } catch (e) {}
+    show(box.value);
+  });
+})();
+</script>

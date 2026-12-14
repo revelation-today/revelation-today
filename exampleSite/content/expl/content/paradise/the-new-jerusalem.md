@@ -262,4 +262,9 @@ Finally, the circle closes back to the beginning, to creation and the fall: {{% 
 
 The {{% bible val="name on the forehead" link="rev:22,4" lang="en" %}} was {{% bible val="originally worn on the priest's forehead" link="exo:28,36-38" lang="en" %}}, and here it shows {{% bible val="that God's own character, once imprinted on the priest, is now imprinted on us" link="1jn:3,2" lang="en" %}}.
 
+### {{% bible val="Come, Lord Jesus" link="rev:22,17-20" lang="en" %}}
+
+The book ends with an invitation and a prayer: {{% bible val="The Spirit and the bride say, 'Come!'" link="rev:22,17" lang="en" %}}, and then {{% bible val="'Amen. Come, Lord Jesus'" link="rev:22,20" lang="en" %}}. The prayer is older than the book. Paul ends a letter to Greek readers with it in Aramaic, the language of the first believers in Judea: {{% bible val="Marana tha, 'Come, Lord!'" link="1co:16,22" lang="en" %}}. John's closing line is widely read as that same prayer in Greek.[^marana]
+
+[^marana]: Aune, *Revelation 17–22*, pp. 1234–1235. The Aramaic can also be divided to read "our Lord has come"; the imperative in Rev 22:20 supports reading it as a plea.
 [^cities]: Beale, pp. 1118–1119.

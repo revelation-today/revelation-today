@@ -1,0 +1,42 @@
+{{- /*
+  An application page is written again for readers of a particular background:
+  assets/appl_for/<lang>/<chapter>/<background>.md, a "# Title" line and the text.
+  The key passage and the chapter link stay; what follows them is exchanged.
+  Used by the website (custom/appl_for.html) and by the app export.
+  Context: dict "slug" "lang" "content" (the rendered page).
+  Returns false where there is no other version, else
+  dict "head" "general" "variants" (a slice of dict "id" "label" "title" "html").
+*/ -}}
+{{- $result := false -}}
+{{- $names := slice
+    (dict "id" "african" "label" "African")
+    (dict "id" "asian" "label" "Asian")
+    (dict "id" "latin-american" "label" "Latin American")
+    (dict "id" "middle-eastern" "label" "Middle Eastern")
+    (dict "id" "pentecostal" "label" "Pentecostal and Charismatic")
+    (dict "id" "catholic" "label" "Catholic")
+    (dict "id" "orthodox" "label" "Orthodox")
+    (dict "id" "lutheran-reformed" "label" "Lutheran and Reformed")
+    (dict "id" "evangelical-free-church" "label" "Evangelical and Free Church")
+    (dict "id" "liberal-progressive" "label" "Liberal and Progressive")
+    (dict "id" "word-of-faith" "label" "Word of Faith")
+    (dict "id" "seekers" "label" "Seekers")
+-}}
+{{- $variants := slice -}}
+{{- range $n := $names -}}
+  {{- with resources.Get (printf "appl_for/%s/%s/%s.md" $.lang $.slug .id) -}}
+    {{- $parts := split .Content "\n" -}}
+    {{- $title := strings.TrimPrefix "# " (index $parts 0) -}}
+    {{- $md := delimit (after 1 $parts) "\n" -}}
+    {{- $variants = $variants | append (dict "id" $n.id "label" $n.label "title" $title "html" (site.Home.RenderString (dict "display" "block") $md)) -}}
+  {{- end -}}
+{{- end -}}
+{{- if $variants -}}
+  {{- $content := print .content -}}
+  {{- /* the head ends with the paragraph after the key passage: "Read the full text" */ -}}
+  {{- $head := index (findRE `(?s)^.*?</blockquote>.*?</p>` $content 1) 0 -}}
+  {{- if $head -}}
+    {{- $result = dict "head" $head "general" (substr $content (len $head)) "variants" $variants -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}
