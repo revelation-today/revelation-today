@@ -9,18 +9,18 @@
 */ -}}
 {{- $result := false -}}
 {{- $names := slice
-    (dict "id" "african" "label" "African")
-    (dict "id" "asian" "label" "Asian")
-    (dict "id" "latin-american" "label" "Latin American")
-    (dict "id" "middle-eastern" "label" "Middle Eastern")
-    (dict "id" "pentecostal" "label" "Pentecostal and Charismatic")
-    (dict "id" "catholic" "label" "Catholic")
-    (dict "id" "orthodox" "label" "Orthodox")
-    (dict "id" "lutheran-reformed" "label" "Lutheran and Reformed")
-    (dict "id" "evangelical-free-church" "label" "Evangelical and Free Church")
-    (dict "id" "liberal-progressive" "label" "Liberal and Progressive")
-    (dict "id" "word-of-faith" "label" "Word of Faith")
-    (dict "id" "seekers" "label" "Seekers")
+    (dict "id" "african" "en" "African" "de" "Afrikanisch" "id_" "Afrika" "tr" "Afrika")
+    (dict "id" "asian" "en" "Asian" "de" "Asiatisch" "id_" "Asia" "tr" "Asya")
+    (dict "id" "latin-american" "en" "Latin American" "de" "Lateinamerikanisch" "id_" "Amerika Latin" "tr" "Latin Amerika")
+    (dict "id" "middle-eastern" "en" "Middle Eastern" "de" "Nahöstlich" "id_" "Timur Tengah" "tr" "Orta Doğu")
+    (dict "id" "pentecostal" "en" "Pentecostal and Charismatic" "de" "Pfingstlich und charismatisch" "id_" "Pentakosta dan Karismatik" "tr" "Pentekostal ve Karizmatik")
+    (dict "id" "catholic" "en" "Catholic" "de" "Katholisch" "id_" "Katolik" "tr" "Katolik")
+    (dict "id" "orthodox" "en" "Orthodox" "de" "Orthodox" "id_" "Ortodoks" "tr" "Ortodoks")
+    (dict "id" "lutheran-reformed" "en" "Lutheran and Reformed" "de" "Lutherisch / reformiert" "id_" "Lutheran / Reformed" "tr" "Lutheran / Reform")
+    (dict "id" "evangelical-free-church" "en" "Evangelical and Free Church" "de" "Evangelisch-freikirchlich" "id_" "Injili / Gereja bebas" "tr" "Evanjelik / Özgür Kilise")
+    (dict "id" "liberal-progressive" "en" "Liberal and Progressive" "de" "Liberal / progressiv" "id_" "Liberal / progresif" "tr" "Liberal / ilerici")
+    (dict "id" "word-of-faith" "en" "Word of Faith" "de" "Glaubensbewegung" "id_" "Gerakan Iman" "tr" "İman Sözü Hareketi")
+    (dict "id" "seekers" "en" "Seekers" "de" "Suchende" "id_" "Pencari" "tr" "Arayanlar")
 -}}
 {{- $variants := slice -}}
 {{- range $n := $names -}}
@@ -28,7 +28,7 @@
     {{- $parts := split .Content "\n" -}}
     {{- $title := strings.TrimPrefix "# " (index $parts 0) -}}
     {{- $md := delimit (after 1 $parts) "\n" -}}
-    {{- $variants = $variants | append (dict "id" $n.id "label" $n.label "title" $title "html" (site.Home.RenderString (dict "display" "block") $md)) -}}
+    {{- $variants = $variants | append (dict "id" $n.id "label" (index $n (cond (eq $.lang "id") "id_" $.lang)) "title" $title "html" (site.Home.RenderString (dict "display" "block") $md)) -}}
   {{- end -}}
 {{- end -}}
 {{- if $variants -}}
@@ -36,7 +36,12 @@
   {{- /* the head ends with the paragraph after the key passage: "Read the full text" */ -}}
   {{- $head := index (findRE `(?s)^.*?</blockquote>.*?</p>` $content 1) 0 -}}
   {{- if $head -}}
-    {{- $result = dict "head" $head "general" (substr $content (len $head)) "variants" $variants -}}
+    {{- $words := index (dict
+      "en" (slice "Written for" "Everyone")
+      "de" (slice "Geschrieben für" "Alle")
+      "id" (slice "Ditulis untuk" "Semua orang")
+      "tr" (slice "Kimin için" "Herkes")) .lang -}}
+    {{- $result = dict "head" $head "general" (substr $content (len $head)) "variants" $variants "writtenFor" (index $words 0) "everyone" (index $words 1) -}}
   {{- end -}}
 {{- end -}}
 {{- return $result -}}

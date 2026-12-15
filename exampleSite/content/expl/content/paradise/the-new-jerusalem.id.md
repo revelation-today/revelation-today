@@ -262,4 +262,9 @@ Akhirnya, lingkaran itu kembali tertutup menuju awal mula, menuju penciptaan dan
 
 {{% bible val="Nama yang tertulis di dahi" link="rev:22,4" lang="ind" %}} pada mulanya {{% bible val="dikenakan di dahi imam" link="exo:28,36-38" lang="ind" %}}, dan di sini hal itu menunjukkan bahwa {{% bible val="karakter Allah sendiri, yang dahulu terpatri pada imam, kini terpatri pada kita" link="1jn:3,2" lang="ind" %}}.
 
+## {{% bible val="Datanglah, Tuhan Yesus" link="rev:22,17-20" lang="ind" %}}
+
+Kitab ini berakhir dengan sebuah undangan dan sebuah doa: {{% bible val="Roh dan Mempelai Perempuan itu berkata, 'Marilah!'" link="rev:22,17" lang="ind" %}}, lalu {{% bible val="'Amin! Datanglah, Tuhan Yesus!'" link="rev:22,20" lang="ind" %}}. Doa itu lebih tua daripada kitab ini. Paulus menutup sebuah surat kepada pembaca berbahasa Yunani dengan doa itu dalam bahasa Aram, bahasa orang-orang percaya pertama di Yudea: {{% bible val="Marana tha, 'Datanglah, Tuhan!'" link="1co:16,22" lang="ind" %}}. Kalimat penutup Yohanes banyak dibaca sebagai doa yang sama itu dalam bahasa Yunani.[^marana]
+
+[^marana]: Aune, *Revelation 17–22*, hlm. 1234–1235. Bahasa Aramnya juga bisa dipenggal sehingga berbunyi "Tuhan kita sudah datang"; bentuk perintah dalam Why 22:20 mendukung pembacaannya sebagai permohonan.
 [^cities]: Beale, hlm. 1118–1119.

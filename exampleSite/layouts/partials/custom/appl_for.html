@@ -6,9 +6,9 @@
 {{ .head | safeHTML }}
 
 <p class="appl-for not-prose hx-mt-4" hidden>
-  <label><strong>Written for</strong>
+  <label><strong>{{ .writtenFor }}</strong>
     <select id="appl-for" class="hx-ml-2 hx-rounded-md hx-border hx-p-1 dark:hx-bg-neutral-800">
-      <option value="">Everyone</option>
+      <option value="">{{ .everyone }}</option>
       {{- range .variants }}
       <option value="{{ .id }}">{{ .label }}</option>
       {{- end }}

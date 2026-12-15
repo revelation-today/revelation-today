@@ -258,4 +258,9 @@ Schließlich schließt sich der Kreis zurück zum Anfang, zur Schöpfung und zum
 
 Der {{% bible val="Name auf der Stirn" link="rev:22,4" lang="de" %}} wurde {{% bible val="ursprünglich auf der Stirn des Priesters getragen" link="exo:28,36-38" lang="de" %}}, und hier zeigt er, {{% bible val="dass Gottes eigener Charakter, einst dem Priester eingeprägt, nun uns eingeprägt ist" link="1jn:3,2" lang="de" %}}.
 
+## {{% bible val="Komm, Herr Jesus" link="rev:22,17-20" lang="de" %}}
+
+Das Buch endet mit einer Einladung und einem Gebet: {{% bible val="„Und der Geist und die Braut sprechen: Komm!“" link="rev:22,17" lang="de" %}}, und dann {{% bible val="„Amen. Ja, komm, Herr Jesus!“" link="rev:22,20" lang="de" %}}. Das Gebet ist älter als das Buch. Paulus beendet einen Brief an griechische Leser damit auf Aramäisch, in der Sprache der ersten Gläubigen in Judäa: {{% bible val="Marana tha, „Komm, Herr!“" link="1co:16,22" lang="de" %}}. Der Schlusssatz des Johannes wird weithin als genau dieses Gebet auf Griechisch gelesen.[^marana]
+
+[^marana]: Aune, *Revelation 17–22*, S. 1234–1235. Das Aramäische lässt sich auch so trennen, dass es heißt: „Unser Herr ist gekommen“; der Imperativ in Offb 22,20 spricht dafür, es als Bitte zu lesen.
 [^cities]: Beale, S. 1118–1119.

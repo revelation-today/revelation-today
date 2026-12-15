@@ -262,4 +262,9 @@ Son olarak, çember başlangıca — yaratılışa ve düşüşe — kadar kapan
 
 {{% bible val="Alındaki isim" link="rev:22,4" lang="tr" %}} başlangıçta {{% bible val="kâhinin alnında taşınıyordu" link="exo:28,36-38" lang="tr" %}} ve burada {{% bible val="bir zamanlar kâhine işlenen Tanrı'nın kendi karakterinin artık bize işlendiğini" link="1jn:3,2" lang="tr" %}} gösterir.
 
+### {{% bible val="Gel, ya Rab İsa" link="rev:22,17-20" lang="tr" %}}
+
+Kitap bir davet ve bir duayla biter: {{% bible val="Ruh ve Gelin, “Gel!” diyorlar" link="rev:22,17" lang="tr" %}}, ardından da {{% bible val="“Amin! Gel, ya Rab İsa!”" link="rev:22,20" lang="tr" %}}. Bu dua kitaptan daha eskidir. Pavlus, Grekçe konuşan okurlara yazdığı bir mektubu bu duayla, Yahudiye'deki ilk imanlıların dili olan Aramice bitirir: {{% bible val="Marana tha, “Gel, ya Rab!”" link="1co:16,22" lang="tr" %}}. Yuhanna'nın son sözleri yaygın olarak aynı duanın Grekçesi diye okunur.[^marana]
+
+[^marana]: Aune, *Revelation 17–22*, s. 1234–1235. Aramice ifade “Rabbimiz geldi” diye okunacak şekilde de bölünebilir; Va 22:20'deki emir kipi bunun bir yakarış olarak okunmasını destekler.
 [^cities]: Beale, s. 1118–1119.
