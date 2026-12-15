@@ -24,6 +24,8 @@ look evil" — that's the point. It looks like ordinary life, like going along t
 
 This beast performs great signs, even causing fire to come down from heaven as at Elijah's altar, and gives breath to an image so that it seems to speak (13:13–15). It imitates the very things we pray to see. So the size of a sign proves nothing about its source (Deuteronomy 13:1–3; Matthew 24:24).
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 ## Who can actually tell the difference
 
 The chapter itself asks: how could anyone — even people within the church — be taken in by

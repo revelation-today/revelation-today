@@ -22,6 +22,8 @@ Ein Drache, ein Tier aus dem Meer und ein Tier aus der Erde. Der Drache gibt dem
 
 Das Tier wird bewundert: „Wer ist dem Tier gleich?“ (13,4). Es bietet Stärke, Zeichen, Dazugehören und ein Ende damit, der Außenseiter zu sein. Nach manchem davon sehnen wir uns. Der Preis ist Anbetung, und die Methode sind Gewalt, Betrug und Hunger: Niemand darf ohne sein Zeichen kaufen oder verkaufen.
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Gemeinde solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 ## Der Unterschied
 
 Das Lamm gibt sein Leben. Das Tier nimmt das Leben anderer. Das ist die Unterschrift, die keine Fälschung nachmachen kann.

@@ -16,6 +16,8 @@ expl: /expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation
 
 Es tut Zeichen, sogar Feuer vom Himmel, und gibt dem Bild des Tieres Atem. Ein Zeichen für sich allein beweist nichts darüber, woher es kommt.
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Kirche solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 ## Die Stimme kennen
 
 Es sieht aus wie das Lamm; seine Stimme verrät es. Jesus sagt, seine Schafe kennen seine Stimme (Johannes 10,4), und sie hören heißt ihm folgen. Wir lernen sie, indem wir nahe bei ihm bleiben: in der Schrift, im Gebet und in den Sakramenten und im Gehorsam. Wo immer jemand, auch in der Kirche, für ein gutes Ziel Angst oder Manipulation einsetzt, spricht er die Mundart des Drachen.

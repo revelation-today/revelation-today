@@ -22,6 +22,8 @@ The dragon is Satan, working behind the scenes. The beast from the sea is Roman 
 
 The three copy Father, Son and Spirit. The dragon gives the beast his authority. The beast seems to die and live. The second beast gets everyone to worship the first and works signs. But look at the difference. The beast does not give its life for anyone. It rules by fear and money. Its time is limited, forty-two months. Jesus gives his life; the beast takes lives.
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 That is a test you can use: does a power work by love, or by fear and pressure? It applies to governments, employers, groups, and religious leaders too.
 
 ## Already beaten

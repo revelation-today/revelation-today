@@ -4,6 +4,8 @@ Binatang pertama tampak tak pernah kalah. "Siapakah yang sama seperti binatang i
 
 Binatang kedua bertanduk seperti anak domba dan berbicara seperti naga. Ia mengerjakan pekerjaan keagamaan. Ia melakukan tanda-tanda dahsyat, bahkan api dari langit, dan memakainya untuk menarik orang kepada binatang pertama. Allah masih mengerjakan mukjizat. Tetapi sebuah tanda ajaib pada dirinya tidak membuktikan apa-apa. Anda harus mendengarkan suaranya.
 
+Itu bukan alasan untuk takut pada kuasa atau berhenti meminta mukjizat kepada Allah. Pemalsu hanya meniru apa yang bernilai, dan binatang itu meniru apa yang sungguh dimiliki Kristus dan gereja-Nya: api Elia dan kedua saksi (11:5–6). Berdoalah dengan berani, dan ujilah setiap tanda dari suaranya dan buahnya.
+
 Rasa takut dan paksaan bisa juga dipraktikkan dalam pelayanan: peringatan bahwa Anda akan mati kalau meninggalkan gereja ini, sumpah yang diucapkan di tempat keramat atau di depan mimbar, benih yang harus Anda tabur atau Anda kehilangan berkat. Suara itu tidak terdengar seperti Sang Gembala.
 
 Tanda itu menyangkut jual beli: kesetiaan yang dibeli dengan mata pencaharian. 666 bukan sandi untuk orang atau produk tertentu. Itu angka yang kurang, tiga kali berturut-turut, tiruan Allah yang tidak pernah sampai.

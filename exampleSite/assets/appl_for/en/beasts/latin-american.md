@@ -4,6 +4,8 @@ The beast has one great argument: strength. "Who can wage war against it?" For t
 
 The second beast looks like a lamb and speaks like a dragon. It makes the powerful look holy. It works signs and wonders. We love to see God act, and that is good. It also leaves us open to anyone who can produce a spectacle.
 
+That is not a reason to be afraid of power or to stop asking God for miracles. A forger copies only what is worth copying, and the beast copies what Christ and his church really have: the fire of Elijah and of the two witnesses (11:5–6). Pray boldly, and test every sign by its voice and its fruit.
+
 Then buying and selling: go along, or lose your living. The mark is not an identity card, a chip or a vaccine, and 666 is not this year's president. Those guesses have failed again and again, and they keep us from seeing where we have already said yes: to the bribe that is normal, to the silence the neighbourhood keeps, to the leader we defend whatever he does.
 
 The answer in the chapter is endurance and faith, not the sword. Refusing together is safer than refusing alone, and nobody should be pushed to risk a family's lives.

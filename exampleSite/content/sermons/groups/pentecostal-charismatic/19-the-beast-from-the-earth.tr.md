@@ -24,6 +24,8 @@ budur. Sıradan hayat gibi, geçinip gitmek için ayak uydurmak gibi görünür.
 
 Bu canavar büyük belirtiler gösterir, İlyas'ın sunağındaki gibi gökten ateş bile indirir ve bir heykele soluk verir, öyle ki heykel konuşuyormuş gibi görünür (13:13–15). Görmek için dua ettiğimiz şeylerin ta kendisini taklit eder. Demek ki bir belirtinin büyüklüğü kaynağı hakkında hiçbir şey kanıtlamaz (Yasa'nın Tekrarı 13:1–3; Matta 24:24).
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 ## Farkı gerçekte kim ayırt edebilir?
 
 Bölümün kendisi şu soruyu sorduruyor: metnin bu kadar açıkça şeytani dediği bir şeye biri,

@@ -18,6 +18,8 @@ The second beast rises from the earth with "two horns like a lamb, but it spoke 
 
 It performs great signs, even fire from heaven (13:13–14). Signs are no proof; the word is the test (Deuteronomy 13:1–3).
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 None of this means every experience of divine power or victory should be viewed with
 suspicion, as if strength itself were evidence of counterfeit. The devil would be doing a
 poor job of imitation if nothing about the counterfeit resembled the real thing. God and

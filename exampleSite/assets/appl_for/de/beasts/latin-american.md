@@ -4,6 +4,8 @@ Das Tier hat ein großes Argument: Stärke. „Wer kann mit ihm Krieg führen?�
 
 Das zweite Tier sieht aus wie ein Lamm und redet wie ein Drache. Es lässt die Mächtigen heilig aussehen. Es wirkt Zeichen und Wunder. Wir sehen Gott gern handeln, und das ist gut. Es macht uns aber auch offen für jeden, der ein Spektakel bieten kann.
 
+Das ist kein Grund, Kraft zu fürchten oder aufzuhören, Gott um Wunder zu bitten. Ein Fälscher kopiert nur, was etwas wert ist, und das Tier kopiert, was Christus und seine Gemeinde wirklich haben: das Feuer Elias und der zwei Zeugen (11,5–6). Bete mutig und prüfe jedes Zeichen an seiner Stimme und seiner Frucht.
+
 Dann das Kaufen und Verkaufen: Mach mit, oder du verlierst deinen Lebensunterhalt. Das Malzeichen ist kein Ausweis, kein Chip und kein Impfstoff, und 666 ist nicht der Präsident dieses Jahres. Solche Vermutungen sind immer wieder gescheitert, und sie hindern uns zu sehen, wo wir schon Ja gesagt haben: zum Schmiergeld, das normal ist, zum Schweigen, das das Viertel wahrt, zum Führer, den wir verteidigen, was immer er tut.
 
 Die Antwort im Kapitel ist Ausharren und Glaube, nicht das Schwert. Gemeinsam Nein zu sagen ist sicherer als allein, und niemand soll dazu gedrängt werden, das Leben einer Familie aufs Spiel zu setzen.

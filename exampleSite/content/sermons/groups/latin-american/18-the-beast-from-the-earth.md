@@ -18,6 +18,8 @@ The second beast rises from the land, "with two horns like a lamb, but it spoke 
 
 It performs great signs, even fire from heaven (13:13), copying Elijah. It gives a voice to the beast's image, a parody of the Spirit. A sign therefore proves nothing by itself; Jesus warned of false prophets who would do signs (Matthew 24:24). God still heals and helps. The question is whom the sign leads us to worship.
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 ## Buying and selling
 
 No one can buy or sell without the mark (13:16–17). Deception works through livelihood and security: the job that requires a lie, the loan that requires silence, the church circle whose favour brings business. Economic life becomes the place where worship is decided.

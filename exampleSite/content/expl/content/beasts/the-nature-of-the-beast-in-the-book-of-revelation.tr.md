@@ -192,6 +192,8 @@ Yine de "kirli suyla birlikte bebeği de atmamalıyız". Bütün bunları okuduk
 
 İkisi de doğru değil. Eğer sahtekârlığın her yönü orijinalden tamamen farklı olsaydı, şeytan Tanrı'yı taklit etmekte çok kötü bir iş çıkarmış olurdu. Tanrı ve kilise de zafer kazanır — sadece farklı bir şekilde — ve Tanrı bugün hâlâ mucizeler yaratıyor. Şeytanın kopyalayamadığı ya da kopyalamak istemediği şey, Tanrı'nın imza hareketidir: sevgi.
 
+Gerçek, bunun tersine metne daha yakındır. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. İkinci canavar, İlyas'ın yaptığı gibi gökten ateş indirir; aynı kitapta kilisenin de böyle bir gücü vardır: iki tanığın ağzından ateş çıkar, gökyüzünü kapatırlar ve suyu kana çevirirler ({{% bible val="Vahiy 11:5-6" link="rev:11,5-6" lang="tr" %}}).[^signs] Canavarın güç ve işaretleri taklit etmesi, Mesih'in ve kilisesinin bunlara gerçekten sahip olduğunu gösterir. Bu bölümde hiçbir şey iman edenlerden yalnızca uysal olmalarını ve asla mucize için dua etmemelerini istemiyor. İsa izleyicilerine dilemelerini söyledi ve işaretler ile şifalar Elçilerin İşleri boyunca sürüp gider. Uyarı, işarete eşlik eden sesle ilgilidir. Canavarın kuzu gibi boynuzları vardır, ama ejderha gibi konuşur. O hâlde Tanrı'nın müdahale etmesi için cesaretle dua et ve her işareti, insanları kime tapındırdığına ve onlara nasıl davrandığına göre sına: Kuzu canını verir, canavar başkalarının canını ya da geçimini alır.
+
 Şeytan, ölü sayısı ne olursa olsun zaferi ilan eder. Tanrı ise sevgiyle gelir ve insanlarla ilgilenir, bu hiç de muzafferane görünmese bile.
 
 ## Şeytanın karakteri
@@ -279,5 +281,7 @@ Bu karşıtlık, sonunda Babil'in Yeni Yeruşalim'in karanlık karşılığı ol
 [^alike]: Ortak aldatma dili için: Bauckham, *Theology*, s. 91, 124; Beale, s. 262. Aynı kirli ruhlar ikisinde de görülür (16:13–14; 18:2): Beale, s. 894.
 
 [^own]: Bu gözlem sitenin kendisine aittir.
+
+[^signs]: İki tanığın ateşi ile canavarın gökten indirdiği ateş arasındaki paralellik bu sitenin kendi gözlemidir, bir yorumdan alınmamıştır.
 
 [^trinity]: Beale, s. 729: üç kez altı, Tanrı'nın 777'sinin gerisinde kalır ve böylece Üçlübirliği parodileştirir; s. 1028 "Şeytani üçlü" der. Örüntü bir parodidir, bir öğreti değil: taklidin açıkça görüldüğü yerlere uyar — dört atlı ise dörttür.

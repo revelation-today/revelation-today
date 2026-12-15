@@ -18,6 +18,8 @@ Binatang kedua datang "dari bumi" (13:11). Yang pertama jauh, yaitu kekaisaran. 
 
 Ia melakukan tanda-tanda yang besar dan membuat sebuah patung seolah-olah berbicara (13:13–15). Agama yang melayani kekuasaan bisa tampak mengesankan. Tanda-tanda tidak membuktikan apa-apa dengan sendirinya. Seorang pengajar dengan kesembuhan dan kerumunan massa tetap harus diuji: apakah ia menuntun orang kepada Anak Domba yang disembelih atau kepada dirinya sendiri?
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 ## Membeli dan menjual
 
 Tidak seorang pun dapat "membeli atau menjual selain dari mereka yang memakai tanda itu" (13:17). Kesetiaan dikaitkan dengan mata pencaharian dan diperiksa. Tanda pada tangan dan dahi memutarbalikkan perintah untuk mengikatkan firman Allah di sana (Ulangan 6:8). Anda tidak perlu menunggu sebuah cip. Setiap sistem yang membuat pekerjaan Anda atau sekolah anak Anda bergantung pada tindakan kelihatan yang melawan hati nurani bekerja dengan cara ini.

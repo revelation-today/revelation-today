@@ -192,6 +192,8 @@ We shouldn't "throw out the baby with the bathwater," though. After reading all 
 
 Neither follows. The devil would be doing a very poor job of imitating God if everything about the counterfeit were different from the original. God and the Church are victorious too — just in a different way — and God is still doing miracles today. What the devil can't, or won't, copy is God's signature move: love.
 
+The reverse is closer to the text. A forger copies only what is worth copying. The second beast brings fire down from heaven, as Elijah did, and in the same book the church has this kind of power: the two witnesses have fire coming from their mouths, they shut up the sky and turn water into blood ({{% bible val="Revelation 11:5-6" link="rev:11,5-6" lang="en" %}}).[^signs] That the beast imitates strength and signs shows that Christ and his church really have them. Nothing in the chapter tells believers to be meek and never to pray for miracles. Jesus told his followers to ask, and signs and healings run through the book of Acts. The warning is about the voice that goes with the sign. The beast has the horns of a lamb but speaks like a dragon. So pray boldly for God to act, and test every sign by whom it leads people to worship and how it treats them: the Lamb gives his life, the beast takes others' lives or their living.
+
 The devil advertises victory, no matter the death toll. God comes in love and cares for people, even when that doesn't look victorious at all.
 
 ## The character of the devil
@@ -279,5 +281,7 @@ This contrast finally unfolds in full in the last vision, where Babel is describ
 [^alike]: On the shared language of deception: Bauckham, *Theology*, pp. 91, 124; Beale, p. 262. The same unclean spirits appear with both (16:13–14; 18:2): Beale, p. 894.
 
 [^own]: This observation is the site's own.
+
+[^signs]: The parallel between the witnesses' fire and the beast's fire from heaven is the site's own observation, not taken from a commentary.
 
 [^trinity]: Beale, p. 729: the triple six falls short of the 777 of God and so parodies the Trinity; p. 1028 names "the Satanic trinity". The pattern is a parody, not a doctrine: it fits the places where the imitation is explicit, and the four horsemen are four.

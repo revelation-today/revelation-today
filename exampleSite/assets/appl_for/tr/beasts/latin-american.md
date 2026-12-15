@@ -4,6 +4,8 @@ Canavarın tek büyük savı güçtür: "Kim onunla savaşabilir?" İlk okurlar 
 
 İkinci canavar kuzuya benzer ve ejderha gibi konuşur. Güçlüleri kutsal gösterir. Belirtiler ve harikalar yapar. Tanrı'nın iş başında olduğunu görmeyi severiz ve bu iyidir. Ama bu bizi gösteri yapabilen herkese karşı da savunmasız bırakır.
 
+Bu, güçten korkmak ya da Tanrı'dan mucize dilemekten vazgeçmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar; canavar da Mesih'in ve kilisesinin gerçekten sahip olduğunu kopyalar: İlyas'ın ve iki tanığın ateşini (11:5–6). Cesaretle dua et ve her işareti sesine ve meyvesine göre sına.
+
 Sonra alıp satmak: Uyun, yoksa geçiminizi yitirin. İşaret bir kimlik kartı, çip ya da aşı değildir ve 666 bu yılın başkanı değildir. Bu tahminler tekrar tekrar boşa çıktı ve nerede çoktan evet dediğimizi görmemize engel oluyor: olağan sayılan rüşvete, mahallenin tuttuğu sessizliğe, ne yaparsa yapsın savunduğumuz önderimize.
 
 Bölümdeki cevap kılıç değil, dayanma ve imandır. Birlikte reddetmek tek başına reddetmekten daha güvenlidir ve kimse bir ailenin canını riske atmaya itilmemelidir.

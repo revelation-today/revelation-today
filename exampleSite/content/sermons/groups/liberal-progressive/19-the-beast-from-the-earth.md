@@ -22,6 +22,8 @@ There's a genuinely interesting historical detail worth including here: the "spe
 
 It performs great signs (13:13–14). Public spectacle, ceremony and skilful messaging persuade where argument would not. It does not need to threaten most people. They are charmed.
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 ## Buying and selling
 
 No one may buy or sell without the mark on hand or forehead (13:16–17). The mark parodies the command to bind God's words on hand and forehead (Deuteronomy 6:8): it concerns what we think and what we do. Loyalty is enforced through ordinary economic life. No one is marked by accident or by a piece of technology; the mark is compliance.

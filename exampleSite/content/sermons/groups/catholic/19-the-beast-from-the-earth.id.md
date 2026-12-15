@@ -16,6 +16,8 @@ expl: /expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation
 
 Ia mengadakan tanda-tanda, bahkan api dari langit, dan memberi napas kepada patung binatang itu. Sebuah tanda saja tidak membuktikan apa-apa tentang sumbernya.
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 ## Mengenal suara
 
 Ia tampak seperti Anak Domba; suaranyalah yang membongkarnya. Yesus berkata bahwa domba-domba-Nya mengenal suara-Nya (Yohanes 10:4), dan mendengar suara itu berarti mengikuti. Kita belajar mengenalnya dengan tetap dekat: dalam Kitab Suci, doa, dan sakramen, dan dalam ketaatan. Kapan pun ada orang, juga di dalam Gereja, yang memakai rasa takut atau manipulasi untuk tujuan yang baik, logatnya adalah logat naga.

@@ -24,7 +24,7 @@ It performs great signs, even fire from heaven (13:13), like Elijah. So a sign d
 
 Many of our churches take discernment of spirits seriously, and this chapter rewards it. Yet its claims are definite: an empire, its local helpers, economic exclusion. We need not add an elaborate map of spirits that the text does not give. Watch for power that demands worship, works through fear and offers victory without the cross. That can be found in movements, in systems and in styles of church leadership.
 
-Do not conclude that every miracle is suspect. God still does wonders, and his church is called to victory, but of another kind. What the devil cannot copy is self-giving love.
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
 
 ## Buying, selling and 666
 

@@ -26,6 +26,8 @@ man keinen Ärger bekommt.
 
 Dieses Tier tut große Zeichen, lässt sogar Feuer vom Himmel fallen wie bei Elias Altar und gibt einem Bild Atem, sodass es zu reden scheint (13,13–15). Es ahmt genau das nach, was wir erbitten und sehen wollen. Die Größe eines Zeichens beweist also nichts über seine Herkunft (5. Mose 13,2–4; Mt 24,24).
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Gemeinde solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 ## Wer kann den Unterschied erkennen?
 
 Das Kapitel selbst wirft die Frage auf: Wie kann irgendjemand, sogar in der

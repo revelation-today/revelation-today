@@ -34,6 +34,8 @@ Niemand kann ohne das Zeichen kaufen oder verkaufen (13,16–17). Der Zwang reic
 
 Wenn die falsche Dreiheit der echten von außen so ähnlich sieht, wie soll man sie auseinanderhalten? Der Text gibt die Antwort direkt: Das zweite Tier „hatte zwei Hörner wie ein Lamm und redete wie ein Drache“ (13,11). Der Unterschied liegt in der Stimme, und Jesus sagt deutlich, dass seine Schafe seine Stimme kennen (Johannes 10,1–5). Im hebräischen Denken heißt wirklich hören: gehorchen. Darum wird nur eine Kirche, die aufmerksam und gehorsam auf die wirkliche Stimme Christi achtet und nicht auf die Macht, die Fälschung als das erkennen, was sie ist. Das heißt nicht, dass Zeichen und Wunder von vornherein verdächtig wären oder dass man Stärke als solche meiden müsste. Gott wirkt noch immer Wunder, und auch Christus und seine Kirche siegen, nur auf einem anderen Weg. Was der Teufel nicht kopieren kann, wie ausgeklügelt die Parodie auch sei, ist Liebe, die frei geschenkt wird, statt Macht, die zwingt.
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Kirche solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 Erzwungene Treue gegen frei geschenkte Liebe: Das ist die Probe. Stellt sie jeder Stimme, die euch beansprucht, auch einer religiösen, und auch eurer eigenen, wenn ihr einen anderen zum Nachgeben bringen wollt.
 
 **Die Frage zum Mitnehmen:** Was anzubeten verlangt euer Broterwerb von euch?

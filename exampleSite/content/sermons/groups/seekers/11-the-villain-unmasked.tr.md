@@ -22,6 +22,8 @@ Ejderha, perde arkasında çalışan Şeytan'dır. Denizden çıkan canavar Roma
 
 Bu üçü Baba'yı, Oğul'u ve Ruh'u taklit eder. Ejderha canavara yetkisini verir. Canavar ölüp dirilmiş gibi görünür. İkinci canavar herkesi birincisine taptırır ve belirtiler gösterir. Ama farka bakın. Canavar canını kimse için vermez. Korkuyla ve parayla yönetir. Süresi sınırlıdır: kırk iki ay. İsa canını verir; canavar can alır.
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 Bu, kullanabileceğiniz bir ölçüdür: Bir güç sevgiyle mi işliyor, yoksa korku ve baskıyla mı? Bu ölçü hükümetler, işverenler, gruplar ve din önderleri için de geçerlidir.
 
 ## Çoktan yenildi

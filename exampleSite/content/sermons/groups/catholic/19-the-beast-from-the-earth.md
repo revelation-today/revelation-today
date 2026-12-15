@@ -16,6 +16,8 @@ expl: /expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation
 
 It performs signs, even fire from heaven, and gives breath to the beast's image. A sign by itself proves nothing about its source.
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 ## Knowing the voice
 
 It looks like the Lamb; its voice gives it away. Jesus says his sheep know his voice (John 10:4), and to hear it is to follow. We learn it by staying close: in Scripture, prayer and sacrament, and in obedience. Whenever anyone, in the Church too, uses fear or manipulation for a good end, the dialect is the dragon's.

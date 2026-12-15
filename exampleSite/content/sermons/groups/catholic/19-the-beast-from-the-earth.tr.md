@@ -16,6 +16,8 @@ expl: /expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation
 
 Belirtiler gerçekleştirir, gökten ateş bile indirir ve canavarın heykeline soluk verir. Bir belirti tek başına kaynağı hakkında hiçbir şey kanıtlamaz.
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 ## Sesi tanımak
 
 Kuzu'ya benziyor; sesi onu ele veriyor. İsa koyunlarının sesini tanıdığını söyler (Yuhanna 10:4); o sesi duymak, ardından gitmektir. Onu yakınında kalarak öğreniriz: Kutsal Yazı'da, duada, sakramentte ve sözünü tutarak. Kilise içinde de olsa, biri iyi bir amaç için korku ya da hileli baskı kullandığında, o ağız ejderhanın ağzıdır.

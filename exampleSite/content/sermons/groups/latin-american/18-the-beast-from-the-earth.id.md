@@ -18,6 +18,8 @@ Binatang kedua muncul dari dalam bumi, "bertanduk dua sama seperti anak domba da
 
 Ia mengadakan tanda-tanda yang dahsyat, bahkan menurunkan api dari langit (13:13), meniru Elia. Ia memberi suara kepada patung binatang itu, tiruan yang mengejek Roh Kudus. Jadi sebuah tanda tidak membuktikan apa-apa dengan sendirinya; Yesus memperingatkan tentang nabi-nabi palsu yang akan mengadakan tanda-tanda (Matius 24:24). Allah masih menyembuhkan dan menolong. Pertanyaannya, tanda itu membawa kita menyembah siapa.
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 ## Membeli dan menjual
 
 Tidak seorang pun bisa membeli atau menjual tanpa tanda itu (13:16–17). Tipu daya bekerja lewat mata pencaharian dan rasa aman: pekerjaan yang menuntut Anda berbohong, pinjaman yang menuntut Anda diam, lingkaran gereja yang dukungannya mendatangkan order. Kehidupan ekonomi menjadi tempat penyembahan diputuskan.

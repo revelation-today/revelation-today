@@ -22,6 +22,8 @@ Ada satu rincian sejarah yang sungguh menarik untuk disebut di sini: patung yang
 
 Ia mengadakan tanda-tanda yang dahsyat (13:13–14). Tontonan di depan umum, upacara, dan penyampaian pesan yang lihai meyakinkan di tempat argumen tidak akan berhasil. Ia tidak perlu mengancam kebanyakan orang. Mereka terpesona.
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 ## Membeli dan menjual
 
 Tidak seorang pun dapat membeli atau menjual tanpa tanda itu di tangan atau di dahi (13:16–17). Tanda itu meniru secara mengejek perintah untuk mengikatkan firman Allah pada tangan dan dahi (Ulangan 6:8): ini menyangkut apa yang kita pikirkan dan apa yang kita lakukan. Kesetiaan dipaksakan lewat kehidupan ekonomi sehari-hari. Tidak ada orang yang diberi tanda secara tidak sengaja atau oleh sepotong teknologi; tanda itu adalah kepatuhan.

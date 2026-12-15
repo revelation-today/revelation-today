@@ -22,6 +22,8 @@ Bir ejderha, denizden bir canavar ve yerden bir canavar. Ejderha tahtını ve ye
 
 Canavar hayranlık uyandırır: "Canavara kim benzer?" (13:4). Güç, işaretler, aidiyet ve artık tek farklı olmamayı sunar. Bunların bir kısmını özleriz. Bedeli tapınmadır ve yöntemi zor, hile ve açlıktır: işareti olmayan alış veriş yapamaz.
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 ## Fark
 
 Kuzu kendi canını verir. Canavar başkalarınınkini alır. Hiçbir sahtekârlığın kopyalayamayacağı imza budur.

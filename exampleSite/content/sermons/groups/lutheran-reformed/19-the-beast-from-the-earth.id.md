@@ -18,6 +18,8 @@ Binatang kedua muncul dari dalam bumi dengan "dua tanduk sama seperti anak domba
 
 Ia melakukan tanda-tanda yang dahsyat, bahkan menurunkan api dari langit (13:13–14). Tanda bukanlah bukti; firmanlah ujiannya (Ulangan 13:1–3).
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 Semua ini tidak berarti bahwa setiap pengalaman akan kuasa ilahi atau kemenangan harus
 dicurigai, seakan-akan kekuatan itu sendiri adalah bukti kepalsuan. Iblis akan menjadi
 peniru yang buruk kalau tiruannya sama sekali tidak mirip dengan yang asli. Allah dan

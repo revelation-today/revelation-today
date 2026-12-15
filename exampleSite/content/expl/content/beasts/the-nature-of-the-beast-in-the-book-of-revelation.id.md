@@ -188,6 +188,8 @@ Meski begitu, kita tidak boleh "membuang bayi bersama air mandinya." Setelah mem
 
 Keduanya tidak benar. Iblis akan menjadi peniru yang sangat buruk jika segala sesuatu tentang tiruannya berbeda sepenuhnya dari yang asli. Allah dan jemaat-Nya juga menang — hanya dengan cara yang berbeda — dan Allah masih melakukan mukjizat sampai hari ini. Yang tidak bisa, atau tidak mau, ditiru oleh Iblis adalah ciri khas Allah: kasih.
 
+Kebalikannya justru lebih dekat dengan teks. Pemalsu hanya meniru apa yang bernilai. Binatang kedua menurunkan api dari langit, seperti yang dilakukan Elia, dan dalam kitab yang sama jemaat memiliki kuasa semacam itu: kedua saksi memiliki api yang keluar dari mulut mereka, mereka menutup langit dan mengubah air menjadi darah ({{% bible val="Wahyu 11:5-6" link="rev:11,5-6" lang="id" %}}).[^signs] Bahwa binatang itu meniru kekuatan dan tanda-tanda menunjukkan bahwa Kristus dan jemaat-Nya sungguh memilikinya. Tidak ada dalam pasal ini yang menyuruh orang percaya hanya bersikap lemah lembut dan tidak pernah berdoa meminta mukjizat. Yesus menyuruh para pengikut-Nya meminta, dan tanda-tanda serta penyembuhan mengalir sepanjang Kisah Para Rasul. Peringatannya ditujukan kepada suara yang menyertai tanda itu. Binatang itu bertanduk seperti anak domba, tetapi berbicara seperti naga. Maka berdoalah dengan berani agar Allah bertindak, dan ujilah setiap tanda dari siapa yang disembah orang karenanya dan bagaimana ia memperlakukan mereka: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain atau mata pencaharian mereka.
+
 Iblis mempromosikan kemenangan, berapa pun jumlah korban jiwanya. Allah datang dengan kasih dan memelihara umat-Nya, bahkan ketika hal itu sama sekali tidak tampak seperti kemenangan.
 
 ## Karakter Iblis
@@ -275,5 +277,7 @@ Kontras ini akhirnya terungkap sepenuhnya dalam penglihatan terakhir, ketika Bab
 [^alike]: Tentang bahasa penyesatan yang sama: Bauckham, *Theology*, hlm. 91, 124; Beale, hlm. 262. Roh-roh najis yang sama muncul pada keduanya (16:13–14; 18:2): Beale, hlm. 894.
 
 [^own]: Pengamatan ini berasal dari situs ini sendiri.
+
+[^signs]: Kesejajaran antara api kedua saksi dan api dari langit milik binatang itu adalah pengamatan situs ini sendiri, bukan diambil dari sebuah tafsiran.
 
 [^trinity]: Beale, hlm. 729: tiga kali enam itu kurang dari 777 milik Allah dan karena itu memparodikan Tritunggal; hlm. 1028 menyebut "trinitas setan". Pola ini adalah sebuah parodi, bukan sebuah doktrin: pola itu cocok di tempat-tempat di mana peniruan itu tersurat - dan keempat penunggang kuda itu berjumlah empat.

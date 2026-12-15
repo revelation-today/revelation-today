@@ -4,6 +4,8 @@ The second beast has horns like a lamb and a dragon's voice. He does great signs
 
 That should make us careful, because signs are dear to us. We believe God heals and speaks. But a sign is no proof of its source. Jesus said many would prophesy and cast out demons in his name whom he never knew. Test the voice and the fruit, not the size of the sign. Does it point to the slain Lamb or to the man with the microphone?
 
+That is not a reason to be afraid of power or to stop asking God for miracles. A forger copies only what is worth copying, and the beast copies what Christ and his church really have: the fire of Elijah and of the two witnesses (11:5–6). Pray boldly, and test every sign by its voice and its fruit.
+
 The first beast is raw power that asks to be worshipped. Believers have sometimes hailed a strong leader as God's answer and excused what they would condemn in anyone else.
 
 The mark has no need of chips or codes to be real. It is loyalty given in return for being allowed to buy and sell.

@@ -18,6 +18,8 @@ expl: /expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation
 
 Büyük belirtiler gösterir ve bir sureti konuşur gibi yapar (13:13–15). Güce hizmet eden din etkileyici olabilir. Belirtiler tek başına hiçbir şeyi kanıtlamaz. Şifa gösteren, kalabalıkları toplayan bir öğretmen yine de sınanmalıdır: İnsanları boğazlanmış Kuzu'ya mı götürüyor, kendisine mi?
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 ## Alıp satmak
 
 İşareti olmayan hiç kimse "ne bir şey satın alabilir ne de satabilir" (13:17). Bağlılık geçime bağlanır ve denetlenir. El ve alın üzerindeki işaret, Tanrı'nın sözlerini oraya bağlama buyruğunu çarpıtır (Yasa'nın Tekrarı 6:8). Bir çip beklemenize gerek yok. İşinizi ya da çocuğunuzun okumasını vicdana aykırı, görünür bir davranışa bağlayan her düzen böyle işler.

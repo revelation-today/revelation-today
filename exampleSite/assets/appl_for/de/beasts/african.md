@@ -4,6 +4,8 @@ Das erste Tier sieht unbesiegt aus. „Wer ist dem Tier gleich? Wer vermag mit i
 
 Das zweite Tier hat Hörner wie ein Lamm und redet wie ein Drache. Es tut religiöse Arbeit. Es vollbringt große Zeichen, sogar Feuer vom Himmel, und damit zieht es die Menschen zum ersten Tier. Gott tut noch immer Wunder. Aber ein Zeichen allein beweist nichts. Du musst auf die Stimme hören.
 
+Das ist kein Grund, Kraft zu fürchten oder aufzuhören, Gott um Wunder zu bitten. Ein Fälscher kopiert nur, was etwas wert ist, und das Tier kopiert, was Christus und seine Gemeinde wirklich haben: das Feuer Elias und der zwei Zeugen (11,5–6). Bete mutig und prüfe jedes Zeichen an seiner Stimme und seiner Frucht.
+
 Angst und Zwang gibt es auch im geistlichen Dienst: die Warnung, du würdest sterben, wenn du diese Gemeinde verlässt, der Eid an einem Schrein oder an einem Altar, die Saat, die du säen musst, sonst verlierst du deinen Segen. Diese Stimme klingt nicht nach dem Hirten.
 
 Beim Zeichen geht es um Kaufen und Verkaufen: Treue, erkauft mit dem Lebensunterhalt. 666 ist kein Geheimcode für eine bestimmte Person oder ein Produkt. Es ist eine Zahl, die dreimal zu kurz greift, eine Nachahmung Gottes, die nie ans Ziel kommt.

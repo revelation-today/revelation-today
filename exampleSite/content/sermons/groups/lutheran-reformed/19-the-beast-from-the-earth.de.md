@@ -18,6 +18,8 @@ Das zweite Tier steigt aus der Erde auf, mit „zwei Hörnern gleich einem Lamm,
 
 Es tut große Zeichen, sogar Feuer vom Himmel (13,13–14). Zeichen beweisen nichts; der Prüfstein ist das Wort (5. Mose 13,2–4).
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Kirche solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 Das alles heißt nicht, dass man jede Erfahrung göttlicher Kraft oder jeden Sieg mit Argwohn betrachten soll, als wäre Stärke selbst schon ein Zeichen der Fälschung. Der Teufel wäre ein schlechter Nachahmer, wenn an der Fälschung nichts dem Echten gliche. Auch Gott und die Kirche siegen, wirklich und manchmal sichtbar, nur auf einem anderen Weg. Was Satan nicht kopieren kann, so überzeugend die Nachahmung sonst auch sein mag, ist Gottes Handschrift: Liebe, die sich selbst hingibt, frei geschenkt und nicht erzwungen.
 
 ## Kaufen und verkaufen

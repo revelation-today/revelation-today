@@ -34,6 +34,8 @@ Bu canavarın diktiği suret, Tanrı'ya ait olanı kendisi için ister (13:14–
 
 Sahte üçlü dışarıdan gerçeğine bu kadar benziyorsa, nasıl ayırt edilebilir? Metin yanıtı doğrudan verir: ikinci canavarın "kuzu gibi iki boynuzu vardı, ama ejderha gibi konuşuyordu" (13:11). Fark sestedir; İsa da koyunlarının O'nun sesini tanıdığını açıkça söyler (Yuhanna 10:1–5). İbrani düşüncesinde gerçekten işitmek itaat etmektir. Öyleyse sahte olanı ancak güce değil, Mesih'in gerçek sesine dikkatle ve itaatle kulak veren bir kilise tanıyacaktır. Bu, belirtilerin ve harikaların kendiliğinden kuşkulu olduğu ya da gücün kendisinden kaçınılması gerektiği anlamına gelmez. Tanrı hâlâ mucizeler yapar; Mesih ve Kilisesi de zafer kazanır, yalnız başka bir yoldan. Taklit ne kadar ustaca olursa olsun, İblis'in kopyalayamadığı şey, zorlayan güç yerine özgürce verilen sevgidir.
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 Zorla alınan bağlılığa karşı özgürce verilen sevgi: sınama budur. Bunu sizi kendisine ait sayan her sese uygulayın; dinsel bir sese de, başka birine istediğinizi yaptırmak istediğinizde kendi sesinize de.
 
 **Yanınızda götüreceğiniz soru:** Geçiminiz sizden neye tapınmanızı istiyor?

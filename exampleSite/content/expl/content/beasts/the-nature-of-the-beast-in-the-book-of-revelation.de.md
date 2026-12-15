@@ -193,6 +193,8 @@ Wir sollten dabei aber nicht „das Kind mit dem Bade ausschütten”. Nach alld
 
 Beides trifft nicht zu. Der Teufel würde einen sehr schlechten Job machen, Gott nachzuahmen, wenn an der Fälschung alles anders wäre als am Original. Auch Gott und die Gemeinde sind siegreich — nur auf andere Weise —, und Gott tut auch heute noch Wunder. Was der Teufel nicht kopieren kann oder will, ist Gottes Markenzeichen: die Liebe.
 
+Eher das Gegenteil ist nah am Text. Ein Fälscher kopiert nur, was etwas wert ist. Das zweite Tier lässt Feuer vom Himmel fallen, wie Elia es tat, und in demselben Buch hat die Gemeinde solche Kraft: Die zwei Zeugen haben Feuer, das aus ihrem Mund hervorgeht, sie verschließen den Himmel und verwandeln Wasser in Blut ({{% bible val="Offenbarung 11,5-6" link="rev:11,5-6" lang="de" %}}).[^signs] Dass das Tier Stärke und Zeichen nachahmt, zeigt, dass Christus und seine Gemeinde sie wirklich haben. Nichts in diesem Kapitel verlangt von den Gläubigen, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Jesus hat seine Nachfolger aufgefordert zu bitten, und Zeichen und Heilungen ziehen sich durch die Apostelgeschichte. Die Warnung gilt der Stimme, die das Zeichen begleitet. Das Tier hat die Hörner eines Lammes, spricht aber wie ein Drache. Bete also mutig, dass Gott eingreift, und prüfe jedes Zeichen daran, wen es die Menschen anbeten lässt und wie es sie behandelt: Das Lamm gibt sein Leben, das Tier nimmt anderen das Leben oder den Lebensunterhalt.
+
 Der Teufel wirbt für den Sieg, egal wie hoch der Blutzoll ist. Gott kommt in Liebe und sorgt sich um Menschen, selbst wenn das überhaupt nicht siegreich aussieht.
 
 ## Der Charakter des Teufels
@@ -280,5 +282,7 @@ Dieser Kontrast entfaltet sich schließlich vollständig in der letzten Vision, 
 [^alike]: Zur gemeinsamen Sprache der Verführung: Bauckham, *Theology*, S. 91, 124; Beale, S. 262. Dieselben unreinen Geister begegnen bei beiden (16,13–14; 18,2): Beale, S. 894.
 
 [^own]: Diese Beobachtung stammt von dieser Seite selbst.
+
+[^signs]: Die Parallele zwischen dem Feuer der Zeugen und dem Feuer vom Himmel beim Tier ist eine eigene Beobachtung dieser Website, keinem Kommentar entnommen.
 
 [^trinity]: Beale, S. 729: Die dreifache Sechs bleibt hinter der 777 Gottes zurück und parodiert so die Dreieinigkeit; S. 1028 spricht von der „satanischen Dreiheit“. Das Muster ist eine Parodie, keine Lehre: Es passt dort, wo die Nachahmung ausdrücklich ist — und die vier Reiter sind vier.

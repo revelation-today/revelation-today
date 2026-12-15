@@ -22,6 +22,8 @@ Eine wirklich interessante historische Einzelheit gehört hierher: Das „sprech
 
 Es tut große Zeichen (13,13–14). Öffentliches Spektakel, Zeremonien und geschickte Botschaften überzeugen, wo Argumente es nicht täten. Den meisten muss es gar nicht drohen. Sie sind bezaubert.
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Gemeinde solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 ## Kaufen und verkaufen
 
 Niemand darf kaufen oder verkaufen ohne das Zeichen an der Hand oder auf der Stirn (13,16–17). Das Zeichen ist eine Parodie auf das Gebot, Gottes Worte an Hand und Stirn zu binden (5. Mose 6,8): Es geht darum, was wir denken und was wir tun. Loyalität wird durch das ganz normale Wirtschaftsleben erzwungen. Niemand bekommt das Zeichen aus Versehen oder durch irgendeine Technik; das Zeichen ist das Mitmachen.

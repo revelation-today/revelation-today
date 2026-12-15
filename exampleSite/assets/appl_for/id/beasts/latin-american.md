@@ -4,6 +4,8 @@ Binatang itu punya satu argumen besar: kekuatan. "Siapakah yang dapat berperang 
 
 Binatang kedua tampak seperti anak domba dan berbicara seperti naga. Ia membuat orang berkuasa kelihatan suci. Ia mengadakan tanda dan mukjizat. Kita senang melihat Allah bertindak, dan itu baik. Tetapi itu juga membuat kita terbuka bagi siapa pun yang bisa menyajikan tontonan.
 
+Itu bukan alasan untuk takut pada kuasa atau berhenti meminta mukjizat kepada Allah. Pemalsu hanya meniru apa yang bernilai, dan binatang itu meniru apa yang sungguh dimiliki Kristus dan gereja-Nya: api Elia dan kedua saksi (11:5–6). Berdoalah dengan berani, dan ujilah setiap tanda dari suaranya dan buahnya.
+
 Lalu soal membeli dan menjual: ikut, atau kehilangan nafkah. Tanda itu bukan KTP, cip, atau vaksin, dan 666 bukan presiden tahun ini. Tebakan-tebakan itu sudah berkali-kali gagal, dan membuat kita tidak melihat di mana kita sudah berkata ya: pada suap yang dianggap lumrah, pada bungkamnya seluruh lingkungan, pada pemimpin yang kita bela apa pun yang ia lakukan.
 
 Jawaban dalam pasal ini adalah ketekunan dan iman, bukan pedang. Menolak bersama-sama lebih aman daripada menolak sendirian, dan tidak seorang pun boleh didorong untuk mempertaruhkan nyawa keluarganya.

@@ -24,7 +24,7 @@ Es tut große Zeichen, sogar Feuer vom Himmel (13,13), wie Elia. Ein Zeichen zei
 
 Viele unserer Gemeinden nehmen die Unterscheidung der Geister ernst, und dieses Kapitel belohnt das. Doch seine Aussagen sind bestimmt: ein Reich, seine örtlichen Helfer, wirtschaftlicher Ausschluss. Wir brauchen keine ausgefeilte Geisterkarte hinzuzufügen, die der Text nicht gibt. Achtet auf Macht, die Anbetung verlangt, mit Angst arbeitet und Sieg ohne Kreuz anbietet. Die kann man in Bewegungen finden, in Systemen und in Arten, eine Gemeinde zu leiten.
 
-Schließt daraus nicht, dass jedes Wunder verdächtig ist. Gott tut noch immer Wunder, und seine Gemeinde ist zum Sieg berufen, aber zu einem Sieg anderer Art. Was der Teufel nicht nachmachen kann, ist die Liebe, die sich selbst hingibt.
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Gemeinde solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
 
 ## Kaufen, Verkaufen und 666
 

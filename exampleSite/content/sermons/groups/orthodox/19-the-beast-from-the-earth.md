@@ -34,6 +34,8 @@ No one can buy or sell without the mark (13:16–17). Coercion reaches the marke
 
 If the counterfeit trinity looks so much like the real one from the outside, how can it be told apart? The text gives the answer directly: the second beast "had two horns like a lamb, but it spoke like a dragon" (13:11). The difference is in the voice, and Jesus says plainly that his sheep know his voice (John 10:1–5). In Hebrew thought, to truly hear is to obey — so only a church paying close, obedient attention to Christ's actual voice, rather than to power, will recognize the counterterfeit for what it is. This doesn't mean signs and wonders are automatically suspect, or that strength itself is something to avoid — God still works miracles, and Christ and his Church are victorious too, only by a different route. What the devil cannot copy, no matter how sophisticated the parody, is love freely given rather than power that compels.
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 Coerced loyalty against love freely given: that is the test. Ask it of any voice that claims you, including a religious one, and including your own when you wish to make someone else comply.
 
 **The question to take with you:** What does your livelihood ask you to worship?

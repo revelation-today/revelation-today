@@ -22,6 +22,8 @@ Naga itu adalah Iblis, yang bekerja di balik layar. Binatang dari laut adalah ke
 
 Ketiganya meniru Bapa, Anak, dan Roh. Naga memberikan kuasanya kepada binatang. Binatang itu tampak mati lalu hidup. Binatang kedua membuat semua orang menyembah yang pertama dan mengadakan tanda-tanda. Tetapi lihat bedanya. Binatang itu tidak memberikan nyawanya untuk siapa pun. Ia memerintah dengan ketakutan dan uang. Waktunya terbatas, empat puluh dua bulan. Yesus memberikan nyawa-Nya; binatang itu merampas nyawa.
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 Itu ujian yang bisa Anda pakai: apakah sebuah kekuasaan bekerja dengan kasih, atau dengan ketakutan dan tekanan? Ini berlaku bagi pemerintah, majikan, kelompok, dan juga para pemimpin agama.
 
 ## Sudah dikalahkan

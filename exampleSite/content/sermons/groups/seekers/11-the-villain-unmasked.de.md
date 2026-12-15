@@ -22,6 +22,8 @@ Der Drache ist der Satan, der hinter den Kulissen wirkt. Das Tier aus dem Meer i
 
 Die drei äffen Vater, Sohn und Geist nach. Der Drache gibt dem Tier seine Macht. Das Tier scheint zu sterben und zu leben. Das zweite Tier bringt alle dazu, das erste anzubeten, und wirkt Zeichen. Aber seht den Unterschied. Das Tier gibt sein Leben für niemanden. Es herrscht durch Angst und Geld. Seine Zeit ist begrenzt, zweiundvierzig Monate. Jesus gibt sein Leben; das Tier nimmt Leben.
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Gemeinde solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 Das ist ein Test, den ihr anwenden könnt: Wirkt eine Macht durch Liebe oder durch Angst und Druck? Er gilt für Regierungen, Arbeitgeber, Gruppen und auch für religiöse Leiter.
 
 ## Schon geschlagen

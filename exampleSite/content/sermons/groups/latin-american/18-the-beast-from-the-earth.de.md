@@ -18,6 +18,8 @@ Das zweite Tier steigt aus der Erde auf, mit „zwei Hörnern gleich einem Lamm 
 
 Es tut große Zeichen, sogar Feuer vom Himmel (13,13), und ahmt damit Elia nach. Es verleiht dem Bild des Tieres eine Stimme, eine Parodie auf den Geist. Ein Zeichen beweist also für sich allein nichts; Jesus warnte vor falschen Propheten, die Zeichen tun würden (Matthäus 24,24). Gott heilt und hilft noch immer. Die Frage ist, zu wessen Anbetung das Zeichen uns führt.
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Gemeinde solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 ## Kaufen und Verkaufen
 
 Niemand kann kaufen oder verkaufen ohne das Malzeichen (13,16–17). Die Verführung arbeitet über Lebensunterhalt und Sicherheit: die Stelle, die eine Lüge verlangt, der Kredit, der Schweigen verlangt, der Kreis in der Gemeinde, dessen Gunst Geschäfte bringt. Das Wirtschaftsleben wird zu dem Ort, an dem sich die Anbetung entscheidet.

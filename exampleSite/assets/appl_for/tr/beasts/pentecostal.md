@@ -4,6 +4,8 @@
 
 Bu bizi dikkatli yapmalı, çünkü belirtiler bizim için değerlidir. Tanrı'nın iyileştirdiğine ve konuştuğuna inanırız. Ama bir belirti kaynağının kanıtı değildir. İsa, hiç tanımadığı birçoklarının O'nun adıyla peygamberlik edeceğini ve cin kovacağını söyledi. Sesi ve meyveyi sınayın, belirtinin büyüklüğünü değil. Boğazlanmış Kuzu'yu mu gösteriyor, yoksa mikrofonu tutan adamı mı?
 
+Bu, güçten korkmak ya da Tanrı'dan mucize dilemekten vazgeçmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar; canavar da Mesih'in ve kilisesinin gerçekten sahip olduğunu kopyalar: İlyas'ın ve iki tanığın ateşini (11:5–6). Cesaretle dua et ve her işareti sesine ve meyvesine göre sına.
+
 İlk canavar, tapınılmak isteyen çıplak güçtür. İmanlılar bazen güçlü bir önderi Tanrı'nın yanıtı diye selamlamış ve başka birinde kınayacakları şeyleri onda hoş görmüşlerdir.
 
 İşaretin gerçek olması için çiplere ya da şifrelere ihtiyacı yoktur. Alıp satmasına izin verilmesi karşılığında verilen bağlılıktır.

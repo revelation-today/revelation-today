@@ -18,6 +18,8 @@ The second beast comes "out of the earth" (13:11). The first was far away, the e
 
 It performs great signs and makes an image seem to speak (13:13–15). Religion that serves power can be impressive. Signs prove nothing by themselves. A teacher with healings and crowds must still be tested: does he lead people to the slain Lamb or to himself?
 
+None of this is a reason to distrust power or to pray timidly. A forger copies only what is worth copying. The beast imitates the fire from heaven of Elijah and of the two witnesses (11:5–6) because Christ and his church really have such power. Nothing here tells us to be meek and never ask God for miracles. We pray boldly, and we test every sign by the voice and by the fruit: the Lamb gives his life, the beast takes the lives of others.
+
 ## Buying and selling
 
 No one can "buy or sell unless they had the mark" (13:17). Loyalty is tied to livelihood and checked. The mark on hand and forehead twists the command to bind God's words there (Deuteronomy 6:8). You need not wait for a chip. Any system that makes your job or your child's schooling depend on a visible act against conscience works this way.

@@ -25,6 +25,8 @@ kelihatan jahat" — justru itu intinya. Ia tampak seperti hidup biasa, seperti 
 
 Binatang ini mengadakan tanda-tanda yang dahsyat, bahkan menurunkan api dari langit seperti di mezbah Elia, dan memberi napas kepada sebuah patung sehingga seolah-olah bisa berbicara (13:13–15). Ia meniru hal-hal yang justru kita doakan untuk kita lihat. Jadi besarnya sebuah tanda tidak membuktikan apa-apa tentang sumbernya (Ulangan 13:1–3; Matius 24:24).
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 ## Siapa yang sebenarnya bisa membedakan
 
 Pasal ini sendiri mengajukan pertanyaan: bagaimana mungkin orang — bahkan orang di dalam

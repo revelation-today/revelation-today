@@ -22,6 +22,8 @@ Buraya eklemeye değer gerçekten ilginç bir tarihsel ayrıntı var: İkinci ca
 
 Büyük belirtiler gerçekleştirir (13:13–14). Halka açık gösteri, tören ve ustaca mesajlar, kanıtın ikna edemeyeceği yerde ikna eder. Çoğu insanı tehdit etmesi gerekmez. Onlar büyülenmiştir.
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 ## Alışveriş
 
 Elinde ya da alnında işaret olmayan ne satın alabilir ne satabilir (13:16–17). İşaret, Tanrı'nın sözlerini ele ve alna bağlama buyruğunun parodisidir (Yasa'nın Tekrarı 6:8): Ne düşündüğümüz ve ne yaptığımızla ilgilidir. Sadakat sıradan ekonomik hayat üzerinden dayatılır. Kimse kazayla ya da bir teknoloji parçasıyla işaretlenmez; işaret uyumdur.

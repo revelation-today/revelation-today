@@ -22,6 +22,8 @@ Seekor naga, seekor binatang dari laut, dan seekor binatang dari bumi. Naga itu 
 
 Binatang itu dikagumi: "Siapakah yang sama seperti binatang ini?" (13:4). Ia menawarkan kekuatan, tanda-tanda, rasa diterima, dan berakhirnya perasaan menjadi orang yang lain sendiri. Sebagian dari itu kita rindukan. Harganya adalah penyembahan, dan caranya adalah paksaan, tipu daya, dan kelaparan: tidak seorang pun boleh membeli atau menjual tanpa tandanya.
 
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
+
 ## Bedanya
 
 Anak Domba memberikan nyawa-Nya. Binatang itu mengambil nyawa orang lain. Itulah tanda tangan yang tidak bisa ditiru oleh pemalsuan mana pun.

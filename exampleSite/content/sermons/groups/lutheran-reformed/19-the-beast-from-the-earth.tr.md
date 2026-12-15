@@ -18,6 +18,8 @@ expl: /expl/content/beasts/the-nature-of-the-beast-in-the-book-of-revelation
 
 Büyük belirtiler yapar, gökten ateş bile indirir (13:13–14). Belirtiler kanıt değildir; ölçü sözdür (Yasa'nın Tekrarı 13:1–3).
 
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
+
 Bu, Tanrısal güç ya da zafer yaşantısının her birine kuşkuyla bakmak gerektiği anlamına
 gelmez; sanki gücün kendisi sahteliğin kanıtıymış gibi. Sahtenin hiçbir yanı gerçeğe
 benzemeseydi, İblis taklit işini kötü yapıyor olurdu. Tanrı ve kilise de zafer kazanır,

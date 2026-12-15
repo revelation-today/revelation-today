@@ -18,6 +18,8 @@ Das zweite Tier kommt „aus der Erde“ (13,11). Das erste war weit weg, das Re
 
 Es tut große Zeichen und bringt ein Bild scheinbar zum Reden (13,13–15). Religion, die der Macht dient, kann beeindrucken. Zeichen allein beweisen nichts. Auch ein Lehrer mit Heilungen und großen Menschenmengen muss geprüft werden: Führt er die Menschen zum geschlachteten Lamm oder zu sich selbst?
 
+Das ist kein Grund, Kraft zu misstrauen oder schüchtern zu beten. Ein Fälscher kopiert nur, was etwas wert ist. Das Tier ahmt das Feuer vom Himmel nach, das Elia und die zwei Zeugen hatten (11,5–6), weil Christus und seine Gemeinde solche Kraft wirklich haben. Nichts hier verlangt von uns, nur still und sanftmütig zu bleiben und nie um Wunder zu bitten. Wir beten mutig und prüfen jedes Zeichen an der Stimme und an der Frucht: Das Lamm gibt sein Leben, das Tier nimmt anderen das ihre.
+
 ## Kaufen und verkaufen
 
 Niemand kann „kaufen oder verkaufen“, außer er hat das Malzeichen (13,17). Die Treue wird an den Lebensunterhalt gebunden und kontrolliert. Das Zeichen an Hand und Stirn verdreht das Gebot, Gottes Worte dort festzubinden (5. Mose 6,8). Ihr braucht nicht auf einen Chip zu warten. Jedes System, das eure Arbeit oder die Schule eurer Kinder von einer sichtbaren Handlung gegen das Gewissen abhängig macht, arbeitet so.

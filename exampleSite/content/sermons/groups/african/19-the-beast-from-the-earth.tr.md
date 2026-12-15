@@ -24,7 +24,7 @@ Büyük belirtiler yapar, hatta İlyas gibi gökten ateş indirir (13:13). Demek
 
 Kiliselerimizin çoğu ruhları ayırt etmeyi ciddiye alır ve bu bölüm bunu ödüllendirir. Ama bölümün öne sürdükleri bellidir: bir imparatorluk, onun yerel yardımcıları, ekonomik dışlanma. Metnin vermediği ayrıntılı bir ruhlar haritası eklememiz gerekmez. Tapınılmak isteyen, korkuyla iş gören ve çarmıhsız zafer sunan güçten sakının. Bu, hareketlerde, düzenlerde ve kilise önderliği tarzlarında bulunabilir.
 
-Her mucizeden kuşkulanmak gerektiği sonucunu çıkarmayın. Tanrı hâlâ harikalar yapıyor ve kilisesi zafere çağrılıyor, ama başka türden bir zafere. İblis'in taklit edemediği şey, kendini veren sevgidir.
+Bütün bunlar güce güvensizlikle bakmak ya da çekingen dua etmek için bir neden değildir. Sahtekâr yalnızca kopyalamaya değer olanı kopyalar. Canavar, İlyas'ın ve iki tanığın gökten indirdiği ateşi (11:5–6) taklit eder; çünkü Mesih'in ve O'nun kilisesinin gerçekten böyle bir gücü vardır. Burada hiçbir şey bizden yalnızca uysal olmamızı ve Tanrı'dan asla mucize dilememizi istemiyor. Cesaretle dua ederiz ve her işareti sesine ve meyvesine göre sınarız: Kuzu canını verir, canavar başkalarının canını alır.
 
 ## Alım, satım ve 666
 

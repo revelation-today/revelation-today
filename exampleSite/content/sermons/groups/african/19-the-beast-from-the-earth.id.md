@@ -24,7 +24,7 @@ Ia melakukan tanda-tanda dahsyat, bahkan api dari langit (13:13), seperti Elia. 
 
 Banyak gereja kita menganggap serius pembedaan roh, dan pasal ini sangat berguna untuk itu. Namun pernyataannya jelas: sebuah kekaisaran, para pembantunya di daerah, pengucilan ekonomi. Kita tidak perlu menambahkan peta roh yang rumit yang tidak diberikan teks. Waspadailah kuasa yang menuntut penyembahan, bekerja lewat rasa takut, dan menawarkan kemenangan tanpa salib. Itu bisa ditemukan dalam gerakan, dalam sistem, dan dalam gaya kepemimpinan gereja.
 
-Jangan simpulkan bahwa setiap mukjizat mencurigakan. Allah masih mengerjakan keajaiban, dan jemaat-Nya dipanggil kepada kemenangan, tetapi kemenangan jenis lain. Yang tidak bisa ditiru Iblis adalah kasih yang memberikan diri.
+Semua ini bukan alasan untuk mencurigai kuasa atau berdoa dengan malu-malu. Pemalsu hanya meniru apa yang bernilai. Binatang itu meniru api dari langit milik Elia dan kedua saksi (11:5–6) karena Kristus dan gereja-Nya sungguh memiliki kuasa seperti itu. Tidak ada di sini yang menyuruh kita hanya bersikap lemah lembut dan tidak pernah meminta mukjizat kepada Allah. Kita berdoa dengan berani, dan menguji setiap tanda dari suaranya dan buahnya: Anak Domba memberikan nyawa-Nya, binatang itu mengambil nyawa orang lain.
 
 ## Jual, beli, dan 666
 
